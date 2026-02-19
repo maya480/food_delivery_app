@@ -1,5 +1,16 @@
 {
      "Log In": "Log In",
      "Sign Up":"Sign Up",
-     "Change Language":"Change Language"
+     "Change Language":"Change Language",
+     "subtitle":"Enjoy the most delicious dishes in just one step!",
+     "Order for Food":"Order for Food",
+     "Easy Payment":"Easy Payment",
+     "Fast Delivery":"Fast Delivery",
+     "Next":"Next",
+     "Skip":"Skip",
+     "Get Started":"Get Started",
+     "description1":"Order your favorite meals with just a few clicks",
+     "description2":"Order your favorite meals with just a few taps on your phone, anytime and anywhere",
+     "description3":"Get your food delivered quickly and safely, so you can enjoy your meal without waiting"
+
 }
