@@ -5,6 +5,7 @@ import 'package:food_delivery/auth/widget/custom_card.dart';
 
 import 'package:food_delivery/auth/widget/custom_onboarding_buttons.dart';
 import 'package:food_delivery/constance.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 // import 'package:food_delivery/constance.dart';
 
@@ -153,14 +154,21 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             text: currentPage == data.length - 1
                 ? "Get Started".tr()
                 : "Next".tr(),
-            onPressed: () {
-              if (currentPage == data.length - 1) {
-                Navigator.pushReplacementNamed(context, '/welcome');
-              } else {
-                pageController.nextPage(
-                  duration: Duration(milliseconds: 300),
-                  curve: Curves.ease,
-                );
+            onPressed: () async {
+              try {
+                SharedPreferences prefs = await SharedPreferences.getInstance();
+                await prefs.setBool('seenOnboarding', true);
+
+                if (currentPage == data.length - 1) {
+                  Navigator.pushReplacementNamed(context, '/welcome');
+                } else {
+                  pageController.nextPage(
+                    duration: Duration(milliseconds: 300),
+                    curve: Curves.ease,
+                  );
+                }
+              } on Exception catch (e) {
+                print("Error in Onboarding button: $e");
               }
             },
           ),

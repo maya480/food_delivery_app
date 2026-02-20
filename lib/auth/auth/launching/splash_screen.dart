@@ -5,7 +5,9 @@ import 'package:food_delivery/auth/auth/launching/welcome_screen.dart';
 import 'package:food_delivery/constance.dart';
 
 class SplashScreen extends StatefulWidget {
-  const SplashScreen({super.key});
+  final bool seenOnboarding;
+
+  const SplashScreen({super.key, this.seenOnboarding = false});
 
   @override
   State<SplashScreen> createState() => _SplashScreenState();
@@ -22,10 +24,11 @@ class _SplashScreenState extends State<SplashScreen> {
           child: Image.asset('assets/image/yum.png', height: 200, width: 200)
               .animate(
                 onComplete: (controller) {
-                  Navigator.push(
-                    context,
-                    CupertinoPageRoute(builder: (context) => WelcomeScreen()),
-                  );
+                  if (widget.seenOnboarding) {
+                    Navigator.pushNamed(context, '/welcome');
+                  } else {
+                    Navigator.pushNamed(context, '/onboarding');
+                  }
                 },
               )
               .fadeIn(duration: Duration(milliseconds: 500))

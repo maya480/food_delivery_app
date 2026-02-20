@@ -39,6 +39,7 @@ class WelcomeScreen extends StatelessWidget {
                   Restart.restartApp();
                 },
                 child: CustomText(
+                  color: seconderyColor,
                   text: 'Change Language'.tr(),
                   fontsize: 14,
                   alignment: Alignment.bottomCenter,
@@ -67,7 +68,8 @@ class WelcomeScreen extends StatelessWidget {
                 text: 'Log In'.tr(),
                 textColor: seconderyColor,
                 onPressed: () {
-                  Navigator.pushNamed(context, '/onboarding');
+                  // Navigator.pushNamed(context, '/onboarding',);
+                  Navigator.pushNamed(context, '/login');
                 },
               ),
               SizedBox(height: 5),
@@ -75,7 +77,7 @@ class WelcomeScreen extends StatelessWidget {
                 backgrouncolor: Color.fromRGBO(243, 233, 181, 1),
                 text: 'Sign Up'.tr(),
                 onPressed: () {
-                  Navigator.pushNamed(context, '/onboarding');
+                  Navigator.pushNamed(context, '/signup');
                 },
                 textColor: seconderyColor,
               ),

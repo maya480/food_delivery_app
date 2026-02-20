@@ -7,7 +7,8 @@ class CustomText extends StatelessWidget {
      this.text='',
      this.fontsize=16,
      this.color=Colors.black, 
-      this.alignment=Alignment.topLeft,
+      this.alignment=Alignment.topLeft,  this.fontFamily='',
+        this.fontWeight=FontWeight.normal,
      
     //  this.alignment=Alignment.topLeft,
   });
@@ -15,15 +16,19 @@ final String text;
   final double fontsize;
   final Color color;
   final Alignment alignment;
+  final String fontFamily;
+  final FontWeight fontWeight;
   @override
   Widget build(BuildContext context) {
     return Container(
     alignment: alignment,
       child: 
       Text(
-    
+  
         text, style: TextStyle(
-           color:color, fontSize:fontsize )),
+            fontWeight: fontWeight,
+           color:color, fontSize:fontsize,
+           fontFamily: fontFamily )),
     );
   }
 }

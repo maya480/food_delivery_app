@@ -2,33 +2,39 @@ import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:food_delivery/auth/auth/launching/splash_screen.dart';
 import 'package:food_delivery/auth/auth/launching/welcome_screen.dart';
-import 'package:food_delivery/auth/auth/logIn_screen.dart' show LoginScreen;
+import 'package:food_delivery/auth/auth/log%20In/logIn_screen.dart' show LoginScreen;
 // import 'package:food_delivery/auth/auth/lunching/welcome_screen.dart';
 import 'package:food_delivery/auth/auth/onBoarding/onBoarding_screen.dart';
 // import 'package:food_delivery/auth/auth/onBoarding/onBoarding_screen2.dart';
-import 'package:food_delivery/auth/auth/signUp_screen.dart' show SignupScreen;
+import 'package:food_delivery/auth/auth/sign%20Up/signUp_screen.dart' show SignupScreen;
 // import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:food_delivery/constance.dart';
 import 'package:food_delivery/core/responsive/responsive_wrapper.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 // import 'package:food_delivery/screens/splash_screen.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await EasyLocalization.ensureInitialized();
+
+  SharedPreferences  prefs= await SharedPreferences.getInstance();
+  bool seenOnboarding = prefs.getBool('seenOnboarding') ?? false;
   runApp(
     EasyLocalization(
       supportedLocales: [Locale('en'), Locale('ar')],
       path: translations, // <-- change the path of the translation files
       fallbackLocale: Locale('en'),
       saveLocale: true,
-      child: MyApp(),
+      child: MyApp(seenOnboarding: seenOnboarding),
     ),
   );
-  const MyApp();
+ 
 }
 
 class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+  const MyApp({super.key, required this.seenOnboarding});
+
+  final bool seenOnboarding;
 
   // This widget is the root of your application.
   @override
@@ -50,7 +56,7 @@ class MyApp extends StatelessWidget {
           tablet: child,
         );
       },
-      home: SplashScreen(),
+      home: seenOnboarding ? SplashScreen() : OnboardingScreen(),
       initialRoute: '/',
       routes: {
         '/welcome': (context) => WelcomeScreen(),
