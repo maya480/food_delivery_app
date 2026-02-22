@@ -9,12 +9,16 @@ class CustomButtons extends StatelessWidget {
     required this.onPressed,
     required this.backgrouncolor,
     required this.textColor,
+    this.size = 18, 
+  
     // required this.child,
   });
   final Color backgrouncolor;
   final String text;
   final VoidCallback onPressed;
   final Color textColor;
+  final double size;
+  // final TextOverflow overflow;
   // final String child;
   @override
   Widget build(BuildContext context) {
@@ -23,7 +27,7 @@ class CustomButtons extends StatelessWidget {
       child: ElevatedButton(
         style: ElevatedButton.styleFrom(
           backgroundColor: backgrouncolor,
-          padding: const EdgeInsets.all(20),
+          padding: const EdgeInsets.all(14),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(30),
           ),
@@ -31,9 +35,10 @@ class CustomButtons extends StatelessWidget {
         onPressed: onPressed,
         child: CustomText(
           alignment: Alignment.center,
-          fontsize: 18,
+          fontsize: size,
           text: text,
           color: textColor,
+          // overflow: null,
         ),
       ),
     );

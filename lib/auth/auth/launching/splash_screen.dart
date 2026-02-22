@@ -1,7 +1,7 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_animate/flutter_animate.dart';
-import 'package:food_delivery/auth/auth/launching/welcome_screen.dart';
+// import 'package:food_delivery/auth/auth/launching/welcome_screen.dart';
 import 'package:food_delivery/constance.dart';
 
 class SplashScreen extends StatefulWidget {

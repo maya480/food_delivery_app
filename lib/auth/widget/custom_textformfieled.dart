@@ -12,7 +12,7 @@ class CustomTextFormField extends StatefulWidget {
     this.isPassword = false,
     this.controller,
     this.validator,
-     String text='',
+    String text = '',
     required String validatText,
   }) : super(key: key);
 
@@ -54,7 +54,7 @@ class _CustomTextFormFieldState extends State<CustomTextFormField> {
       children: [
         if (widget.labelText.isNotEmpty)
           Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 10),
+            padding: const EdgeInsets.symmetric(horizontal: 13),
             child: Text(
               widget.labelText.tr(),
               style: TextStyle(
@@ -67,7 +67,7 @@ class _CustomTextFormFieldState extends State<CustomTextFormField> {
           ),
         SizedBox(height: 6),
         Padding(
-          padding: const EdgeInsets.only(left: 10, right: 10),
+          padding: const EdgeInsets.only(left: 20, right: 20),
           child: TextFormField(
             controller: _controller,
             obscureText: _isObscure,
@@ -76,8 +76,8 @@ class _CustomTextFormFieldState extends State<CustomTextFormField> {
               filled: true,
               fillColor: const Color.fromRGBO(243, 233, 181, 1),
               contentPadding: const EdgeInsets.symmetric(
-                vertical: 20,
-                horizontal: 20,
+                vertical: 8,
+                horizontal: 12,
               ),
               border: OutlineInputBorder(
                 borderRadius: BorderRadius.circular(14),

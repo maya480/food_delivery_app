@@ -9,9 +9,9 @@
      "Next":"Next",
      "Skip":"Skip",
      "Get Started":"Get Started",
-     "description1":"Order your favorite meals with just a few clicks",
-     "description2":"Order your favorite meals with just a few taps on your phone, anytime and anywhere",
-     "description3":"Get your food delivered quickly and safely, so you can enjoy your meal without waiting",
+    "Discover delicious food delivered to your doorstep":"Discover delicious food delivered to your doorstep",
+     "Order your favorite meals with just a few taps":"Order your favorite meals with just a few taps",
+      "Get your food delivered quickly and safely":"Get your food delivered quickly and safelyr ",
      "Welcome":"Welcome",
      "Please log in to your account.":"Please log in to your account.",
      "Email or Mobile Number":"Email or Mobile Number",
@@ -30,6 +30,11 @@
      "By creating an account, you agree to  our":"By creating an account, you agree to  our",
      "Terms of Service":"Terms of Service",
      "and":"and",
-     "Privacy Policy":"Privacy Policy","Already have an account? ":"Already have an account? "
-
+     "Privacy Policy":"Privacy Policy","Already have an account? ":"Already have an account? ",
+     "Confirm Password ":"Confirm Password ",
+     "Set a new password to regain access to your account.":"Set a new password to regain access to your account.",
+"Set Password":"",
+"Continue":"Continue",
+"Create New Password":"Create New Password",
+"Place your finger on the sensor to set up fingerprint login":"Place your finger on the sensor to set up fingerprint login"
 }

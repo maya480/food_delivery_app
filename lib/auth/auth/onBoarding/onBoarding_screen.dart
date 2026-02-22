@@ -119,28 +119,29 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
 
         SizedBox(height: 28),
 
-        Positioned(
-          bottom: 122,
-          left: 152,
-          // right: 90,
-          child: Center(
-            child: SmoothPageIndicator(
-              controller: pageController,
-              count: data.length,
-              effect: ExpandingDotsEffect(
-                activeDotColor: seconderyColor,
-                dotColor: Colors.grey.shade300,
-                dotHeight: 8,
-                dotWidth: 8,
-                spacing: 10,
+        SafeArea(
+          child: Padding(
+            padding: const EdgeInsets.only(bottom: 120),
+            child: Align(
+              alignment: AlignmentGeometry.bottomCenter,
+              child: SmoothPageIndicator(
+                controller: pageController,
+                count: data.length,
+                effect: ExpandingDotsEffect(
+                  activeDotColor: seconderyColor,
+                  dotColor: Colors.grey.shade300,
+                  dotHeight: 8,
+                  dotWidth: 8,
+                  spacing: 10,
+                ),
+                onDotClicked: (index) {
+                  pageController.animateToPage(
+                    index,
+                    duration: Duration(milliseconds: 300),
+                    curve: Curves.easeInOut,
+                  );
+                },
               ),
-              onDotClicked: (index) {
-                pageController.animateToPage(
-                  index,
-                  duration: Duration(milliseconds: 300),
-                  curve: Curves.easeInOut,
-                );
-              },
             ),
           ),
         ),
@@ -150,27 +151,30 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           bottom: 50,
           left: 60,
           right: 40,
-          child: CustomOnboardingButtons(
-            text: currentPage == data.length - 1
-                ? "Get Started".tr()
-                : "Next".tr(),
-            onPressed: () async {
-              try {
-                SharedPreferences prefs = await SharedPreferences.getInstance();
-                await prefs.setBool('seenOnboarding', true);
+          child: Center(
+            child: CustomOnboardingButtons(
+              text: currentPage == data.length - 1
+                  ? "Get Started".tr()
+                  : "Next".tr(),
+              onPressed: () async {
+                try {
+                  SharedPreferences prefs =
+                      await SharedPreferences.getInstance();
+                  await prefs.setBool('seenOnboarding', true);
 
-                if (currentPage == data.length - 1) {
-                  Navigator.pushReplacementNamed(context, '/welcome');
-                } else {
-                  pageController.nextPage(
-                    duration: Duration(milliseconds: 300),
-                    curve: Curves.ease,
-                  );
+                  if (currentPage == data.length - 1) {
+                    Navigator.pushReplacementNamed(context, '/welcome');
+                  } else {
+                    pageController.nextPage(
+                      duration: Duration(milliseconds: 300),
+                      curve: Curves.ease,
+                    );
+                  }
+                } on Exception catch (e) {
+                  print("Error in Onboarding button: $e");
                 }
-              } on Exception catch (e) {
-                print("Error in Onboarding button: $e");
-              }
-            },
+              },
+            ),
           ),
         ),
       ],

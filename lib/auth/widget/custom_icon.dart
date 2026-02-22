@@ -34,6 +34,9 @@ class CustomIcon extends StatelessWidget {
             // Handle Fingerprint login tap
           },
           child: InkWell(
+            onTap: () {
+              Navigator.pushNamed(context, '/setfingerprint');
+            },
             child: Image.asset(
               'assets/image/Fingerprint Icon.png',
               height: 40,

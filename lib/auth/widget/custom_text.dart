@@ -8,7 +8,7 @@ class CustomText extends StatelessWidget {
      this.fontsize=16,
      this.color=Colors.black, 
       this.alignment=Alignment.topLeft,  this.fontFamily='',
-        this.fontWeight=FontWeight.normal,
+        this.fontWeight=FontWeight.normal, 
      
     //  this.alignment=Alignment.topLeft,
   });

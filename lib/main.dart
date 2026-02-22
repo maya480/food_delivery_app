@@ -2,11 +2,15 @@ import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:food_delivery/auth/auth/launching/splash_screen.dart';
 import 'package:food_delivery/auth/auth/launching/welcome_screen.dart';
-import 'package:food_delivery/auth/auth/log%20In/logIn_screen.dart' show LoginScreen;
+import 'package:food_delivery/auth/auth/log%20In/logIn_screen.dart'
+    show LoginScreen;
+import 'package:food_delivery/auth/auth/log%20In/set_password.dart';
 // import 'package:food_delivery/auth/auth/lunching/welcome_screen.dart';
 import 'package:food_delivery/auth/auth/onBoarding/onBoarding_screen.dart';
+import 'package:food_delivery/auth/auth/set%20your%20fingerprint/set_fingerprint.dart';
 // import 'package:food_delivery/auth/auth/onBoarding/onBoarding_screen2.dart';
-import 'package:food_delivery/auth/auth/sign%20Up/signUp_screen.dart' show SignupScreen;
+import 'package:food_delivery/auth/auth/sign%20Up/signUp_screen.dart'
+    show SignupScreen;
 // import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:food_delivery/constance.dart';
 import 'package:food_delivery/core/responsive/responsive_wrapper.dart';
@@ -17,7 +21,7 @@ void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await EasyLocalization.ensureInitialized();
 
-  SharedPreferences  prefs= await SharedPreferences.getInstance();
+  SharedPreferences prefs = await SharedPreferences.getInstance();
   bool seenOnboarding = prefs.getBool('seenOnboarding') ?? false;
   runApp(
     EasyLocalization(
@@ -28,15 +32,20 @@ void main() async {
       child: MyApp(seenOnboarding: seenOnboarding),
     ),
   );
- 
 }
 
-class MyApp extends StatelessWidget {
+class MyApp extends StatefulWidget {
   const MyApp({super.key, required this.seenOnboarding});
 
   final bool seenOnboarding;
 
+  @override
+  State<MyApp> createState() => _MyAppState();
+}
+
+class _MyAppState extends State<MyApp> {
   // This widget is the root of your application.
+
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
@@ -56,14 +65,15 @@ class MyApp extends StatelessWidget {
           tablet: child,
         );
       },
-      home: seenOnboarding ? SplashScreen() : OnboardingScreen(),
+      home: widget.seenOnboarding ? SplashScreen() : OnboardingScreen(),
       initialRoute: '/',
       routes: {
         '/welcome': (context) => WelcomeScreen(),
         '/login': (context) => LoginScreen(),
         '/signup': (context) => SignupScreen(),
         '/onboarding': (context) => OnboardingScreen(),
-        // '/onboarding2': (context) => OnboardingScreen2(),
+        '/setpassword': (context) => SetPassword(),
+        '/setfingerprint': (context) => SetFingerprint(),
       },
     );
   }

@@ -3,8 +3,9 @@ import 'package:easy_localization/easy_localization.dart'
     show StringTranslateExtension;
 import 'package:flutter/material.dart';
 import 'package:food_delivery/auth/widget/custom_text.dart';
-import 'package:food_delivery/constance.dart'
-    show cardColor, fonts, seconderyColor;
+import 'package:food_delivery/constance.dart';
+
+    
 
 class CustomTopText extends StatelessWidget {
   const CustomTopText({
