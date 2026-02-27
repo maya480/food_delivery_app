@@ -5,22 +5,26 @@ import 'package:flutter/material.dart';
 import 'package:food_delivery/constance.dart';
 
 class CustomTextFormField extends StatefulWidget {
+
   const CustomTextFormField({
     Key? key,
+    String text = '',
+    String validatText = '',
     this.labelText = '',
     this.hintText = '',
     this.isPassword = false,
     this.controller,
     this.validator,
-    String text = '',
-    required String validatText,
-  }) : super(key: key);
+    Icon? sufixIcon,
+  })  : sufixIcon = sufixIcon ?? const Icon(Icons.import_contacts),
+        super(key: key);
 
   final String labelText;
   final String hintText;
   final bool isPassword;
   final TextEditingController? controller;
   final String? Function(String?)? validator;
+  final Icon sufixIcon;
 
   @override
   State<CustomTextFormField> createState() => _CustomTextFormFieldState();
@@ -41,7 +45,6 @@ class _CustomTextFormFieldState extends State<CustomTextFormField> {
   @override
   void dispose() {
     if (widget.controller == null) {
-      // إذا تم إنشاء controller داخلي، نحرره
       _controller.dispose();
     }
     super.dispose();

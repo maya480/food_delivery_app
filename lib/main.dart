@@ -1,21 +1,26 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
+import 'package:food_delivery/auth/auth/home/home_screen.dart';
+import 'package:food_delivery/auth/auth/my%20order/my_order_%20comleted_screen.dart';
+import 'package:food_delivery/auth/auth/my%20order/my_order_active_screen.dart';
+import 'package:food_delivery/auth/auth/my%20order/my_order_cancelled_screen.dart';
+import 'package:food_delivery/auth/auth/my%20order/my_order_screen.dart';
 import 'package:food_delivery/auth/auth/launching/splash_screen.dart';
+
 import 'package:food_delivery/auth/auth/launching/welcome_screen.dart';
 import 'package:food_delivery/auth/auth/log%20In/logIn_screen.dart'
     show LoginScreen;
 import 'package:food_delivery/auth/auth/log%20In/set_password.dart';
-// import 'package:food_delivery/auth/auth/lunching/welcome_screen.dart';
+
 import 'package:food_delivery/auth/auth/onBoarding/onBoarding_screen.dart';
 import 'package:food_delivery/auth/auth/set%20your%20fingerprint/set_fingerprint.dart';
-// import 'package:food_delivery/auth/auth/onBoarding/onBoarding_screen2.dart';
+
 import 'package:food_delivery/auth/auth/sign%20Up/signUp_screen.dart'
     show SignupScreen;
-// import 'package:flutter_localizations/flutter_localizations.dart';
+
 import 'package:food_delivery/constance.dart';
 import 'package:food_delivery/core/responsive/responsive_wrapper.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-// import 'package:food_delivery/screens/splash_screen.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -74,6 +79,13 @@ class _MyAppState extends State<MyApp> {
         '/onboarding': (context) => OnboardingScreen(),
         '/setpassword': (context) => SetPassword(),
         '/setfingerprint': (context) => SetFingerprint(),
+        '/homescreen': (context) => HomeScreen(),
+        '/myorderscreen': (context) => MyOrderScreen(),
+        '/myorderactivescreen': (context) => MyOrderActiveScreen(),
+        '/myordercompletedscreen': (context) => MyOrdercomletedScreen(),
+        '/myordercancelledscreen': (context) => MyOrderCancelledScreen(),
+
+        // '/profilescreen':(context)=>ProfileScreen(),
       },
     );
   }

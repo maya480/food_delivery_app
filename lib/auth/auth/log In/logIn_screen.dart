@@ -29,15 +29,15 @@ class _LoginScreenState extends State<LoginScreen> {
         preferredSize: Size.fromHeight(120),
         child: AppBar(
           backgroundColor: primeryColor,
-          leadingWidth: 10,
+          leadingWidth: 30,
           centerTitle: true,
           leading: IconButton(
-            padding: EdgeInsets.only(right: 25, top: 15),
+            padding: EdgeInsets.only(left: 25, top: 15),
             onPressed: () {
-              Navigator.pushNamed(context, '/wellcome');
+              Navigator.pushNamed(context, '/welcome');
             },
             icon: Icon(
-              Icons.arrow_forward_ios_outlined,
+              Icons.arrow_forward_ios,
               size: 18,
               color: seconderyColor,
               fontWeight: FontWeight.w500,
@@ -144,7 +144,9 @@ class _LoginScreenState extends State<LoginScreen> {
                               textColor: cardColor,
                               backgrouncolor: seconderyColor,
                               text: 'Log In'.tr(),
-                              onPressed: () {},
+                              onPressed: () {
+                                Navigator.pushNamed(context, '/homescreen');
+                              },
                             ),
                             SizedBox(height: 9),
                             CustomText(

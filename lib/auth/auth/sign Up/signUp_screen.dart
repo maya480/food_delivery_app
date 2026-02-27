@@ -26,26 +26,32 @@ class _SignupScreenState extends State<SignupScreen> {
         child: AppBar(
           centerTitle: true,
           backgroundColor: primeryColor,
-          leading: IconButton(
-            onPressed: () {
-              Navigator.pushNamed(context, '/welcome');
-            },
-            icon: Icon(
-              Icons.arrow_forward_ios_rounded,
-              size: 18,
-              color: seconderyColor,
-              fontWeight: FontWeight.w500,
+          leading: Padding(
+            padding: const EdgeInsets.only(left: 25, top: 15),
+            child: IconButton(
+              onPressed: () {
+                Navigator.pushNamed(context, '/welcome');
+              },
+              icon: Icon(
+                Icons.arrow_forward_ios_rounded,
+                size: 18,
+                color: seconderyColor,
+                fontWeight: FontWeight.w500,
+              ),
             ),
           ),
 
-          title: Text(
-            // textAlign: TextAlign.center,
-            'New Account'.tr(),
-            style: TextStyle(
-              color: cardColor,
-              fontWeight: FontWeight.w700,
-              fontFamily: fonts,
-              fontSize: 22,
+          title: Padding(
+            padding: const EdgeInsets.only(top: 15),
+            child: Text(
+              // textAlign: TextAlign.center,
+              'New Account'.tr(),
+              style: TextStyle(
+                color: cardColor,
+                fontWeight: FontWeight.w700,
+                fontFamily: fonts,
+                fontSize: 22,
+              ),
             ),
           ),
           automaticallyImplyLeading: false,
@@ -157,7 +163,9 @@ class _SignupScreenState extends State<SignupScreen> {
                             textColor: cardColor,
                             backgrouncolor: seconderyColor,
                             text: 'Sign Up'.tr(),
-                            onPressed: () {},
+                            onPressed: () {
+                              Navigator.pushNamed(context, '/homescreen');
+                            },
                           ),
                           SizedBox(height: 5),
                           CustomText(

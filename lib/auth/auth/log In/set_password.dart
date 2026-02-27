@@ -13,32 +13,55 @@ class SetPassword extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       extendBodyBehindAppBar: true,
-      appBar: AppBar(
-        centerTitle: true,
-        leadingWidth: 10,
-        leading: IconButton(
-          onPressed: () {
-            Navigator.pushNamed(context, '/welcome');
-          },
-          icon: Icon(
-            Icons.arrow_forward_ios_outlined,
-            size: 18,
-            fontWeight: FontWeight.w500,
-            color: seconderyColor,
+      appBar: PreferredSize(
+        preferredSize: Size.fromHeight(120),
+        child: AppBar(
+          backgroundColor: primeryColor,
+          // leadingWidth: 10,
+          leading: Padding(
+            padding: const EdgeInsets.only(left: 15, top: 15),
+            child: IconButton(
+              onPressed: () {
+                Navigator.pushNamed(context, '/welcome');
+              },
+              icon: Icon(
+                Icons.arrow_forward_ios,
+                size: 18,
+                fontWeight: FontWeight.w500,
+                color: seconderyColor,
+              ),
+            ),
           ),
-        ),
 
-        title: Text(
-          // textAlign: TextAlign.center,
-          'Set Password'.tr(),
-          style: TextStyle(
-            color: cardColor,
-            fontWeight: FontWeight.w700,
-            fontFamily: fonts,
-            fontSize: 22,
+          // backgroundColor: primeryColor,
+          // // centerTitle: true,
+          // leadingWidth: 10,
+          // leading: IconButton(
+          //   onPressed: () {
+          //     Navigator.pushNamed(context, '/welcome');
+          //   },
+          //   icon: Icon(
+          //     Icons.arrow_forward_ios_outlined,
+          //     size: 18,
+          //     fontWeight: FontWeight.w500,
+          //     color: seconderyColor,
+          //   ),
+          // ),
+          title: Padding(
+            padding: const EdgeInsets.only(top: 15, left: 30),
+            child: Text(
+              // textAlign: TextAlign.center,
+              'Set Password'.tr(),
+              style: TextStyle(
+                color: cardColor,
+                fontWeight: FontWeight.w700,
+                fontFamily: fonts,
+                fontSize: 22,
+              ),
+            ),
           ),
+          automaticallyImplyLeading: false,
         ),
-        automaticallyImplyLeading: false,
       ),
 
       backgroundColor: primeryColor,
@@ -78,7 +101,7 @@ class SetPassword extends StatelessWidget {
                           ),
                         ),
 
-                        SizedBox(height: 17),
+                        SizedBox(height: 30),
                         Column(
                           children: [
                             // SizedBox(height: 7),
@@ -106,19 +129,18 @@ class SetPassword extends StatelessWidget {
                               onPressed: () {},
                             ),
                             SizedBox(height: 170),
-
-                            Align(
-                              alignment: AlignmentGeometry.bottomCenter,
-                              child: Image.asset(
-                                'assets/image/Frame 56.png',
-                                // height: 500,
-                                width: double.infinity,
-                                fit: BoxFit.cover,
-                              ),
-                            ),
                           ],
                         ),
                       ],
+                    ),
+                  ),
+                  Align(
+                    alignment: AlignmentGeometry.bottomCenter,
+                    child: Image.asset(
+                      'assets/image/Frame 56.png',
+                      // height: 500,
+                      width: double.infinity,
+                      fit: BoxFit.cover,
                     ),
                   ),
                 ],

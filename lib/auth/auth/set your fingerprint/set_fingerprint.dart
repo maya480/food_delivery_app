@@ -15,27 +15,33 @@ class SetFingerprint extends StatelessWidget {
         child: AppBar(
           backgroundColor: primeryColor,
           centerTitle: true,
-          title: Text(
-            // textAlign: TextAlign.center,
-            'Set Your Fingerprint '.tr(),
-            style: TextStyle(
-              color: cardColor,
-              fontWeight: FontWeight.w700,
-              fontFamily: fonts,
-              fontSize: 22,
+
+          leading: Padding(
+            padding: const EdgeInsets.only(left: 25, top: 25),
+            child: IconButton(
+              onPressed: () {
+                Navigator.pushNamed(context, '/welcome');
+              },
+              icon: Icon(
+                Icons.arrow_forward_ios,
+                size: 18,
+
+                fontWeight: FontWeight.w500,
+                color: seconderyColor,
+              ),
             ),
           ),
-
-          leading: IconButton(
-            onPressed: () {
-              Navigator.pushNamed(context, '/welcome');
-            },
-            icon: Icon(
-              Icons.arrow_back_ios_new_rounded,
-              size: 18,
-
-              fontWeight: FontWeight.w500,
-              color: seconderyColor,
+          title: Padding(
+            padding: const EdgeInsets.only(top: 15),
+            child: Text(
+              // textAlign: TextAlign.center,
+              'Set Your Fingerprint '.tr(),
+              style: TextStyle(
+                color: cardColor,
+                fontWeight: FontWeight.w700,
+                fontFamily: fonts,
+                fontSize: 22,
+              ),
             ),
           ),
         ),
@@ -88,7 +94,9 @@ class SetFingerprint extends StatelessWidget {
                                   borderRadius: BorderRadius.circular(16),
                                 ),
                               ),
-                              onPressed: () {},
+                              onPressed: () {
+                                Navigator.pushNamed(context, '/homescreen');
+                              },
                               child: Text(
                                 'Continue'.tr(),
                                 style: TextStyle(
@@ -109,7 +117,9 @@ class SetFingerprint extends StatelessWidget {
                                   borderRadius: BorderRadius.circular(16),
                                 ),
                               ),
-                              onPressed: () {},
+                              onPressed: () {
+                                Navigator.pushNamed(context, '/login');
+                              },
                               child: Text(
                                 'Skip'.tr(),
                                 style: TextStyle(

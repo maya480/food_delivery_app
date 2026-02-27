@@ -4,6 +4,7 @@
     "Change Language":"تغيير اللغة",
     "subtitle":"استمتع بأشهى الأطعمة في خطوة واحدة فقط!",
     "Order for Food":"طلب الطعام",
+    "Easy Ordering": "طلب سهل",
     "Easy Payment":" سهولة الدفع",
     "Fast Delivery":"توصيل سريع",
     "Next":"التالي",
@@ -37,6 +38,42 @@
     "Set Password":"تعيين كلمة المرور",
     "Create New Password":"إنشاء كلمة مرور جديدة",
     "Continue":"المتابعة",
-    "Place your finger on the sensor to set up fingerprint login":"ضع إصبعك على المستشعر لإعداد تسجيل الدخول ببصمة الإصبع."
+    "Place your finger on the sensor to set up fingerprint login":"ضع إصبعك على المستشعر لإعداد تسجيل الدخول ببصمة الإصبع.",
+"Good Morning":"صباح الخير",
+ "Rise and shine! It's breakfast time":"انهض وتألق! حان وقت الإفطار",
+ "Best Seller":"الأكثر مبيعًا",
+ "View All":"عرض الكل",
+ "Experience our\ndelicious new dish":"تجربة طبقنا\n الجديد اللذيذ",
+ "30% OFF":"خصم 30%",
+ "Recommend":"موصى به",
+ "My Orders":"طلباتي",
+ "My Profile":"ملفي الشخصي",
+ "Delivery Address":"عنوان التوصيل",
+ "Payment Methods":"طرق الدفع",
+ "Contact Us":"تواصل معنا",
+ "Help & FAQs":"المساعدة والأسئلة الشائعة",
+ "Settings":"الإعدادات",
+ "Log Out":"تسجيل الخروج",
+ "Notifications":"الإشعارات",
+ "We have added\n a product you\n might like":"أضفنا منتجًا قد يعجبك",
+ "One of your\n favorite is on\n promotion.":"أحد عناصر المفضلة لديك عليه عرض",
+ "Your order has\n been delivered":"تم توصيل طلبك",
+ "The delivery is\n on his way":"طلبك في الطريق",
+ "Cart":"السلة",
+ "Your cart is empty":"سلتك فارغة",
+ "Want to add\n something ?":"هل ترغب في إضافة\nمنتجات إلى سلتك؟",
+ "Snacks":"وجبات خفيفة",
+ "Meal":"وجبة",
+ "Vegan":"نباتي",
+ "Dessert":"حلويات",
+ "Drinks":"مشروبات",
+ "  Active  ":"نشطة",
+ "Completed":"مكتملة",
+ "Cancelled":"ملغاة",
+ "     You don't have any\n active orders at this time":"   ليس لديك أي      \n طلبات نشطة حالياً   "
 
+
+
+
+ 
      }

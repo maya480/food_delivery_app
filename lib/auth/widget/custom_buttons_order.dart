@@ -1,0 +1,72 @@
+// ignore_for_file: public_member_api_docs, sort_constructors_first
+import 'package:flutter/material.dart';
+
+import 'package:food_delivery/auth/widget/custom_text.dart';
+import 'package:food_delivery/constance.dart';
+
+class CustomButtonsOrder extends StatefulWidget {
+  CustomButtonsOrder({
+    Key? key,
+    required this.backgroundcolor,
+    required this.text,
+    this.color = Colors.black,
+    this.alignment = Alignment.center,
+    required this.size,
+    required this.onPressed,
+    this.isSelected = false,
+    // required this.index,
+  }) : super(key: key);
+
+  final Color backgroundcolor;
+  final String text;
+  final Color color;
+  final Alignment alignment;
+  final double size;
+  final VoidCallback onPressed;
+  final bool isSelected;
+  // final int index;
+
+  @override
+  State<CustomButtonsOrder> createState() => _CustomButtonsOrderState();
+}
+
+class _CustomButtonsOrderState extends State<CustomButtonsOrder> {
+  // late int index;
+  // static int selectedIndex = 0;
+
+  // late bool isSelected = selectedIndex == index;
+
+  @override
+  Widget build(BuildContext context) {
+    // bool isSelected = selectedIndex == widget.index;
+
+    return Align(
+      alignment: widget.alignment,
+      child: Container(
+        padding: const EdgeInsets.symmetric(vertical: 12),
+        margin: const EdgeInsets.symmetric(horizontal: 4),
+        child: ElevatedButton(
+          style: ElevatedButton.styleFrom(
+            backgroundColor: widget.isSelected ? seconderyColor : forthColore,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(20),
+            ),
+          ),
+          onPressed: () {
+            setState(() {
+              // selectedIndex = widget.index;
+            });
+            widget.onPressed(); // 👈 مهم
+          },
+          child: CustomText(
+            fontsize: widget.size,
+            fontWeight: FontWeight.w400,
+            alignment: Alignment.center,
+            color: widget.isSelected ? cardColor : seconderyColor,
+            text: widget.text,
+          ),
+        ),
+      ),
+    );
+  }
+}

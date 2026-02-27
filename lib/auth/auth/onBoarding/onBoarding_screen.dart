@@ -24,7 +24,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
       "image": "assets/image/1 On Boarding.png",
       "title": "Order for Food".tr(),
       "description": "Discover delicious food delivered to your doorstep".tr(),
-      "icon": "assets/image/Transfer Document icon.png",
+      "icon": "assets/image/Trans.png",
     },
     {
       "image": "assets/image/2 On Boarding.png",
