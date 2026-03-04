@@ -1,8 +1,9 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
-import 'package:food_delivery/auth/widget/custom_buttons.dart';
+// import 'package:food_delivery/auth/widget/custom_buttons.dart';
 import 'package:food_delivery/auth/widget/custom_buttons_order.dart';
-import 'package:food_delivery/auth/widget/custom_text.dart';
+import 'package:food_delivery/auth/widget/custom_card_active.dart';
+// import 'package:food_delivery/auth/widget/custom_text.dart';
 // import 'package:food_delivery/auth/widget/custom_text.dart';
 import 'package:food_delivery/constance.dart';
 
@@ -58,9 +59,9 @@ class MyOrderActiveScreen extends StatelessWidget {
             topRight: Radius.circular(30),
           ),
           child: Container(
-            height:
-                MediaQuery.of(context).size.height -
-                AppBar().preferredSize.height,
+            // height:
+            //     MediaQuery.of(context).size.height -
+            //     AppBar().preferredSize.height,
             decoration: BoxDecoration(color: cardColor),
             child: Material(
               color: cardColor,
@@ -92,7 +93,7 @@ class MyOrderActiveScreen extends StatelessWidget {
                                   backgroundcolor: seconderyColor,
                                   text: '  Active  '.tr(),
                                   color: cardColor,
-                                  size: 15,
+                                  size: 12,
                                   // index: 0,
                                   isSelected: true,
                                 ),
@@ -117,7 +118,7 @@ class MyOrderActiveScreen extends StatelessWidget {
                                   backgroundcolor: forthColore,
                                   text: 'Completed'.tr(),
                                   color: seconderyColor,
-                                  size: 15,
+                                  size: 12,
                                   isSelected: false,
                                   // index: 1,
                                 ),
@@ -138,7 +139,7 @@ class MyOrderActiveScreen extends StatelessWidget {
                                   backgroundcolor: forthColore,
                                   text: 'Cancelled'.tr(),
                                   color: seconderyColor,
-                                  size: 15,
+                                  size: 12,
                                   isSelected: false,
                                   // index: 2,
                                 ),
@@ -154,96 +155,31 @@ class MyOrderActiveScreen extends StatelessWidget {
                           endIndent: 30,
                           height: 0,
                         ),
-                        SizedBox(height: 10),
-                        Row(
-                          mainAxisAlignment: MainAxisAlignment.start,
-                          children: [
-                            Container(
-                              padding: EdgeInsets.only(left: 10),
-                              height: 90,
-                              width: 90,
-                              child: Image.asset(
-                                'assets/image/Rectangle 140.png',
-                              ),
-                            ),
-
-                            Column(
-                              crossAxisAlignment: CrossAxisAlignment.start,
-                              children: [
-                                Row(
-                                  children: [
-                                    CustomText(
-                                      text: 'Strawberry shake',
-                                      fontsize: 20,
-                                      color: thiredColor,
-                                      fontWeight: FontWeight.w600,
-                                    ),
-                                    SizedBox(width: 20),
-
-                                    CustomText(
-                                      text: '\$20.00',
-                                      fontsize: 20,
-                                      color: seconderyColor,
-                                    ),
-                                    SizedBox(height: 4),
-                                  ],
-                                ),
-                                SizedBox(height: 10),
-                                Row(
-                                  children: [
-                                    CustomText(
-                                      text: '29 Nov, 01:20 pm',
-                                      fontWeight: FontWeight.w200,
-                                      color: thiredColor,
-                                      fontsize: 14,
-                                    ),
-                                    SizedBox(width: 80),
-                                    CustomText(
-                                      color: Colors.grey.shade400,
-                                      text: '2 items',
-                                      fontsize: 14,
-                                      fontWeight: FontWeight.w200,
-                                    ),
-                                  ],
-                                ),
-                                SizedBox(height: 7),
-                                Row(
-                                  mainAxisAlignment:
-                                      MainAxisAlignment.spaceBetween,
-                                  children: [
-                                    Align(
-                                      alignment: Alignment.bottomLeft,
-                                      child: CustomButtons(
-                                        padding: EdgeInsets.only(top: 20),
-                                        size: 15,
-                                        text: 'Cancel Order',
-                                        onPressed: () {},
-                                        backgrouncolor: seconderyColor,
-                                        textColor: forthColore,
-                                      ),
-                                    ),
-                                    SizedBox(width: 2),
-                                    Align(
-                                      alignment: Alignment.bottomLeft,
-                                      child: CustomButtons(
-                                        padding: EdgeInsets.only(top: 20),
-                                        size: 15,
-                                        text: 'Track Driver',
-                                        onPressed: () {},
-                                        backgrouncolor: forthColore,
-                                        textColor: seconderyColor,
-                                      ),
-                                    ),
-                                  ],
-                                ),
-                              ],
-                            ),
-                          ],
+                        SizedBox(height: 5),
+                        CustomCardActive(
+                          onPressed: () {
+                            Navigator.pushNamed(context, '/cancelorderscreen');
+                          },
+                          onPressed2: () {
+                            Navigator.pushNamed(context, '/cartscreen');
+                          },
+                          // onpressed2: () {
+                          //   Navigator.pushNamed(context, '/cartscreen');
+                          // },
+                          buttonText1: "Cancel Order".tr(),
+                          buttonText2: "Track Order".tr(),
+                          date: "29 Nov, 01:20 pm",
+                          title1: "Strawberry \nShake".tr(),
+                          title2: "\$20.00",
+                          items: "2 items".tr(),
+                          image: AssetImage('assets/image/Rectangle 140.png'),
+                          // height: 120,
+                          // width: double.infinity,
                         ),
                         SizedBox(height: 10),
-
                         Divider(
                           color: forthColore,
+                          // thickness: 2,
                           indent: 30,
                           endIndent: 30,
                           height: 0,

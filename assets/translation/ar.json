@@ -70,7 +70,91 @@
  "  Active  ":"نشطة",
  "Completed":"مكتملة",
  "Cancelled":"ملغاة",
- "     You don't have any\n active orders at this time":"   ليس لديك أي      \n طلبات نشطة حالياً   "
+ "     You don't have any\n active orders at this time":"   ليس لديك أي      \n طلبات نشطة حالياً   ",
+    "Need to change order items":"تحتاج إلى تغيير عناصر الطلب",
+    "Delivery time is too long":"وقت التوصيل طويل جدًا",
+    "Ordered by mistake":"تم الطلب عن طريق الخطأ",
+    "I changed my mind":"غيرت رأيي",
+     "Other":"آخر",
+     "Other Reason..":"سبب آخر..",
+     "Please select a reason for first":"يرجى اختيار سبب أولاً",
+     "Cancelled Orders":"الطلبات الملغاة",
+     "Your order has been cancelled":"تم إلغاء طلبك",
+
+     "   Please select the reason for canceling \nyour order to help us improve our service :":"   يرجى اختيار سبب إلغاء \n طلبك لمساعدتنا في تحسين خدمتنا :",
+"Submit":"إرسال",
+"If you have any question reach directly to our\ncustomer support":"إذا كان لديك أي سؤال، تواصل مباشرة مع دعم العملاء لدينا",
+"Your order has been successfully\ncancelled":"تم إلغاء طلبك بنجاح",
+"¡Order Cancelled!":"تم إلغاء الطلب!",
+"Strawberry \nShake":"ميلك شيك الفراولة",
+"2 items":"2 عناصر",
+  "Cancel Order":"إلغاء الطلب",
+  "Track Order":"تتبع الطلب",
+    "Chicken Curry":"كاري الدجاج",
+    "Leave a review":"قيّم تجربتك",
+    "Order Again":"اطلب مرة أخرى",
+    "Order delivered":"تم توصيل الطلب",
+    "Bean and \nVegetable Burger":"برجر الفاصوليا والخضروات",
+    "Coffee Latte":"كافيه لاتيه",
+    "1 items":"1 عنصر",
+    "3 items":"3 عناصر",
+    "Leave a Review":"اترك تقييمًا",
+    "Write your review here":"اكتب تقييمك هنا",
+    "Leave us your comment!":"اترك لنا تعليقك!",
+    "We'd love to know what you \n        think of your dish!":"نحن نحب أن نعرف ما تفكر فيه من طبقك!",
+  
+    "Add New Address":"إضافة عنوان جديد",
+    "My Office":"مكتبي",
+    "Parent's House":" منزل الوالدين",
+    "My home":"منزلي",
+    "Apply": "تطبيق",
+"Address": "العنوان",
+"Name": "الاسم",
+"Add New Card": "إضافة بطاقة جديدة",
+"Add Card": "إضافة بطاقة",
+"Card holder name": "اسم حامل البطاقة",
+"Card Number": "رقم البطاقة",
+"Expiry date": "تاريخ الانتهاء",
+"CVV": "رمز التحقق (CVV)",
+"Save Card": "حفظ البطاقة",
+"Customer service": "خدمة العملاء",
+"How Can We Help You?": "كيف يمكننا مساعدتك؟",
+"Notification Setting": "إعدادات الإشعارات",
+"Password Setting": "إعدادات كلمة المرور",
+"Delete Account": "حذف الحساب",
+    "faqs": [
+    {
+      "question": "ماهو YumQuick?",
+      "answer": " YumQuick هو تطبيق لتوصيل الطعام يتيح لك تصفح المطاعم وطلب الوجبات بسهولة."
+    },
+    {
+      "question": "كيف يمكنني تقديم طلب؟",
+      "answer": "اختر مطعمًا، أضف الأصناف إلى سلة التسوق،\n ثم حدد عنوانك وطريقة الدفع، وبعد ذلك قم بتأكيد طلبك."
+    },
+    {
+      "question": "هل يوجد حد أدنى لقيمة الطلب؟",
+      "answer": "نعم، يختلف الحد الأدنى لقيمة الطلب حسب المطعم، ويتم عرضه في صفحة المطعم."
+    }
+  ],
+"General": "عام",
+"Account": "حسابي",
+"Services": "الخدمات",
+ "General Notification": "الإشعارات العامة",
+"Sound": "الصوت",
+"Sound Call": "صوت المكالمات",
+"vibrate": "الاهتزاز",
+"Special Offers": "العروض الخاصة",
+"Payments": "المدفوعات",
+"Promo And Discount": "خصم ترويجي",
+"Cashback": "استرجاع نقدي",
+"Current Password":"",
+"Confirm New Password":"",
+"New Password":"",
+"Fruit and \nBerry Tea":"",
+"Broccoli \nLasagna":""
+
+
+
 
 
 

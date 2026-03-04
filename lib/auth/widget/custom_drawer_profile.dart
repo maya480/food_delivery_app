@@ -1,5 +1,7 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
+import 'package:food_delivery/auth/widget/custom_buttons_order.dart';
+import 'package:food_delivery/auth/widget/custom_text.dart';
 import 'package:food_delivery/constance.dart';
 
 class CustomDrawerProfile extends StatelessWidget {
@@ -112,7 +114,7 @@ class CustomDrawerProfile extends StatelessWidget {
                         style: TextStyle(color: drwColor),
                       ),
                       onTap: () {
-                        Navigator.pop(context);
+                        Navigator.pushNamed(context, '/myprofile');
                         // اعمل حاجة ثانية
                       },
                     ),
@@ -135,7 +137,7 @@ class CustomDrawerProfile extends StatelessWidget {
                         style: TextStyle(color: drwColor),
                       ),
                       onTap: () {
-                        Navigator.pop(context);
+                        Navigator.pushNamed(context, '/deliveryaddresses');
                         // اعمل حاجة ثانية
                       },
                     ),
@@ -158,7 +160,7 @@ class CustomDrawerProfile extends StatelessWidget {
                         style: TextStyle(color: drwColor),
                       ),
                       onTap: () {
-                        Navigator.pop(context);
+                        Navigator.pushNamed(context, '/paymentscreen');
                         // اعمل حاجة ثانية
                       },
                     ),
@@ -181,7 +183,7 @@ class CustomDrawerProfile extends StatelessWidget {
                         style: TextStyle(color: drwColor),
                       ),
                       onTap: () {
-                        Navigator.pop(context);
+                        Navigator.pushNamed(context, '/countentus');
                       },
                     ),
                     SizedBox(height: 2),
@@ -203,7 +205,7 @@ class CustomDrawerProfile extends StatelessWidget {
                         style: TextStyle(color: drwColor),
                       ),
                       onTap: () {
-                        Navigator.pop(context);
+                        Navigator.pushNamed(context, '/faqscreen');
                         // اعمل حاجة ثانية
                       },
                     ),
@@ -226,7 +228,7 @@ class CustomDrawerProfile extends StatelessWidget {
                         style: TextStyle(color: drwColor),
                       ),
                       onTap: () {
-                        Navigator.pop(context);
+                        Navigator.pushNamed(context, '/settingscreen');
                         // اعمل حاجة ثانية
                       },
                     ),
@@ -247,9 +249,15 @@ class CustomDrawerProfile extends StatelessWidget {
                         height: 35,
                         width: 35,
                       ),
-                      title: Text(
-                        'Log Out'.tr(),
-                        style: TextStyle(color: drwColor),
+                      title: InkWell(
+                        onTap: () {
+                          Navigator.pop(context);
+                          showModalBottomSeet(context);
+                        },
+                        child: Text(
+                          'Log Out'.tr(),
+                          style: TextStyle(color: drwColor),
+                        ),
                       ),
                     ),
                     SizedBox(height: 55),
@@ -258,6 +266,75 @@ class CustomDrawerProfile extends StatelessWidget {
               ),
             ),
       ),
+    );
+  }
+
+  Future<dynamic> showModalBottomSeet(BuildContext context) {
+    return showModalBottomSheet(
+      isDismissible: false,
+      enableDrag: false,
+
+      elevation: 10,
+      context: context,
+      builder: (context) {
+        return Container(
+          height: 200,
+          child: Padding(
+            padding: const EdgeInsets.only(top: 10, left: 20, right: 20),
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Center(
+                  child: Text(
+                    'Are you sure you \nwant to log out?'.tr(),
+                    textAlign: TextAlign.center,
+                    style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+                  ),
+                ),
+                SizedBox(height: 15),
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                  children: [
+                    Expanded(
+                      child: CustomButtonsOrder(
+                        text: "Cancel".tr(),
+                        backgroundcolor: forthColore,
+                        color: seconderyColor,
+                        onPressed: () {
+                          Navigator.pushNamedAndRemoveUntil(
+                            context,
+                            '/homescreen',
+                            (route) => false,
+                          );
+                        },
+                        size: 15,
+                      ),
+                    ),
+                    const SizedBox(width: 10),
+                    Expanded(
+                      child: CustomButtonsOrder(
+                        isSelected: true,
+                        text: "Yes, logout".tr(),
+                        backgroundcolor: seconderyColor,
+                        color: forthColore,
+                        onPressed: () {
+                          Navigator.pushNamedAndRemoveUntil(
+                            context,
+                            '/welcomescreen',
+                            (route) => false,
+                          );
+                        },
+                        size: 15,
+                      ),
+                    ),
+                  ],
+                ),
+                SizedBox(height: 20),
+              ],
+            ),
+          ),
+        );
+      },
     );
   }
 }

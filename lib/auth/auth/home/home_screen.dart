@@ -1,6 +1,7 @@
 // import 'package:easy_localization/easy_localization.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
+import 'package:food_delivery/auth/auth/setting/notifecation_setting.dart';
 import 'package:food_delivery/auth/model/products_model.dart';
 import 'package:food_delivery/auth/widget/custom_drawer_profile.dart';
 import 'package:food_delivery/auth/widget/custom_drawer_cart.dart';
@@ -50,10 +51,14 @@ class _HomeScreenState extends State<HomeScreen> {
     productModel(images: 'assets/image/Rectangle 137 (2).png', price: '4.05\$'),
     productModel(images: 'assets/image/Rectangle 128.png', price: '10.7\$'),
   ];
+  final List<Widget> myPages = [NotifecationSetting()];
 
+  // final GlobalKey<ScaffoldState> scaffoldKey = GlobalKey<ScaffoldState>();
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      key: _scaffoldKey,
+      // key: scaffoldKey,
       drawer: Drawer(
         backgroundColor: Colors.transparent,
         child: Builder(
@@ -83,14 +88,17 @@ class _HomeScreenState extends State<HomeScreen> {
               children: [
                 Row(
                   crossAxisAlignment: CrossAxisAlignment.end,
+                  mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                   children: [
                     Expanded(
                       child: SizedBox(
                         height: 30,
                         child: TextFormField(
                           decoration: InputDecoration(
-                            suffixIcon: Icon(
-                              Icons.swap_horizontal_circle_rounded,
+                            suffixIcon: IconButton(
+                              padding: EdgeInsets.only(bottom: 5, top: 5),
+                              onPressed: () {},
+                              icon: Icon(Icons.tune_rounded),
                               color: seconderyColor,
                             ),
                             hintText: 'Search',
@@ -220,7 +228,6 @@ class _HomeScreenState extends State<HomeScreen> {
           ),
         ),
       ),
-      key: _scaffoldKey,
 
       // drawer: context.locale.languageCode == 'en' ? CustomDrawer() : null,
       // endDrawer: context.locale.languageCode == 'ar' ? CustomDrawer() : null,
@@ -256,7 +263,22 @@ class _HomeScreenState extends State<HomeScreen> {
                               return Expanded(
                                 child: InkWell(
                                   onTap: () {
-                                    Navigator.pushNamed(context, '/');
+                                    ListView.builder(
+                                      itemBuilder: (context, index) {
+                                        return ListTile(
+                                          onTap: () {
+                                            Navigator.push(
+                                              context,
+                                              MaterialPageRoute(
+                                                builder: (context) =>
+                                                    myPages[index],
+                                              ),
+                                            );
+                                          },
+                                        );
+                                      },
+                                    );
+                                    // Navigator.pushNamed(context, '/');
                                   },
                                   child: Column(
                                     mainAxisSize: MainAxisSize.min,

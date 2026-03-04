@@ -11,7 +11,7 @@ class CustomButtons extends StatelessWidget {
     required this.onPressed,
     required this.textColor,
     this.size = 18,
-    this.padding = const EdgeInsets.only(left: 80, right: 80),
+    this.padding = const EdgeInsets.only(left: 80, right: 80), 
   }) : super(key: key);
   final Color backgrouncolor;
   final String text;

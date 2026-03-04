@@ -1,6 +1,8 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
+import 'package:food_delivery/auth/auth/my%20order/leave_review.dart';
 import 'package:food_delivery/auth/widget/custom_buttons_order.dart';
+import 'package:food_delivery/auth/widget/custom_card_active.dart';
 import 'package:food_delivery/constance.dart';
 
 class MyOrdercomletedScreen extends StatefulWidget {
@@ -11,6 +13,39 @@ class MyOrdercomletedScreen extends StatefulWidget {
 }
 
 class _MyOrdercomletedScreenState extends State<MyOrdercomletedScreen> {
+  int? selectedReasonIndex;
+  List<String> completedOrders = [
+    'assets/image/Rectangle 134.png',
+    'assets/image/brger.png',
+    'assets/image/Rectangle coffe.png',
+    'assets/image/Rectangle strow.png',
+  ];
+  List<String> completedOrderDates = [
+    '29 Nov, 01:20 pm',
+    '28 Nov, 02:30 pm',
+    '27 Nov, 11:45 am',
+    '26 Nov, 03:15 pm',
+  ];
+  List<String> completedOrderItems = [
+    '2 items'.tr(),
+    '1 item'.tr(),
+    '3 items'.tr(),
+    '2 items'.tr(),
+  ];
+  List<String> completedOrderPrices = [
+    '\$50.00',
+    '\$25.00',
+    '\$75.00',
+    '\$40.00',
+  ];
+  List<String> completedOrderNames = [
+    'Chicken Curry'.tr(),
+    'Bean and \nVegetable Burger'.tr(),
+    'Veggie Pizza'.tr(),
+    'Strawberry Shake'.tr(),
+  ];
+
+  @override
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -60,9 +95,9 @@ class _MyOrdercomletedScreenState extends State<MyOrdercomletedScreen> {
             topRight: Radius.circular(30),
           ),
           child: Container(
-            height:
-                MediaQuery.of(context).size.height -
-                AppBar().preferredSize.height,
+            // height:
+            //     MediaQuery.of(context).size.height -
+            //     AppBar().preferredSize.height,
             decoration: BoxDecoration(color: cardColor),
             child: Material(
               color: cardColor,
@@ -151,10 +186,52 @@ class _MyOrdercomletedScreenState extends State<MyOrdercomletedScreen> {
                             ],
                           ),
                         ),
-                        Text('ooooooo'),
+                        ListView.builder(
+                          shrinkWrap: true,
+                          physics: NeverScrollableScrollPhysics(),
+                          itemCount: completedOrders.length,
+                          itemBuilder: (context, index) {
+                            return Column(
+                              children: [
+                                CustomCardActive(
+                                  onPressed: () {
+                                    Navigator.push(
+                                      context,
+                                      MaterialPageRoute(
+                                        builder: (context) => LeaveReview(
+                                          itemName: completedOrderNames[index],
+                                          itemImage: completedOrders[index],
+                                        ),
+                                      ),
+                                    );
+                                  },
+                                  image: AssetImage(completedOrders[index]),
+                                  title1: completedOrderNames[index],
+                                  title2: completedOrderPrices[index],
+                                  date: completedOrderDates[index],
+                                  items: completedOrderItems[index],
+                                  icon: Icons.check_circle_outline,
+
+                                  buttonText1: 'Leave a review'.tr(),
+                                  buttonText2: 'Order Again'.tr(),
+                                  subtitle: "Order delivered".tr(),
+                                ),
+                                if (index < completedOrders.length - 1)
+                                  Divider(
+                                    thickness: 1,
+                                    indent: 20,
+                                    endIndent: 20,
+                                    color: forthColore,
+                                  ),
+                              ],
+                            );
+                          },
+                        ),
+                        SizedBox(height: 70),
                       ],
                     ),
                   ),
+
                   Align(
                     alignment: Alignment.bottomCenter,
                     child: Image.asset(

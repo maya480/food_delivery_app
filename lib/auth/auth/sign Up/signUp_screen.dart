@@ -82,6 +82,7 @@ class _SignupScreenState extends State<SignupScreen> {
                         children: [
                           // SizedBox(height: 5),
                           CustomTextFormField(
+                               border: BorderRadius.circular(13),
                             labelText: 'Full name'.tr(),
                             hintText: 'Enter your full name'.tr(),
                             validatText: 'Please enter your full name'.tr(),
@@ -90,6 +91,7 @@ class _SignupScreenState extends State<SignupScreen> {
 
                           SizedBox(height: 3),
                           CustomTextFormField(
+                               border: BorderRadius.circular(13),
                             labelText: 'Password'.tr(),
                             hintText: '********',
                             validatText: 'Please enter your password'.tr(),
@@ -97,6 +99,7 @@ class _SignupScreenState extends State<SignupScreen> {
                           ),
                           SizedBox(height: 3),
                           CustomTextFormField(
+                               border: BorderRadius.circular(13),
                             labelText: 'Email '.tr(),
                             hintText: 'example@example.com',
                             validatText: 'Please enter your email '.tr(),
@@ -105,6 +108,7 @@ class _SignupScreenState extends State<SignupScreen> {
                           SizedBox(height: 3),
 
                           CustomTextFormField(
+                               border: BorderRadius.circular(13),
                             labelText: ' Mobile Number'.tr(),
                             hintText: '+963 123 456 789',
                             validatText: 'Please enter your mobile number'.tr(),
@@ -112,6 +116,7 @@ class _SignupScreenState extends State<SignupScreen> {
                           ),
                           SizedBox(height: 3),
                           CustomTextFormField(
+                            border: BorderRadius.circular(13),
                             labelText: 'Date of birth'.tr(),
                             hintText: 'DD / MM /YYYY',
                             validatText: 'Please enter your date of birth'.tr(),

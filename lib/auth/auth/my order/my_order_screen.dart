@@ -65,9 +65,7 @@ class _MyOrderScreenState extends State<MyOrderScreen> {
             topRight: Radius.circular(30),
           ),
           child: Container(
-            height:
-                MediaQuery.of(context).size.height -
-                AppBar().preferredSize.height,
+            width: double.infinity,
             decoration: BoxDecoration(color: cardColor),
             child: Material(
               color: cardColor,
@@ -83,81 +81,92 @@ class _MyOrderScreenState extends State<MyOrderScreen> {
                             top: 20,
                           ),
                           child: Row(
+                            mainAxisSize: MainAxisSize.max,
                             mainAxisAlignment: MainAxisAlignment.center,
                             children: [
                               // Padding(
                               //   padding: const EdgeInsets.only(top: 10, left: 20),
                               Expanded(
-                                child: CustomButtonsOrder(
-                                  onPressed: () {
-                                    setState(() {
-                                      selectedIndex = 0;
-                                    });
-                                    Navigator.pushReplacementNamed(
-                                      context,
-                                      '/myorderactivescreen',
-                                    );
-                                  },
-                                  alignment: Alignment.centerLeft,
-                                  backgroundcolor: forthColore,
-                                  text: '  Active  '.tr(),
-                                  color: seconderyColor,
+                                child: SizedBox(
+                                  width: double.infinity,
+                                  child: CustomButtonsOrder(
+                                    onPressed: () {
+                                      setState(() {
+                                        selectedIndex = 0;
+                                      });
+                                      Navigator.pushReplacementNamed(
+                                        context,
+                                        '/myorderactivescreen',
+                                      );
+                                    },
+                                    alignment: Alignment.centerLeft,
+                                    backgroundcolor: forthColore,
+                                    text: '  Active  '.tr(),
+                                    color: seconderyColor,
 
-                                  size: 15,
-                                  isSelected: selectedIndex == 0,
-                                  // index: 0,
+                                    size: 15,
+                                    isSelected: selectedIndex == 0,
+                                    // index: 0,
+                                  ),
                                 ),
                               ),
                               // ),
-                              SizedBox(width: 3),
+                              SizedBox(width: 5),
                               // Padding(
                               //   padding: const EdgeInsets.only(
                               //     top: 10,
                               //     left: 6,
                               //     right: 6,
                               //   ),
-                              Flexible(
-                                child: CustomButtonsOrder(
-                                  onPressed: () {
-                                    setState(() {
-                                      selectedIndex = 1;
-                                      Navigator.pushReplacementNamed(
-                                        context,
-                                        '/myordercompletedscreen',
-                                      );
-                                    });
-                                  },
-                                  alignment: Alignment.centerLeft,
-                                  backgroundcolor: forthColore,
-                                  isSelected: selectedIndex == 1,
-                                  text: 'Completed'.tr(),
-                                  color: seconderyColor,
-                                  size: 15,
-                                  // index: 1,
+                              Expanded(
+                                child: SizedBox(
+                                  width: double.infinity,
+                                  child: CustomButtonsOrder(
+                                    onPressed: () {
+                                      setState(() {
+                                        selectedIndex = 1;
+                                        Navigator.pushReplacementNamed(
+                                          context,
+                                          '/myordercompletedscreen',
+                                        );
+                                      });
+                                    },
+                                    alignment: Alignment.centerLeft,
+                                    backgroundcolor: forthColore,
+                                    isSelected: selectedIndex == 1,
+                                    text: 'Completed'.tr(),
+                                    color: seconderyColor,
+                                    size: 15,
+                                    // index: 1,
+                                  ),
                                 ),
                               ),
                               // ),
-                              SizedBox(width: 3),
+                              SizedBox(width: 5),
                               // Padding(
                               // padding: const EdgeInsets.only(top: 10, right: 20),
-                              Flexible(
-                                child: CustomButtonsOrder(
-                                  onPressed: () {
-                                    setState(() {
-                                      selectedIndex == 1;
-                                      Navigator.pushReplacementNamed(
-                                        context,
-                                        '/myordercancelledscreen',
-                                      );
-                                    });
-                                  },
-                                  alignment: Alignment.centerLeft,
-                                  backgroundcolor: forthColore,
-                                  isSelected: selectedIndex == 1,
-                                  text: 'Cancelled'.tr(),
-                                  color: seconderyColor,
-                                  size: 15,
-                                  // index: 2,
+                              Expanded(
+                                child: SizedBox(
+                                  // width: double.infinity,
+                                  child: CustomButtonsOrder(
+                                    onPressed: () {
+                                      setState(() {
+                                        selectedIndex == 2;
+                                        Navigator.pushReplacementNamed(
+                                          context,
+                                          '/myordercancelledscreen',
+                                        );
+                                      });
+                                    },
+                                    alignment: Alignment.centerLeft,
+                                    backgroundcolor: forthColore,
+                                    isSelected: selectedIndex == 1,
+                                    text: 'Cancelled'.tr(),
+                                    
+                                    color: seconderyColor,
+                                    size: 15,
+                                    // index: 2,
+                                  ),
                                 ),
                               ),
                             ],

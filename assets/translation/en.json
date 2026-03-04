@@ -69,7 +69,97 @@
 "  Active  ":"  Active  ",
 "Completed":"Completed",
 "Cancelled":"Cancelled",
- "     You don't have any\n active orders at this time": "     You don't have any\n active orders at this time"
+ "     You don't have any\n active orders at this time": "     You don't have any\n active orders at this time",
+  "Need to change order items":"Need to change order items",
+  "Delivery time is too long":"Delivery time is too long",
+     "Ordered by mistake":"Ordered by mistake",
+     "I changed my mind":"I changed my mind",
+     "Other":"Other",
+     "Other Reason..":"Other Reason..",
+     "Please select a reason for first":"Please select a reason for first",
+     "   Please select the reason for canceling \nyour order to help us improve our service :":"   Please select the reason for canceling \nyour order to help us improve our service :",
+     "Cancelled Orders":"Cancelled Orders",
+     "Your order has been cancelled":"Your order has been cancelled",
+"Submit":"Submit",
+"If you have any question reach directly to our\ncustomer support":"If you have any question reach directly to our\ncustomer support",
+"Your order has been successfully\ncancelled":"Your order has been successfully\ncancelled",
+"¡Order Cancelled!":"¡Order Cancelled!",
+"Strawberry \nShake":"Strawberry \nShake",
+"2 items":"2 items",
+  "Cancel Order":"Cancel Order",
+  "Track Order":"Track Order",
+  "Chicken Curry":"Chicken Curry",
+  "Leave a review":"Leave a review",
+  "Order Again":"Order Again",
+  "Order delivered":"Order delivered",
+  "Bean and \nVegetable Burger":"Bean and \nVegetable Burger",
+  "Coffee Latte":"Coffee Latte",
+  "1 items":"1 item",
+  "3 items":"3 items",
+  "Leave a Review":"Leave a Review",
+  
+  "Write your review here":"Write your review here",
+  "Leave us your comment!":"Leave us your comment!",
+  "We'd love to know what you \n        think of your dish!":"We'd love to know what you \n        think of your dish!",
+
+  "Add New Address":"Add New Address",
+  "My Office":"My Office",
+  "Parent's House":"Parent's House",
+  "My home":"My home",
+  "Apply":"'Apply",
+  "Address":"Address",
+  "Name":"Name",
+  "Add New Card":"Add New Card",
+  "Add Card":"Add Card",
+  "Card holder name":"Card holder name",
+  "Card Number":"Card Number",
+  "Expiry date":"Expiry date",
+  "CVV":"CVV",
+  "Save Card":"Save Card",
+  "Customer service":"Customer service",
+  "How Can We Help You?":"How Can We Help You?",
+  "Notification Setting":"Notification Setting",
+  "Password Setting":"Password Setting",
+  "Delete Account":"Delete Account",
+  "faqs": [
+    {
+      "question": "What is YumQuick?",
+      "answer": "YumQuick is a food delivery app that allows you to\n browse restaurants and order meals easily."
+    },
+    {
+      "question": "How do I place an order?",
+      "answer": "Choose a restaurant, add items to your cart,\n select your address and payment method, then confirm your order."
+    },
+    {
+      "question": "Is there a minimum order amount?",
+      "answer": "Yes, the minimum order amount depends \non the restaurant and is shown on its page."
+    }
+  ],
+  "General":"General",
+  "Account":"Account",
+  "Services":"Services",
+    "General Notification":"General Notification",
+  "Sound" :"Sound",
+   "Sound Call" :"Sound Call",
+   "Vibrate":"Vibrate",
+  "Special Offers" :"Special Offers",
+ "Payments" :"Payments",
+ "Promo And Discount":"Promo And Discount",
+   "Cashback" :"Cashback",
+   "Current Password":"Current Password",
+   "Confirm New Password":"Confirm New Password",
+   "New Password":"New Password",
+   "Fruit and \nBerry Tea":"Fruit and \nBerry Tea",
+   "Broccoli \nLasagna":"Broccoli \nLasagna"
+
+      
+
+  
+
+ 
+
+
+
 
 
 

@@ -106,6 +106,7 @@ class SetPassword extends StatelessWidget {
                           children: [
                             // SizedBox(height: 7),
                             CustomTextFormField(
+                                 border: BorderRadius.circular(13),
                               labelText: 'Password'.tr(),
                               hintText: '********',
                               validatText: 'Please enter your Password'.tr(),
@@ -114,6 +115,7 @@ class SetPassword extends StatelessWidget {
 
                             // SizedBox(height: 5),
                             CustomTextFormField(
+                                 border: BorderRadius.circular(13),
                               labelText: 'Confirm Password '.tr(),
                               hintText: '********',
                               validatText: 'Please enter your password'.tr(),

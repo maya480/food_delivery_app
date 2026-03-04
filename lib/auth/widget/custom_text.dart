@@ -4,31 +4,39 @@ import 'package:flutter/material.dart';
 class CustomText extends StatelessWidget {
   const CustomText({
     super.key,
-     this.text='',
-     this.fontsize=16,
-     this.color=Colors.black, 
-      this.alignment=Alignment.topLeft,  this.fontFamily='',
-        this.fontWeight=FontWeight.normal, 
-     
+    this.text = '',
+    this.fontsize = 16,
+    this.color = Colors.black,
+    this.alignment = Alignment.topLeft,
+    this.fontFamily = '',
+    this.fontWeight = FontWeight.normal,
+     this.background,
+    //  this.background=Colors.transparent,
+
     //  this.alignment=Alignment.topLeft,
   });
-final String text;
+  final String text;
   final double fontsize;
   final Color color;
+  final Color? background;
   final Alignment alignment;
   final String fontFamily;
   final FontWeight fontWeight;
   @override
   Widget build(BuildContext context) {
     return Container(
-    alignment: alignment,
-      child: 
-      Text(
-  
-        text, style: TextStyle(
-            fontWeight: fontWeight,
-           color:color, fontSize:fontsize,
-           fontFamily: fontFamily )),
+      alignment: alignment,
+      child: Text(
+        // maxLines: 1,
+        text,
+        style: TextStyle(
+          // backgroundColor:background,
+          fontWeight: fontWeight,
+          color: color,
+          fontSize: fontsize,
+          fontFamily: fontFamily,
+        ),
+      ),
     );
   }
 }

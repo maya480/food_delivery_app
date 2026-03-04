@@ -47,6 +47,7 @@ class _CustomButtonsOrderState extends State<CustomButtonsOrder> {
         margin: const EdgeInsets.symmetric(horizontal: 4),
         child: ElevatedButton(
           style: ElevatedButton.styleFrom(
+            padding: EdgeInsets.only(left: 4, right: 4, top: 1, bottom: 1),
             backgroundColor: widget.isSelected ? seconderyColor : forthColore,
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(20),
@@ -56,7 +57,7 @@ class _CustomButtonsOrderState extends State<CustomButtonsOrder> {
             setState(() {
               // selectedIndex = widget.index;
             });
-            widget.onPressed(); // 👈 مهم
+            widget.onPressed();
           },
           child: CustomText(
             fontsize: widget.size,

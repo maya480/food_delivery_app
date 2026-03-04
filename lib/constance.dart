@@ -10,3 +10,7 @@ final drwColor = Color.fromRGBO(243, 233, 181, 1);
 
 String translations = "assets/translation";
 String fonts = "assets/fonts/LeagueSpartan-Bold.ttf";
+
+class AppImages {
+  static String logo = "assets/image/Card icon.png";
+}

@@ -5,7 +5,6 @@ import 'package:flutter/material.dart';
 import 'package:food_delivery/constance.dart';
 
 class CustomTextFormField extends StatefulWidget {
-
   const CustomTextFormField({
     Key? key,
     String text = '',
@@ -16,8 +15,10 @@ class CustomTextFormField extends StatefulWidget {
     this.controller,
     this.validator,
     Icon? sufixIcon,
-  })  : sufixIcon = sufixIcon ?? const Icon(Icons.import_contacts),
-        super(key: key);
+      required this.border,
+    
+  }) : sufixIcon = sufixIcon ?? const Icon(Icons.import_contacts),
+       super(key: key);
 
   final String labelText;
   final String hintText;
@@ -25,6 +26,7 @@ class CustomTextFormField extends StatefulWidget {
   final TextEditingController? controller;
   final String? Function(String?)? validator;
   final Icon sufixIcon;
+  final BorderRadius border;
 
   @override
   State<CustomTextFormField> createState() => _CustomTextFormFieldState();
@@ -76,6 +78,7 @@ class _CustomTextFormFieldState extends State<CustomTextFormField> {
             obscureText: _isObscure,
             decoration: InputDecoration(
               hintText: widget.hintText,
+              hintStyle: TextStyle(fontSize: 15),
               filled: true,
               fillColor: const Color.fromRGBO(243, 233, 181, 1),
               contentPadding: const EdgeInsets.symmetric(

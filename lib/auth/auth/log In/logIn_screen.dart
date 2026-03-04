@@ -99,6 +99,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           children: [
                             // SizedBox(height: 7),
                             CustomTextFormField(
+                                 border: BorderRadius.circular(13),
                               labelText: 'Email or Mobile Number'.tr(),
                               hintText: 'example@example.com',
                               validatText:
@@ -109,6 +110,7 @@ class _LoginScreenState extends State<LoginScreen> {
 
                             // SizedBox(height: 5),
                             CustomTextFormField(
+                                 border: BorderRadius.circular(13),
                               labelText: 'Password'.tr(),
                               hintText: '********',
                               validatText: 'Please enter your password'.tr(),

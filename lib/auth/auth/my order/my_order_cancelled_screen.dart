@@ -1,6 +1,7 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:food_delivery/auth/widget/custom_buttons_order.dart';
+import 'package:food_delivery/auth/widget/custom_card_active.dart';
 import 'package:food_delivery/constance.dart';
 
 class MyOrderCancelledScreen extends StatefulWidget {
@@ -11,6 +12,20 @@ class MyOrderCancelledScreen extends StatefulWidget {
 }
 
 class _MyOrderCancelledScreenState extends State<MyOrderCancelledScreen> {
+  List<String> cancelledOrders = [
+    'assets/image/Rectangle 133 (1).png',
+    'assets/image/Rectangle fruit.png',
+  ];
+  List<String> cancelledOrderNames = [
+    'Sushi Wave'.tr(),
+    'Fruit and \nBerry Tea'.tr(),
+  ];
+  List<String> cancelledOrderPrices = ['\$ 25.00', '\$ 15.00'];
+
+  List<String> cancelledOrderDates = ['02 Nov, 04:00 pm ', '12 Oct, 03:15 pm '];
+
+  List<String> cancelledOrderItems = ['2 items', '3 items'];
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -85,7 +100,7 @@ class _MyOrderCancelledScreenState extends State<MyOrderCancelledScreen> {
                               Expanded(
                                 child: CustomButtonsOrder(
                                   onPressed: () {
-                                       Navigator.pushReplacementNamed(
+                                    Navigator.pushReplacementNamed(
                                       context,
                                       '/myorderactivescreen',
                                     );
@@ -111,10 +126,10 @@ class _MyOrderCancelledScreenState extends State<MyOrderCancelledScreen> {
                               Flexible(
                                 child: CustomButtonsOrder(
                                   onPressed: () {
-                                      Navigator.pushReplacementNamed(
-                                        context,
-                                        '/myordercompletedscreen',
-                                      );
+                                    Navigator.pushReplacementNamed(
+                                      context,
+                                      '/myordercompletedscreen',
+                                    );
                                   },
                                   alignment: Alignment.centerLeft,
                                   backgroundcolor: forthColore,
@@ -132,10 +147,10 @@ class _MyOrderCancelledScreenState extends State<MyOrderCancelledScreen> {
                               Flexible(
                                 child: CustomButtonsOrder(
                                   onPressed: () {
-                                      Navigator.pushReplacementNamed(
-                                        context,
-                                        '/myordercancelledscreen',
-                                      );
+                                    Navigator.pushReplacementNamed(
+                                      context,
+                                      '/myordercancelledscreen',
+                                    );
                                   },
                                   alignment: Alignment.centerLeft,
                                   backgroundcolor: forthColore,
@@ -150,17 +165,49 @@ class _MyOrderCancelledScreenState extends State<MyOrderCancelledScreen> {
                             ],
                           ),
                         ),
-                        Text('yes'),
+
+                        ListView.builder(
+                          shrinkWrap: true,
+                          physics: NeverScrollableScrollPhysics(),
+                          itemCount: cancelledOrders.length,
+                          itemBuilder: (context, index) {
+                            return Column(
+                              children: [
+                                CustomCardActive(
+                                  image: AssetImage(cancelledOrders[index]),
+                                  title1: cancelledOrderNames[index],
+                                  title2: cancelledOrderPrices[index],
+                                  date: cancelledOrderDates[index],
+                                  items: cancelledOrderItems[index],
+                                  onPressed: () {},
+                                  subtitle: 'Order cancelled'.tr(),
+                                  icon: Icons.check_circle_outline,
+                                  buttonText1: '',
+                                  buttonText2: '',
+                                ),
+                                if (index < cancelledOrders.length)
+                                  Divider(
+                                    thickness: 1,
+                                    indent: 20,
+                                    endIndent: 20,
+                                    color: forthColore,
+                                  ),
+                              ],
+                            );
+                          },
+                        ),
+                        SizedBox(height: 70),
+
+                        Align(
+                          alignment: Alignment.bottomCenter,
+                          child: Image.asset(
+                            'assets/image/Frame 56.png',
+                            // height: 500,
+                            width: double.infinity,
+                            fit: BoxFit.cover,
+                          ),
+                        ),
                       ],
-                    ),
-                  ),
-                  Align(
-                    alignment: Alignment.bottomCenter,
-                    child: Image.asset(
-                      'assets/image/Frame 56.png',
-                      // height: 500,
-                      width: double.infinity,
-                      fit: BoxFit.cover,
                     ),
                   ),
                 ],
