@@ -11,7 +11,9 @@ class CustomButtons extends StatelessWidget {
     required this.onPressed,
     required this.textColor,
     this.size = 18,
-    this.padding = const EdgeInsets.only(left: 80, right: 80), 
+    this.padding = const EdgeInsets.only(left: 80, right: 80),
+     this.isSelected=false,  
+     this.fontWeight=FontWeight.normal,
   }) : super(key: key);
   final Color backgrouncolor;
   final String text;
@@ -19,12 +21,14 @@ class CustomButtons extends StatelessWidget {
   final Color textColor;
   final double size;
   final EdgeInsets padding;
+  final bool isSelected ;
+  final FontWeight fontWeight ;
   // final TextOverflow overflow;
   // final String child;
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: const EdgeInsets.only(left: 80, right: 80),
+      padding: padding,
       child: ElevatedButton(
         style: ElevatedButton.styleFrom(
           backgroundColor: backgrouncolor,
@@ -40,6 +44,8 @@ class CustomButtons extends StatelessWidget {
           fontsize: size,
           text: text,
           color: textColor,
+          
+          
           // overflow: null,
         ),
       ),

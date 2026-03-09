@@ -32,8 +32,14 @@ class _CountentUsState extends State<CountentUs> {
   @override
   Widget build(BuildContext context) {
     return CustomMainScaffold(
+      paddings: EdgeInsets.only(top: 20),
       appbarTitle: 'Contact Us'.tr(),
-      title: 'How Can We Help You?'.tr(),
+      padding: EdgeInsets.only(bottom: 8, top: 9),
+      title: Text(
+        'How Can We Help You?'.tr(),
+        textAlign: TextAlign.start,
+        style: TextStyle(color: seconderyColor, fontSize: 14),
+      ),
 
       child: SingleChildScrollView(
         child: Padding(

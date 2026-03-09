@@ -1,6 +1,7 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:food_delivery/auth/widget/custom_buttons.dart';
+import 'package:food_delivery/auth/widget/custom_buttons_order.dart';
 import 'package:food_delivery/auth/widget/custom_main_scaffold.dart';
 import 'package:food_delivery/auth/widget/custom_textformfieled.dart';
 import 'package:food_delivery/constance.dart';
@@ -21,7 +22,7 @@ class PasswordSetting extends StatelessWidget {
           child: Column(
             children: [
               CustomTextFormField(
-                   border: BorderRadius.circular(13),
+                border: BorderRadius.circular(13),
                 labelText: 'Current Password'.tr(),
                 hintText: '********',
                 // validatText: 'Please enter your password'.tr(),
@@ -50,7 +51,7 @@ class PasswordSetting extends StatelessWidget {
               ),
               SizedBox(height: 10),
               CustomTextFormField(
-                   border: BorderRadius.circular(13),
+                border: BorderRadius.circular(13),
                 labelText: 'New Password'.tr(),
                 hintText: '********',
                 // validatText: 'Please enter your password'.tr(),
@@ -58,17 +59,19 @@ class PasswordSetting extends StatelessWidget {
               ),
               SizedBox(height: 10),
               CustomTextFormField(
-                   border: BorderRadius.circular(13),
+                border: BorderRadius.circular(13),
                 labelText: 'Confirm New Password'.tr(),
                 hintText: '********',
                 // validatText: 'Please enter your password'.tr(),
                 isPassword: true,
               ),
               SizedBox(height: 60),
-              CustomButtons(
+              CustomButtonsOrder(
+                padding: EdgeInsets.symmetric(horizontal: 25),
+                paddings: EdgeInsets.only(left: 10, right: 10),
                 size: 15,
-                textColor: cardColor,
-                backgrouncolor: seconderyColor,
+                color: cardColor,
+                backgroundcolor: seconderyColor,
                 text: 'Change Password'.tr(),
                 onPressed: () {
                   Navigator.pushNamed(context, '/homescreen');

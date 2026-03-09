@@ -7,7 +7,7 @@ class CustomText extends StatelessWidget {
     this.text = '',
     this.fontsize = 16,
     this.color = Colors.black,
-    this.alignment = Alignment.topLeft,
+    this.alignment ,
     this.fontFamily = '',
     this.fontWeight = FontWeight.normal,
      this.background,
@@ -19,7 +19,7 @@ class CustomText extends StatelessWidget {
   final double fontsize;
   final Color color;
   final Color? background;
-  final Alignment alignment;
+  final Alignment? alignment;
   final String fontFamily;
   final FontWeight fontWeight;
   @override

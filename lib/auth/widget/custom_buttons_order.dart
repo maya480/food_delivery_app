@@ -14,6 +14,8 @@ class CustomButtonsOrder extends StatefulWidget {
     required this.size,
     required this.onPressed,
     this.isSelected = false,
+      this.padding= const EdgeInsets.symmetric( vertical: 10),
+        this.paddings=const  EdgeInsets.only(left: 4, right: 4, top: 1, bottom: 1),
     // required this.index,
   }) : super(key: key);
 
@@ -24,6 +26,9 @@ class CustomButtonsOrder extends StatefulWidget {
   final double size;
   final VoidCallback onPressed;
   final bool isSelected;
+  final EdgeInsets? padding;
+   final EdgeInsets? paddings;
+  
   // final int index;
 
   @override
@@ -43,11 +48,11 @@ class _CustomButtonsOrderState extends State<CustomButtonsOrder> {
     return Align(
       alignment: widget.alignment,
       child: Container(
-        padding: const EdgeInsets.symmetric(vertical: 12),
+        padding: widget.padding,
         margin: const EdgeInsets.symmetric(horizontal: 4),
         child: ElevatedButton(
           style: ElevatedButton.styleFrom(
-            padding: EdgeInsets.only(left: 4, right: 4, top: 1, bottom: 1),
+            padding:widget.paddings,
             backgroundColor: widget.isSelected ? seconderyColor : forthColore,
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(20),

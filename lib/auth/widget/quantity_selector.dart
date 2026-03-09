@@ -47,7 +47,7 @@ class _QuantitySelectorState extends State<QuantitySelector> {
         // زر الناقص
         _buildActionBtn(
           icon: Icons.remove,
-          color: quantity > 1 ? inactiveColor : activeColor,
+          color: quantity > 1 ? activeColor : inactiveColor,
           onTap: decrement,
         ),
 

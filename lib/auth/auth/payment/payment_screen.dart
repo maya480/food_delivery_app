@@ -1,6 +1,7 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:food_delivery/auth/widget/custom_buttons.dart';
+import 'package:food_delivery/auth/widget/custom_buttons_order.dart';
 import 'package:food_delivery/auth/widget/custom_main_scaffold.dart';
 import 'package:food_delivery/auth/widget/custom_text.dart';
 import 'package:food_delivery/constance.dart';
@@ -71,14 +72,14 @@ class _PaymentScreenState extends State<PaymentScreen> {
             SizedBox(height: 20),
             Padding(
               padding: const EdgeInsets.all(15),
-              child: CustomButtons(
-                backgrouncolor: forthColore,
+              child: CustomButtonsOrder(
+                backgroundcolor: forthColore,
                 text: 'Add New Card'.tr(),
                 size: 15,
                 onPressed: () {
                   Navigator.pushNamed(context, '/addcard');
                 },
-                textColor: seconderyColor,
+                color: seconderyColor,
               ),
             ),
           ],

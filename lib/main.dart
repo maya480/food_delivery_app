@@ -5,6 +5,7 @@ import 'package:food_delivery/auth/auth/cart/cart_screen.dart';
 import 'package:food_delivery/auth/auth/cart/payment.dart';
 import 'package:food_delivery/auth/auth/cart/sucsses_cart.dart';
 import 'package:food_delivery/auth/auth/cart/track.dart';
+// import 'package:food_delivery/auth/auth/cart/track.dart';
 import 'package:food_delivery/auth/auth/countent%20us/FAQ_screen.dart';
 import 'package:food_delivery/auth/auth/countent%20us/countent_us.dart';
 import 'package:food_delivery/auth/auth/delivery/add_new_addresses.dart';
@@ -26,6 +27,7 @@ import 'package:food_delivery/auth/auth/log%20In/set_password.dart';
 import 'package:food_delivery/auth/auth/onBoarding/onBoarding_screen.dart';
 import 'package:food_delivery/auth/auth/payment/add_card.dart';
 import 'package:food_delivery/auth/auth/payment/payment_screen.dart';
+import 'package:food_delivery/auth/auth/search/search_screen.dart';
 import 'package:food_delivery/auth/auth/set%20your%20fingerprint/set_fingerprint.dart';
 import 'package:food_delivery/auth/auth/setting/delete_accaount.dart';
 import 'package:food_delivery/auth/auth/setting/notifecation_setting.dart';
@@ -35,6 +37,7 @@ import 'package:food_delivery/auth/auth/setting/setting_screen.dart';
 import 'package:food_delivery/auth/auth/sign%20Up/signUp_screen.dart'
     show SignupScreen;
 import 'package:food_delivery/auth/auth/home/my_profile.dart';
+import 'package:food_delivery/auth/auth/search/detail_filter.dart';
 import 'package:food_delivery/auth/widget/custom_main_scaffold.dart';
 
 import 'package:food_delivery/constance.dart';
@@ -90,7 +93,7 @@ class _MyAppState extends State<MyApp> {
           tablet: child,
         );
       },
-      home: widget.seenOnboarding ? HomeScreen() : OnboardingScreen(),
+      home: widget.seenOnboarding ? SplashScreen() : OnboardingScreen(),
       initialRoute: '/',
       routes: {
         '/welcome': (context) => WelcomeScreen(),
@@ -125,7 +128,10 @@ class _MyAppState extends State<MyApp> {
         '/payment': (context) => Payment(),
         '/sucssescart': (context) => SucssesCart(),
         '/track': (context) => Track(),
-     
+
+        // '/filter': (context) => DetailFilter(),
+        '/search': (context) => SearchScreen(),
+
         // 'animatedcancelicon': (context) => AnimatedCancelIcon(),
 
         // '/profilescreen':(context)=>ProfileScreen(),

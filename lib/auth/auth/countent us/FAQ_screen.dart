@@ -70,8 +70,14 @@ class _FaqScreenState extends State<FaqScreen> {
   @override
   Widget build(BuildContext context) {
     return CustomMainScaffold(
+      paddings: EdgeInsets.only(top: 13),
       appbarTitle: 'Help & FAQs'.tr(),
-      title: 'How Can We Help You?'.tr(),
+      padding: EdgeInsets.only(top: 1),
+      title: Text(
+        'How Can We Help You?'.tr(),
+        textAlign: TextAlign.start,
+        style: TextStyle(color: seconderyColor, fontSize: 14),
+      ),
       child: Padding(
         padding: const EdgeInsets.all(20),
         child: Column(
@@ -204,14 +210,14 @@ class _FaqScreenState extends State<FaqScreen> {
                         showTrailingIcon: true,
                         iconColor: seconderyColor,
                         title: Text(
-                          item["question"]!.tr(),
+                          item["question".tr()]!.tr(),
                           style: TextStyle(color: seconderyColor),
                         ),
                         children: [
                           Padding(
                             padding: const EdgeInsets.all(16),
                             child: Text(
-                              item["answer"]!.tr(),
+                              item["answer".tr()]!.tr(),
                               style: TextStyle(fontWeight: FontWeight.w500),
                             ),
                           ),

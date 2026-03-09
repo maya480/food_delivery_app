@@ -1,5 +1,6 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
+import 'package:food_delivery/auth/auth/cart/track.dart';
 import 'package:food_delivery/constance.dart';
 import 'package:lottie/lottie.dart';
 
@@ -79,7 +80,7 @@ class _SucssesCartState extends State<SucssesCart> {
                       ),
                       // SizedBox(height: 4),
                       Text(
-                        'Delivery by Thu, 29th, 4:00 PM',
+                        'Delivery by Thu, 29th, 4:00 PM'.tr(),
                         style: TextStyle(
                           fontSize: 14,
                           fontWeight: FontWeight.bold,
@@ -88,10 +89,13 @@ class _SucssesCartState extends State<SucssesCart> {
                       SizedBox(height: 10),
                       TextButton(
                         onPressed: () {
-                          Navigator.pushNamed(context, '/track');
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(builder: (context) => Track()),
+                          );
                         },
                         child: Text(
-                          'Track my order'.tr(),
+                          'Track Your Order'.tr(),
                           style: TextStyle(fontSize: 17, color: seconderyColor),
                         ),
                       ),

@@ -6,7 +6,7 @@ import 'package:food_delivery/auth/widget/custom_buttons_order.dart';
 import 'package:food_delivery/auth/widget/custom_text.dart';
 import 'package:food_delivery/constance.dart';
 
-class LeaveReview extends StatelessWidget {
+class LeaveReview extends StatefulWidget {
   const LeaveReview({
     super.key,
     required this.itemName,
@@ -14,6 +14,13 @@ class LeaveReview extends StatelessWidget {
   });
   final String itemName;
   final String itemImage;
+
+  @override
+  State<LeaveReview> createState() => _LeaveReviewState();
+}
+
+class _LeaveReviewState extends State<LeaveReview> {
+  double rating = 0.0;
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -81,13 +88,13 @@ class LeaveReview extends StatelessWidget {
                             Image(
                               height: 130,
                               width: 130,
-                              image: AssetImage(itemImage),
+                              image: AssetImage(widget.itemImage),
                               alignment: Alignment.center,
                             ),
                             SizedBox(height: 18),
                             CustomText(
                               alignment: Alignment.center,
-                              text: itemName.tr(),
+                              text: widget.itemName.tr(),
                               fontsize: 25,
                               fontWeight: FontWeight.w700,
                               color: thiredColor,
@@ -103,18 +110,24 @@ class LeaveReview extends StatelessWidget {
                               color: thiredColor,
                             ),
                             RatingBar.builder(
+                              allowHalfRating: true,
+
+                              glow: false,
+                              itemSize: 25,
                               glowColor: seconderyColor,
-                              initialRating: 0,
-                              unratedColor: seconderyColor,
+                              initialRating: 4,
+                              unratedColor: seconderyColor.withOpacity(0.5),
                               itemBuilder: (BuildContext context, int index) {
                                 return Icon(
-                                  Icons.star_outline_rounded,
+                                  Icons.star_rounded,
                                   color: seconderyColor,
                                   size: 25,
                                 );
                               },
-                              onRatingUpdate: (rating) {
-                                print(rating);
+                              onRatingUpdate: (newRating) {
+                                setState(() {
+                                  rating = newRating; // المستخدم اختار التقييم
+                                });
                               },
                             ),
                             SizedBox(height: 10),
@@ -151,7 +164,12 @@ class LeaveReview extends StatelessWidget {
                                   child: CustomButtonsOrder(
                                     backgroundcolor: forthColore,
                                     text: 'Cancel'.tr(),
-                                    onPressed: () {},
+                                    onPressed: () {
+                                      Navigator.pushNamed(
+                                        context,
+                                        '/homescreen',
+                                      );
+                                    },
                                     color: seconderyColor,
                                     size: 15,
                                   ),

@@ -59,7 +59,7 @@ class Payment extends StatelessWidget {
                 title2: 'Credit Card'.tr(),
                 image: AppImages.logo,
 
-                triling: '*** *** *** 43 /00 /000',
+                triling: '*** *** 43 /00 /000',
                 color: thiredColor,
                 size: 12,
                 background: drwColor,

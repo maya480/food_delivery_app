@@ -97,7 +97,9 @@ class _HomeScreenState extends State<HomeScreen> {
                           decoration: InputDecoration(
                             suffixIcon: IconButton(
                               padding: EdgeInsets.only(bottom: 5, top: 5),
-                              onPressed: () {},
+                              onPressed: () {
+                                Navigator.pushNamed(context, '/search');
+                              },
                               icon: Icon(Icons.tune_rounded),
                               color: seconderyColor,
                             ),
@@ -285,13 +287,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                     children: [
                                       Image.asset(
                                         item.imageBot,
-                                        errorBuilder:
-                                            (context, error, stackTrace) {
-                                              return Icon(
-                                                Icons.broken_image,
-                                                color: Colors.red,
-                                              );
-                                            },
+
                                         height: 60,
                                         // width: 80,
                                         fit: BoxFit.contain,
@@ -309,7 +305,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                             : "Drinks".tr(),
                                         style: TextStyle(
                                           fontFamily: fonts,
-                                          fontSize: 12,
+                                          fontSize: 11,
                                           fontWeight: FontWeight.bold,
                                         ),
                                       ),
@@ -459,11 +455,16 @@ class _HomeScreenState extends State<HomeScreen> {
                         SizedBox(height: 20),
 
                         // Recommend Section
-                        CustomText(
-                          text: 'Recommend'.tr(),
-                          fontsize: 20,
-                          alignment: Alignment.bottomLeft,
-                          fontWeight: FontWeight.w500,
+                        Row(
+                          mainAxisAlignment: MainAxisAlignment.start,
+                          children: [
+                            CustomText(
+                              text: 'Recommend'.tr(),
+                              fontsize: 20,
+                              alignment: Alignment.bottomLeft,
+                              fontWeight: FontWeight.w500,
+                            ),
+                          ],
                         ),
                         SizedBox(height: 15),
 
@@ -562,7 +563,7 @@ class _HomeScreenState extends State<HomeScreen> {
                             },
                           ),
                         ),
-                        SizedBox(height: 20), // مسافة للصورة السفلى
+                        SizedBox(height: 40), // مسافة للصورة السفلى
                       ],
                     ),
                   ),

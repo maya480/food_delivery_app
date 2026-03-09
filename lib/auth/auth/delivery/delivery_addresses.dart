@@ -58,7 +58,7 @@ class DeliveryAddresses extends StatelessWidget {
                 padding: EdgeInsets.symmetric(horizontal: 30),
                 textColor: seconderyColor,
               
-                text: 'Add New Address',
+                text: 'Add New Address'.tr(),
                 size: 15,
                 onPressed: () {
                   Navigator.pushNamed(context, '/addnewadresses');

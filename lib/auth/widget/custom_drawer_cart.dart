@@ -149,7 +149,8 @@ class _CustomDrawerCartState extends State<CustomDrawerCart> {
           SizedBox(height: 30),
           Divider(color: primeryColor, indent: 30, endIndent: 30, height: 0),
 
-          Container(color: seconderyColor, child: CustomOrdering()),
+          Container(color: seconderyColor
+          ,child: CustomOrdering(),),
 
           SizedBox(height: 40),
         ],

@@ -56,17 +56,21 @@ class _CustomCardActiveState extends State<CustomCardActive> {
   int quantity = 0;
   @override
   Widget build(BuildContext context) {
-    return Container(
-      height: 170,
-      width: double.infinity,
-      // height: height,
-      // width: width,
-      margin: EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-      padding: EdgeInsets.all(12),
-      decoration: BoxDecoration(
-        color: widget.cardColor,
-        borderRadius: BorderRadius.circular(20),
-      ),
+    return
+    // Container(
+    //   height: 170,
+    //   width: double.infinity,
+    //   // height: height,
+    //   // width: width,
+    //   margin: EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+    //   padding: EdgeInsets.all(12),
+    //   decoration: BoxDecoration(
+    //     color: widget.cardColor,
+    //     borderRadius: BorderRadius.circular(20),
+    //   ),
+    // child:
+    Padding(
+      padding: const EdgeInsets.only(left: 16, right: 16, top: 8, bottom: 8),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.start,
         // crossAxisAlignment: CrossAxisAlignment.center,
@@ -135,21 +139,23 @@ class _CustomCardActiveState extends State<CustomCardActive> {
                           child: Text(
                             widget.date,
                             style: TextStyle(
-                              fontSize: 13,
+                              fontSize: 12,
                               color: thiredColor.withOpacity(.7),
                             ),
                           ),
                         ),
+                        SizedBox(width: 70),
                         Expanded(
                           child: Text(
+                            textAlign: TextAlign.end,
                             widget.items,
-                            style: TextStyle(fontSize: 13, color: Colors.grey),
+                            style: TextStyle(fontSize: 12, color: Colors.grey),
                           ),
                         ),
                       ],
                     ),
                   ),
-                  // SizedBox(height: 5),
+                  SizedBox(height: 5),
                   Row(
                     children: [
                       Icon(
@@ -161,14 +167,14 @@ class _CustomCardActiveState extends State<CustomCardActive> {
                       Text(
                         widget.subtitle.tr(),
                         style: TextStyle(
-                          fontSize: 16,
+                          fontSize: 14,
                           color: seconderyColor.withOpacity(0.7),
                         ),
                       ),
                     ],
                   ),
 
-                  // SizedBox(height: 15),
+                  SizedBox(height: 5),
 
                   /// Buttons
                   /// Buttons Row
@@ -222,11 +228,11 @@ class _CustomCardActiveState extends State<CustomCardActive> {
                             ),
                           ),
                         // جزء العداد
-                        if (widget.quantityWidget != null)
-                          Flexible(
-                            fit: FlexFit.loose,
-                            child: widget.quantityWidget!,
-                          ),
+                        // if (widget.quantityWidget != null)
+                        //   Flexible(
+                        //     fit: FlexFit.loose,
+                        //     child: widget.quantityWidget!,
+                        //   ),
                       ],
                     ),
                   ),

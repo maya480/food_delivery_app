@@ -27,7 +27,7 @@ class SettingScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return CustomMainScaffold(
-      appbarTitle: 'Settings',
+      appbarTitle: 'Settings'.tr(),
       child: Padding(
         padding: const EdgeInsets.all(20),
         child: Column(

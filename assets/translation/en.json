@@ -150,7 +150,42 @@
    "Confirm New Password":"Confirm New Password",
    "New Password":"New Password",
    "Fruit and \nBerry Tea":"Fruit and \nBerry Tea",
-   "Broccoli \nLasagna":"Broccoli \nLasagna"
+   "Broccoli \nLasagna":"Broccoli \nLasagna",
+   "Price":"Price",
+   "Filter":"Filter",
+"Categories":"Categories",
+"Top Rated":"Top Rated",
+"Cancel":"Cancel",
+"Total":"Total",
+"Checkout":"Checkout",
+"Update Profile":"Update Profile",
+"Change Password":"Change Password",
+"Are you sure you \nwant to log out?":"Are you sure you \nwant to log out?",
+
+
+"Yes, logout":"Yes, logout",
+"You have 2 items in the cart":"You have 2 items in the cart",
+"You have 1 item in the cart":"You have 1 item in the cart",
+"Subtotal":"Subtotal",
+"Tax and Fees":"Tax and Fees",
+"Delivery":"Delivery",
+"Order Summary":"Order Summary",
+"Shipping Address":"Shipping Address",
+"Edit":"Edit",
+"Place Order":"Place Order",
+"Payment Method":"Payment Method",
+"Credit Card":"Credit Card",
+"Delivery Time":"Delivery Time",
+"Track Your Order":"Track Your Order",
+"Estimated Delivery":"Estimated Delivery",
+"Pay Now":"Pay Now",
+"Strawberry Shake":"Strawberry Shake",
+"Broccoli Lasagna":"Broccoli Lasagna",
+"Payment":"Payment",
+"Delivery by Thu, 29th, 4:00 PM":"Delivery by Thu, 29th, 4:00 PM",
+"Return Home":"Return Home",
+"Delivery time":"Delivery time",
+"Sort by":"Sort by"
 
       
 

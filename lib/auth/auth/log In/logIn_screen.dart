@@ -29,15 +29,15 @@ class _LoginScreenState extends State<LoginScreen> {
         preferredSize: Size.fromHeight(120),
         child: AppBar(
           backgroundColor: primeryColor,
-          leadingWidth: 30,
+          leadingWidth: 40,
           centerTitle: true,
           leading: IconButton(
-            padding: EdgeInsets.only(left: 25, top: 15),
+            padding: EdgeInsets.only(left: 25, top: 15, right: 25),
             onPressed: () {
               Navigator.pushNamed(context, '/welcome');
             },
             icon: Icon(
-              Icons.arrow_forward_ios,
+              Icons.arrow_back_ios_new_rounded,
               size: 18,
               color: seconderyColor,
               fontWeight: FontWeight.w500,
@@ -99,7 +99,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           children: [
                             // SizedBox(height: 7),
                             CustomTextFormField(
-                                 border: BorderRadius.circular(13),
+                              border: BorderRadius.circular(13),
                               labelText: 'Email or Mobile Number'.tr(),
                               hintText: 'example@example.com',
                               validatText:
@@ -110,7 +110,7 @@ class _LoginScreenState extends State<LoginScreen> {
 
                             // SizedBox(height: 5),
                             CustomTextFormField(
-                                 border: BorderRadius.circular(13),
+                              border: BorderRadius.circular(13),
                               labelText: 'Password'.tr(),
                               hintText: '********',
                               validatText: 'Please enter your password'.tr(),

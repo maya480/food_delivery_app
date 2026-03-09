@@ -2,7 +2,7 @@ import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:food_delivery/auth/widget/custom_buttons.dart';
 // import 'package:food_delivery/auth/widget/custom_buttons_order.dart';
-import 'package:food_delivery/auth/widget/custom_card_active.dart';
+// import 'package:food_delivery/auth/widget/custom_card_active.dart';
 import 'package:food_delivery/auth/widget/custom_card_cart_drawer.dart';
 import 'package:food_delivery/auth/widget/custom_main_scaffold.dart';
 // import 'package:food_delivery/auth/widget/custom_ordering.dart';
@@ -63,7 +63,7 @@ class CartScreen extends StatelessWidget {
                 fontWeight: FontWeight.w500,
                 fontsize: 17,
               ),
-              SizedBox(width: 190),
+              SizedBox(width: 120),
               Expanded(
                 child: TextButton(
                   style: ButtonStyle(
@@ -72,14 +72,14 @@ class CartScreen extends StatelessWidget {
                   onPressed: () {},
                   child: Text(
                     'Edit'.tr(),
-                    style: TextStyle(color: seconderyColor),
+                    style: TextStyle(fontSize: 12, color: seconderyColor),
                   ),
                 ),
               ),
             ],
           ),
 
-          const SizedBox(height: 5),
+          SizedBox(height: 5),
 
           Divider(thickness: 1, indent: 20, endIndent: 20, color: forthColore),
 
@@ -89,32 +89,52 @@ class CartScreen extends StatelessWidget {
             shrinkWrap: true,
             physics: const NeverScrollableScrollPhysics(),
             itemBuilder: (context, index) {
-              return Column(
-                children: [
-                  CustomCardCartDrawer(
-                    onPressed: () {
-                      Navigator.pushNamed(context, '/cancelorderscreen');
-                    },
-                    buttonText1: "Cancel Order".tr(),
-                    date: orderDate[index],
-                    title1: orderName[index],
-                    title2: orderPrice[index],
-                    items: orderItems[index],
-                    image: AssetImage(order[index]),
-                    quantityWidget: QuantitySelector(),
-                  ),
-                  Divider(
-                    thickness: 1,
-                    indent: 20,
-                    endIndent: 20,
-                    color: forthColore,
-                  ),
-                ],
+              return Padding(
+                padding: const EdgeInsets.only(bottom: 10),
+                child: Column(
+                  children: [
+                    CardContent(
+                      // height: 200,
+                      // // cardType: CardType.page1,
+                      // cardColor: cardColor,
+                      onPressed: () {
+                        Navigator.pushNamed(context, '/cancelorderscreen');
+                      },
+                      buttonText1: "Cancel Order".tr(),
+                      date: orderDate[index],
+                      title1: orderName[index],
+                      // titleColor: seconderyColor,
+                      title2: orderPrice[index],
+                      items: orderItems[index],
+                      isCard: true,
+                      CardImage: Image(image: AssetImage(order[index])),
+                      quantityWidget: QuantitySelector(),
+                      showIcon: true,
+
+                      // isColor: false,
+                      // color: cardColor,
+                    ),
+                    Divider(
+                      thickness: 1,
+                      indent: 20,
+                      endIndent: 20,
+                      color: forthColore,
+                    ),
+                  ],
+                ),
               );
             },
           ),
 
-          const SizedBox(height: 10),
+          // SizedBox(height: 10),
+
+          // DottedLine(
+          //   dashLength: 4,
+          //   dashGapLength: 2,
+          //   lineThickness: 2,
+          //   dashColor: Colors.grey.shade200,
+          // ),
+          const SizedBox(height: 5),
 
           /// 🔹 الحسابات
           ListTile(
@@ -154,6 +174,7 @@ class CartScreen extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 20),
             child: CustomButtons(
+              size: 14,
               backgrouncolor: forthColore,
               text: 'Place Order'.tr(),
               onPressed: () {

@@ -1,6 +1,6 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
-import 'package:food_delivery/auth/auth/home/home_screen.dart';
+// import 'package:food_delivery/auth/auth/home/home_screen.dart';
 import 'package:food_delivery/auth/widget/custom_buttons_order.dart';
 import 'package:food_delivery/auth/widget/custom_main_scaffold.dart';
 import 'package:food_delivery/auth/widget/custom_payment.dart';

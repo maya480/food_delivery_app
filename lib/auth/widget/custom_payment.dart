@@ -45,7 +45,7 @@ class CustomPayment extends StatelessWidget {
               fontWeight: FontWeight.w500,
               fontsize: 17,
             ),
-            SizedBox(width: 110),
+            SizedBox(width: 90),
             Expanded(
               child: subtitle1 != null
                   ? Padding(
@@ -121,12 +121,12 @@ class CustomPayment extends StatelessWidget {
               ],
             ),
             SizedBox(width: 100),
-            Flexible(
+            Expanded(
               child: Padding(
-                padding: const EdgeInsets.only(right: 30, bottom: 20),
+                padding: const EdgeInsets.only(right: 0, bottom: 20),
                 child: Text(
-                  maxLines: 1,
-                  textAlign: TextAlign.right,
+                  // maxLines: 1,
+                  textAlign: TextAlign.start,
                   triling,
                   style: TextStyle(
                     fontWeight: FontWeight.w500,
