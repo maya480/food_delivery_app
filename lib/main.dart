@@ -1,46 +1,45 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
-import 'package:food_delivery/auth/auth/cart/cart_screen.dart';
+import 'package:food_delivery/screen/cart/cart_screen.dart';
 // import 'package:food_delivery/auth/auth/cart/cheakout.dart';
-import 'package:food_delivery/auth/auth/cart/payment.dart';
-import 'package:food_delivery/auth/auth/cart/sucsses_cart.dart';
-import 'package:food_delivery/auth/auth/cart/track.dart';
+import 'package:food_delivery/screen/cart/payment.dart';
+import 'package:food_delivery/screen/cart/sucsses_cart.dart';
+import 'package:food_delivery/screen/cart/track.dart';
 // import 'package:food_delivery/auth/auth/cart/track.dart';
-import 'package:food_delivery/auth/auth/countent%20us/FAQ_screen.dart';
-import 'package:food_delivery/auth/auth/countent%20us/countent_us.dart';
-import 'package:food_delivery/auth/auth/delivery/add_new_addresses.dart';
-import 'package:food_delivery/auth/auth/delivery/delivery_addresses.dart';
-import 'package:food_delivery/auth/auth/home/home_screen.dart';
-import 'package:food_delivery/auth/auth/my%20order/cancelled_order_screen.dart';
-import 'package:food_delivery/auth/auth/my%20order/leave_review.dart';
-import 'package:food_delivery/auth/auth/my%20order/my_order_%20comleted_screen.dart';
-import 'package:food_delivery/auth/auth/my%20order/my_order_active_screen.dart';
-import 'package:food_delivery/auth/auth/my%20order/my_order_cancelled_screen.dart';
-import 'package:food_delivery/auth/auth/my%20order/my_order_screen.dart';
-import 'package:food_delivery/auth/auth/launching/splash_screen.dart';
+import 'package:food_delivery/screen/countent%20us/FAQ_screen.dart';
+import 'package:food_delivery/screen/countent%20us/countent_us.dart';
+import 'package:food_delivery/screen/delivery/add_new_addresses.dart';
+import 'package:food_delivery/screen/delivery/delivery_addresses.dart';
+import 'package:food_delivery/screen/home/home_screen.dart';
+import 'package:food_delivery/screen/my%20order/cancelled_order_screen.dart';
+import 'package:food_delivery/screen/my%20order/leave_review.dart';
+import 'package:food_delivery/screen/my%20order/my_order_%20comleted_screen.dart';
+import 'package:food_delivery/screen/my%20order/my_order_active_screen.dart';
+import 'package:food_delivery/screen/my%20order/my_order_cancelled_screen.dart';
+import 'package:food_delivery/screen/my%20order/my_order_screen.dart';
+import 'package:food_delivery/screen/launching/splash_screen.dart';
 
-import 'package:food_delivery/auth/auth/launching/welcome_screen.dart';
-import 'package:food_delivery/auth/auth/log%20In/logIn_screen.dart'
+import 'package:food_delivery/screen/launching/welcome_screen.dart';
+import 'package:food_delivery/screen/log%20In/logIn_screen.dart'
     show LoginScreen;
-import 'package:food_delivery/auth/auth/log%20In/set_password.dart';
+import 'package:food_delivery/screen/log%20In/set_password.dart';
 
-import 'package:food_delivery/auth/auth/onBoarding/onBoarding_screen.dart';
-import 'package:food_delivery/auth/auth/payment/add_card.dart';
-import 'package:food_delivery/auth/auth/payment/payment_screen.dart';
-import 'package:food_delivery/auth/auth/search/search_screen.dart';
-import 'package:food_delivery/auth/auth/set%20your%20fingerprint/set_fingerprint.dart';
-import 'package:food_delivery/auth/auth/setting/delete_accaount.dart';
-import 'package:food_delivery/auth/auth/setting/notifecation_setting.dart';
-import 'package:food_delivery/auth/auth/setting/password_setting.dart';
-import 'package:food_delivery/auth/auth/setting/setting_screen.dart';
+import 'package:food_delivery/screen/onBoarding/onBoarding_screen.dart';
+import 'package:food_delivery/screen/payment/add_card.dart';
+import 'package:food_delivery/screen/payment/payment_screen.dart';
+import 'package:food_delivery/screen/search/search_screen.dart';
+import 'package:food_delivery/screen/set%20your%20fingerprint/set_fingerprint.dart';
+import 'package:food_delivery/screen/setting/delete_accaount.dart';
+import 'package:food_delivery/screen/setting/notifecation_setting.dart';
+import 'package:food_delivery/screen/setting/password_setting.dart';
+import 'package:food_delivery/screen/setting/setting_screen.dart';
 
-import 'package:food_delivery/auth/auth/sign%20Up/signUp_screen.dart'
+import 'package:food_delivery/screen/sign%20Up/signUp_screen.dart'
     show SignupScreen;
-import 'package:food_delivery/auth/auth/home/my_profile.dart';
-import 'package:food_delivery/auth/auth/search/detail_filter.dart';
-import 'package:food_delivery/auth/widget/custom_main_scaffold.dart';
+import 'package:food_delivery/screen/home/my_profile.dart';
+import 'package:food_delivery/widget/custom_main_scaffold.dart';
 
-import 'package:food_delivery/constance.dart';
+import 'package:food_delivery/core/constance.dart';
 // import 'package:food_delivery/core/animated_cancel_icon.dart';
 import 'package:food_delivery/core/responsive/responsive_wrapper.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -93,7 +92,7 @@ class _MyAppState extends State<MyApp> {
           tablet: child,
         );
       },
-      home: widget.seenOnboarding ? SplashScreen() : OnboardingScreen(),
+      home: widget.seenOnboarding ? HomeScreen() : OnboardingScreen(),
       initialRoute: '/',
       routes: {
         '/welcome': (context) => WelcomeScreen(),
@@ -112,7 +111,7 @@ class _MyAppState extends State<MyApp> {
         '/leaveareviewscreen': (context) =>
             LeaveReview(itemImage: "", itemName: ""),
         '/customMainScaffold': (context) =>
-            CustomMainScaffold(appbarTitle: '', child: Container()),
+            CustomMainScaffold(appbarTitle: '', child: Container(),childs: Container(),),
         '/myprofile': (context) => MyProfile(),
         '/deliveryaddresses': (context) => DeliveryAddresses(),
         '/addnewadresses': (context) => AddNewAddresses(),
