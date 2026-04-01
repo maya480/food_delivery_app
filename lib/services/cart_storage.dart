@@ -66,13 +66,16 @@ class CartStorage {
 
     return cart;
   }
-  Future<void>updateQuantity(int index, int newQuantity) async {
-final cart =await getCart();
-cart[index] = cart[index].copyWith(quantity: newQuantity);
+Future<void> updateQuantity(int id, int newQuantity) async {
+  final cart = await getCart();
 
+  final index = cart.indexWhere((item) => item.id == id);
 
+  if (index != -1) {
+    cart[index] = cart[index].copyWith(quantity: newQuantity);
     await saveCartItems(cart);
   }
+}
 
 /// زيادة كمية عنصر
 Future<void> incrementQuantity(String id) async {
