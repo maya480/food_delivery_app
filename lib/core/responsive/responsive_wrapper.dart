@@ -23,11 +23,11 @@ class ResponsiveWrapper extends StatelessWidget {
     final Widget desktop;
     final Widget tablet;
     const ResponsiveWrapper({
-      Key? key,
+      super.key,
       required this.mobile,
       required this.desktop,
       required this.tablet,
-    }) : super(key: key);
+    });
     @override
     Widget build(BuildContext context) {
       final screenWidth = MediaQuery.of(context).size.width;

@@ -25,7 +25,7 @@ class _SucssesCartState extends State<SucssesCart> {
               top: 20,
               left: 20,
               child: IconButton(
-                icon: Icon(Icons.arrow_back_ios, color: seconderyColor),
+                icon: const Icon(Icons.arrow_back_ios, color: seconderyColor),
                 onPressed: () => Navigator.pop(context),
               ),
             ),
@@ -52,7 +52,7 @@ class _SucssesCartState extends State<SucssesCart> {
                       Text(
                         textAlign: TextAlign.center,
                         '¡Order Cancelled!'.tr(),
-                        style: TextStyle(
+                        style: const TextStyle(
                           fontSize: 20,
                           fontWeight: FontWeight.bold,
                           color: thiredColor,
@@ -63,7 +63,7 @@ class _SucssesCartState extends State<SucssesCart> {
 
                       // النص الفرعي
                       Padding(
-                        padding: EdgeInsets.only(
+                        padding: const EdgeInsets.only(
                           left: 40,
                           right: 40,
                           bottom: 40,
@@ -81,27 +81,27 @@ class _SucssesCartState extends State<SucssesCart> {
                       // SizedBox(height: 4),
                       Text(
                         'Delivery by Thu, 29th, 4:00 PM'.tr(),
-                        style: TextStyle(
+                        style: const TextStyle(
                           fontSize: 14,
                           fontWeight: FontWeight.bold,
                         ),
                       ),
-                      SizedBox(height: 10),
+                      const SizedBox(height: 10),
                       TextButton(
                         onPressed: () {
                           Navigator.push(
                             context,
-                            MaterialPageRoute(builder: (context) => Track()),
+                            MaterialPageRoute(builder: (context) => const Track()),
                           );
                         },
                         child: Text(
                           'Track Your Order'.tr(),
-                          style: TextStyle(fontSize: 17, color: seconderyColor),
+                          style: const TextStyle(fontSize: 17, color: seconderyColor),
                         ),
                       ),
                     ],
                   ),
-                  SizedBox(height: 60),
+                  const SizedBox(height: 60),
 
                   // const Spacer(flex: 1),
 
@@ -116,7 +116,7 @@ class _SucssesCartState extends State<SucssesCart> {
                       'If you have any question reach directly to our\ncustomer support'
                           .tr(),
                       textAlign: TextAlign.center,
-                      style: TextStyle(
+                      style: const TextStyle(
                         fontSize: 15,
                         fontWeight: FontWeight.w500,
                         color: thiredColor,

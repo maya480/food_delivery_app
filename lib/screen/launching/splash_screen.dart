@@ -30,10 +30,10 @@ class _SplashScreenState extends State<SplashScreen> {
                   }
                 },
               )
-              .fadeIn(duration: Duration(milliseconds: 500))
+              .fadeIn(duration: const Duration(milliseconds: 500))
               .fadeOut(
-                delay: Duration(seconds: 2),
-                duration: Duration(milliseconds: 500),
+                delay: const Duration(seconds: 2),
+                duration: const Duration(milliseconds: 500),
               ),
         ),
       ),

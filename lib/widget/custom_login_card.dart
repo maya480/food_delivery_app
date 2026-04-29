@@ -7,7 +7,7 @@ import 'package:food_delivery/core/constance.dart';
 
 class CustomLoginCard extends StatelessWidget {
   const CustomLoginCard({
-    Key? key,
+    super.key,
     required this.title,
     this.description = '',
 
@@ -15,7 +15,7 @@ class CustomLoginCard extends StatelessWidget {
     this.text = '',
 
     // this.Text='',
-  }) : super(key: key);
+  });
 
   final String title;
   final String description;
@@ -40,7 +40,7 @@ class CustomLoginCard extends StatelessWidget {
             fontFamily: fonts,
           ),
         ),
-        SizedBox(height: 20),
+        const SizedBox(height: 20),
         Text(
           description,
           // textAlign: TextAlign.left,

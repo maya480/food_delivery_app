@@ -18,7 +18,7 @@ import 'package:food_delivery/core/constance.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class HomeScreen extends StatefulWidget {
-  HomeScreen({super.key});
+  const HomeScreen({super.key});
 
   @override
   State<HomeScreen> createState() => _HomeScreenState();
@@ -63,7 +63,7 @@ class _HomeScreenState extends State<HomeScreen> {
     productModel(images: 'assets/image/Rectangle 137 (2).png', price: '4.05\$'),
     productModel(images: 'assets/image/Rectangle 128.png', price: '10.7\$'),
   ];
-  final List<Widget> myPages = [NotifecationSetting()];
+  final List<Widget> myPages = [const NotifecationSetting()];
   int selectedIndex = 0;
   void loadfavourit() async {
     List<Favourite> favourite = await FavouriteStorage().getFavourites();
@@ -95,22 +95,22 @@ class _HomeScreenState extends State<HomeScreen> {
         child: Builder(
           builder: (context) {
             if (selectedDrawer == 1) {
-              return CustomDrawerCart();
+              return const CustomDrawerCart();
             } else if (selectedDrawer == 2) {
-              return CustomDrawerRing();
+              return const CustomDrawerRing();
             } else {
-              return CustomDrawerProfile();
+              return const CustomDrawerProfile();
             }
           },
         ),
       ),
 
-      endDrawer: Drawer(),
+      endDrawer: const Drawer(),
       appBar: PreferredSize(
-        preferredSize: Size.fromHeight(175), // نفس ارتفاع الكونتينر
+        preferredSize: const Size.fromHeight(175), // نفس ارتفاع الكونتينر
         child: AppBar(
           centerTitle: true,
-          actions: [SizedBox.shrink()],
+          actions: const [SizedBox.shrink()],
           automaticallyImplyLeading: false,
           backgroundColor: primeryColor,
           flexibleSpace: Padding(
@@ -127,14 +127,14 @@ class _HomeScreenState extends State<HomeScreen> {
                         child: TextFormField(
                           decoration: InputDecoration(
                             suffixIcon: IconButton(
-                              padding: EdgeInsets.only(bottom: 5, top: 5),
+                              padding: const EdgeInsets.only(bottom: 5, top: 5),
                               onPressed: () {
                                 Navigator.pushNamed(context, '/search');
                               },
-                              icon: Icon(Icons.tune_rounded, size: 19),
+                              icon: const Icon(Icons.tune_rounded, size: 19),
                               color: seconderyColor,
                             ),
-                            hintText: 'Search',
+                            hintText: 'Search'.tr(),
                             hintStyle: TextStyle(
                               fontSize: 14,
                               color: Colors.grey.shade500,
@@ -149,7 +149,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         ),
                       ),
                     ),
-                    SizedBox(width: 5),
+                    const SizedBox(width: 5),
                     Row(
                       children: [
                         IconButton(
@@ -166,7 +166,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
                             _scaffoldKey.currentState?.openDrawer();
                           },
-                          icon: Icon(
+                          icon: const Icon(
                             Icons.shopping_cart_outlined,
                             color: seconderyColor,
                           ),
@@ -187,7 +187,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
                                 _scaffoldKey.currentState?.openDrawer();
                               },
-                              icon: Icon(
+                              icon: const Icon(
                                 Icons.notifications_none_rounded,
                                 color: seconderyColor,
                               ),
@@ -211,7 +211,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
                                 _scaffoldKey.currentState?.openDrawer();
                               },
-                              icon: Icon(
+                              icon: const Icon(
                                 Icons.person_outline_sharp,
                                 color: seconderyColor,
                               ),
@@ -223,7 +223,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   ],
                 ),
 
-                SizedBox(height: 20),
+                const SizedBox(height: 20),
 
                 Padding(
                   padding: const EdgeInsets.only(left: 30, right: 30),
@@ -245,16 +245,16 @@ class _HomeScreenState extends State<HomeScreen> {
                             ),
                           ),
                         ),
-                        SizedBox(height: 4),
+                        const SizedBox(height: 4),
                         Text(
                           "Rise and shine! It's breakfast time".tr(),
-                          style: TextStyle(
+                          style: const TextStyle(
                             fontWeight: FontWeight.w500,
                             color: seconderyColor,
                             fontSize: 14,
                           ),
                         ),
-                        SizedBox(height: 10),
+                        const SizedBox(height: 10),
                       ],
                     ),
                   ),
@@ -346,7 +346,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                         // width: 80,
                                         fit: BoxFit.contain,
                                       ),
-                                      SizedBox(height: 6),
+                                      const SizedBox(height: 6),
                                       Text(
                                         index == 0
                                             ? "Snacks".tr()
@@ -371,7 +371,7 @@ class _HomeScreenState extends State<HomeScreen> {
                           ),
                         ),
 
-                        SizedBox(height: 20),
+                        const SizedBox(height: 20),
 
                         Row(
                           mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -392,8 +392,8 @@ class _HomeScreenState extends State<HomeScreen> {
                                     fontWeight: FontWeight.w600,
                                     color: seconderyColor,
                                   ),
-                                  SizedBox(width: 4),
-                                  Icon(
+                                  const SizedBox(width: 4),
+                                  const Icon(
                                     Icons.arrow_forward_ios,
                                     color: seconderyColor,
                                     size: 14,
@@ -403,12 +403,12 @@ class _HomeScreenState extends State<HomeScreen> {
                             ),
                           ],
                         ),
-                        SizedBox(height: 15),
+                        const SizedBox(height: 15),
 
                         SizedBox(
                           height: 140,
                           child: ListView.builder(
-                            physics: BouncingScrollPhysics(),
+                            physics: const BouncingScrollPhysics(),
                             shrinkWrap: true,
                             scrollDirection: Axis.horizontal,
                             itemCount: 4,
@@ -444,7 +444,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                           ),
                                           child: Text(
                                             " ${products[index].price}",
-                                            style: TextStyle(
+                                            style: const TextStyle(
                                               fontSize: 12,
                                               color: cardColor,
                                             ),
@@ -458,7 +458,7 @@ class _HomeScreenState extends State<HomeScreen> {
                             },
                           ),
                         ),
-                        SizedBox(height: 20),
+                        const SizedBox(height: 20),
 
                         Stack(
                           alignment: Alignment.centerLeft,
@@ -482,7 +482,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                     text: 'Experience our\ndelicious new dish'
                                         .tr(),
                                   ),
-                                  SizedBox(height: 5),
+                                  const SizedBox(height: 5),
                                   CustomText(
                                     color: cardColor,
                                     fontWeight: FontWeight.bold,
@@ -494,7 +494,7 @@ class _HomeScreenState extends State<HomeScreen> {
                             ),
                           ],
                         ),
-                        SizedBox(height: 20),
+                        const SizedBox(height: 20),
 
                         // Recommend Section
                         Row(
@@ -508,13 +508,13 @@ class _HomeScreenState extends State<HomeScreen> {
                             ),
                           ],
                         ),
-                        SizedBox(height: 15),
+                        const SizedBox(height: 15),
 
                         SizedBox(
                           height: 160,
                           child: ListView.builder(
                             scrollDirection: Axis.horizontal,
-                            physics: BouncingScrollPhysics(),
+                            physics: const BouncingScrollPhysics(),
                             shrinkWrap: true,
                             itemCount: product.length,
                             itemBuilder: (BuildContext context, int index) {
@@ -546,9 +546,11 @@ class _HomeScreenState extends State<HomeScreen> {
                                               radius: 15,
                                               backgroundColor: cardColor,
                                               child: IconButton(
-                                                padding: EdgeInsets.all(4),
+                                                padding: const EdgeInsets.all(
+                                                  4,
+                                                ),
                                                 onPressed: () {},
-                                                icon: Icon(
+                                                icon: const Icon(
                                                   Icons.star_border_rounded,
                                                   size: 20,
                                                 ),
@@ -556,7 +558,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                                 color: primeryColor,
                                               ),
                                             ),
-                                            SizedBox(width: 7),
+                                            const SizedBox(width: 7),
                                             IconButton(
                                               icon: Icon(
                                                 allItems[index].isFavourite
@@ -611,7 +613,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                           ),
                                           child: Text(
                                             " ${product[index].price}",
-                                            style: TextStyle(
+                                            style: const TextStyle(
                                               fontSize: 12,
                                               color: cardColor,
                                             ),
@@ -625,7 +627,7 @@ class _HomeScreenState extends State<HomeScreen> {
                             },
                           ),
                         ),
-                        SizedBox(height: 40), // مسافة للصورة السفلى
+                        const SizedBox(height: 40), // مسافة للصورة السفلى
                       ],
                     ),
                   ),

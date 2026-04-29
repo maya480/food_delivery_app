@@ -22,7 +22,7 @@ class _SignupScreenState extends State<SignupScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: PreferredSize(
-        preferredSize: Size.fromHeight(120),
+        preferredSize: const Size.fromHeight(120),
         child: AppBar(
           centerTitle: true,
           backgroundColor: primeryColor,
@@ -32,7 +32,7 @@ class _SignupScreenState extends State<SignupScreen> {
               onPressed: () {
                 Navigator.pushNamed(context, '/welcome');
               },
-              icon: Icon(
+              icon: const Icon(
                 Icons.arrow_forward_ios_rounded,
                 size: 18,
                 color: seconderyColor,
@@ -62,7 +62,7 @@ class _SignupScreenState extends State<SignupScreen> {
 
       body: SafeArea(
         child: ClipRRect(
-          borderRadius: BorderRadius.only(
+          borderRadius: const BorderRadius.only(
             topLeft: Radius.circular(30),
             topRight: Radius.circular(30),
           ),
@@ -70,7 +70,7 @@ class _SignupScreenState extends State<SignupScreen> {
             height:
                 MediaQuery.of(context).size.height -
                 AppBar().preferredSize.height,
-            decoration: BoxDecoration(color: cardColor),
+            decoration: const BoxDecoration(color: cardColor),
             child: Material(
               color: cardColor,
               child: Stack(
@@ -89,7 +89,7 @@ class _SignupScreenState extends State<SignupScreen> {
                             isPassword: false,
                           ),
 
-                          SizedBox(height: 3),
+                          const SizedBox(height: 3),
                           CustomTextFormField(
                                border: BorderRadius.circular(13),
                             labelText: 'Password'.tr(),
@@ -97,7 +97,7 @@ class _SignupScreenState extends State<SignupScreen> {
                             validatText: 'Please enter your password'.tr(),
                             isPassword: true,
                           ),
-                          SizedBox(height: 3),
+                          const SizedBox(height: 3),
                           CustomTextFormField(
                                border: BorderRadius.circular(13),
                             labelText: 'Email '.tr(),
@@ -105,7 +105,7 @@ class _SignupScreenState extends State<SignupScreen> {
                             validatText: 'Please enter your email '.tr(),
                             isPassword: false,
                           ),
-                          SizedBox(height: 3),
+                          const SizedBox(height: 3),
 
                           CustomTextFormField(
                                border: BorderRadius.circular(13),
@@ -114,7 +114,7 @@ class _SignupScreenState extends State<SignupScreen> {
                             validatText: 'Please enter your mobile number'.tr(),
                             isPassword: false,
                           ),
-                          SizedBox(height: 3),
+                          const SizedBox(height: 3),
                           CustomTextFormField(
                             border: BorderRadius.circular(13),
                             labelText: 'Date of birth'.tr(),
@@ -162,7 +162,7 @@ class _SignupScreenState extends State<SignupScreen> {
                             ),
                           ),
 
-                          SizedBox(height: 15),
+                          const SizedBox(height: 15),
 
                           CustomButtons(
                             textColor: cardColor,
@@ -172,7 +172,7 @@ class _SignupScreenState extends State<SignupScreen> {
                               Navigator.pushNamed(context, '/homescreen');
                             },
                           ),
-                          SizedBox(height: 5),
+                          const SizedBox(height: 5),
                           CustomText(
                             text: 'or sign up with'.tr(),
                             alignment: Alignment.center,
@@ -180,8 +180,8 @@ class _SignupScreenState extends State<SignupScreen> {
                             fontsize: 12,
                             fontFamily: fonts,
                           ),
-                          SizedBox(height: 11),
-                          CustomIcon(),
+                          const SizedBox(height: 11),
+                          const CustomIcon(),
 
                           Padding(
                             padding: const EdgeInsets.only(bottom: 10),
@@ -212,7 +212,7 @@ class _SignupScreenState extends State<SignupScreen> {
                               ],
                             ),
                           ),
-                          SizedBox(height: 40),
+                          const SizedBox(height: 40),
                         ],
                       ),
                     ),

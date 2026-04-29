@@ -26,17 +26,17 @@ class _LeaveReviewState extends State<LeaveReview> {
     return Scaffold(
       extendBodyBehindAppBar: true,
       appBar: PreferredSize(
-        preferredSize: Size.fromHeight(120),
+        preferredSize: const Size.fromHeight(120),
         child: AppBar(
           backgroundColor: primeryColor,
           leadingWidth: 40,
           centerTitle: true,
           leading: IconButton(
-            padding: EdgeInsets.only(left: 25, top: 15, right: 30),
+            padding: const EdgeInsets.only(left: 25, top: 15, right: 30),
             onPressed: () {
               Navigator.pushNamed(context, '/myordercompletedscreen');
             },
-            icon: Icon(
+            icon: const Icon(
               Icons.arrow_forward_ios,
               size: 18,
               color: seconderyColor,
@@ -63,7 +63,7 @@ class _LeaveReviewState extends State<LeaveReview> {
       backgroundColor: primeryColor,
       body: SafeArea(
         child: ClipRRect(
-          borderRadius: BorderRadius.only(
+          borderRadius: const BorderRadius.only(
             topLeft: Radius.circular(30),
             topRight: Radius.circular(30),
           ),
@@ -72,7 +72,7 @@ class _LeaveReviewState extends State<LeaveReview> {
             // height:
             //     MediaQuery.of(context).size.height -
             //     AppBar().preferredSize.height,
-            decoration: BoxDecoration(color: cardColor),
+            decoration: const BoxDecoration(color: cardColor),
             child: Material(
               color: cardColor,
               child: Stack(
@@ -84,14 +84,14 @@ class _LeaveReviewState extends State<LeaveReview> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.center,
                           children: [
-                            SizedBox(height: 20),
+                            const SizedBox(height: 20),
                             Image(
                               height: 130,
                               width: 130,
                               image: AssetImage(widget.itemImage),
                               alignment: Alignment.center,
                             ),
-                            SizedBox(height: 18),
+                            const SizedBox(height: 18),
                             CustomText(
                               alignment: Alignment.center,
                               text: widget.itemName.tr(),
@@ -99,7 +99,7 @@ class _LeaveReviewState extends State<LeaveReview> {
                               fontWeight: FontWeight.w700,
                               color: thiredColor,
                             ),
-                            SizedBox(height: 30),
+                            const SizedBox(height: 30),
                             CustomText(
                               alignment: Alignment.center,
                               text:
@@ -118,7 +118,7 @@ class _LeaveReviewState extends State<LeaveReview> {
                               initialRating: 4,
                               unratedColor: seconderyColor.withOpacity(0.5),
                               itemBuilder: (BuildContext context, int index) {
-                                return Icon(
+                                return const Icon(
                                   Icons.star_rounded,
                                   color: seconderyColor,
                                   size: 25,
@@ -130,7 +130,7 @@ class _LeaveReviewState extends State<LeaveReview> {
                                 });
                               },
                             ),
-                            SizedBox(height: 10),
+                            const SizedBox(height: 10),
                             CustomText(
                               alignment: Alignment.center,
                               text: 'Leave us your comment!'.tr(),
@@ -138,7 +138,7 @@ class _LeaveReviewState extends State<LeaveReview> {
                               fontWeight: FontWeight.w100,
                               color: thiredColor,
                             ),
-                            SizedBox(height: 20),
+                            const SizedBox(height: 20),
                             TextField(
                               decoration: InputDecoration(
                                 hintText: 'Write your review here'.tr(),
@@ -156,7 +156,7 @@ class _LeaveReviewState extends State<LeaveReview> {
                               ),
                               maxLines: 2,
                             ),
-                            SizedBox(height: 10),
+                            const SizedBox(height: 10),
                             Row(
                               // mainAxisAlignment: MainAxisAlignment.center,
                               children: [
@@ -174,7 +174,7 @@ class _LeaveReviewState extends State<LeaveReview> {
                                     size: 15,
                                   ),
                                 ),
-                                SizedBox(width: 25),
+                                const SizedBox(width: 25),
                                 Flexible(
                                   child: CustomButtonsOrder(
                                     backgroundcolor: seconderyColor,
@@ -187,7 +187,7 @@ class _LeaveReviewState extends State<LeaveReview> {
                                 ),
                               ],
                             ),
-                            SizedBox(height: 70),
+                            const SizedBox(height: 70),
                           ],
                         ),
                       ),

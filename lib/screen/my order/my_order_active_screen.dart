@@ -57,7 +57,7 @@ class _MyOrderActiveScreenState extends State<MyOrderActiveScreen> {
                         ),
                       ),
                       // ),
-                      SizedBox(width: 3),
+                      const SizedBox(width: 3),
                       // Padding(
                       //   padding: const EdgeInsets.only(
                       //     top: 10,
@@ -82,7 +82,7 @@ class _MyOrderActiveScreenState extends State<MyOrderActiveScreen> {
                         ),
                       ),
                       // ),
-                      SizedBox(width: 3),
+                      const SizedBox(width: 3),
                       // Padding(
                       // padding: const EdgeInsets.only(top: 10, right: 20),
                       Flexible(
@@ -106,17 +106,17 @@ class _MyOrderActiveScreenState extends State<MyOrderActiveScreen> {
                     ],
                   ),
                 ),
-                SizedBox(height: 10),
-                Divider(
+                const SizedBox(height: 10),
+                const Divider(
                   color: forthColore,
                   indent: 30,
                   endIndent: 30,
                   height: 0,
                 ),
-                SizedBox(height: 5),
+                const SizedBox(height: 5),
                 ListView.builder(
                   shrinkWrap: true,
-                  physics: NeverScrollableScrollPhysics(),
+                  physics: const NeverScrollableScrollPhysics(),
                   itemCount: food.length,
                   itemBuilder: (BuildContext context, int index) {
                     final item = food[index];
@@ -147,8 +147,8 @@ class _MyOrderActiveScreenState extends State<MyOrderActiveScreen> {
                     );
                   },
                 ),
-                SizedBox(height: 10),
-                Divider(
+                const SizedBox(height: 10),
+                const Divider(
                   color: forthColore,
                   // thickness: 2,
                   indent: 30,

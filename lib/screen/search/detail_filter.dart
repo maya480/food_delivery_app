@@ -12,11 +12,11 @@ import 'package:food_delivery/core/constance.dart';
 
 class DetailFilter extends StatefulWidget {
   const DetailFilter({
-    Key? key,
+    super.key,
     required this.selectedImageIndex,
     required this.initialPrice,
     this.initialCategory,
-  }) : super(key: key);
+  });
 
   final int selectedImageIndex; // الصورة المختارة
   final double initialPrice;
@@ -90,10 +90,10 @@ class _DetailFilterState extends State<DetailFilter> {
       onPressed: () {
         Navigator.push(
           context,
-          MaterialPageRoute(builder: (context) => SearchScreen()),
+          MaterialPageRoute(builder: (context) => const SearchScreen()),
         );
       },
-      paddings: EdgeInsets.only(right: 20, top: 25),
+      paddings: const EdgeInsets.only(right: 20, top: 25),
       appbarTitle: 'Filter'.tr(),
       child: Padding(
         padding: const EdgeInsets.only(
@@ -117,7 +117,7 @@ class _DetailFilterState extends State<DetailFilter> {
                   ),
                 ],
               ),
-              SizedBox(height: 25),
+              const SizedBox(height: 25),
               // الصور مع Highlight متحرك
               Row(
                 children: image.asMap().entries.map((entry) {
@@ -156,7 +156,7 @@ class _DetailFilterState extends State<DetailFilter> {
                                 ),
                             ],
                           ),
-                          SizedBox(height: 6),
+                          const SizedBox(height: 6),
                           Text(
                             index == 0
                                 ? "Snacks".tr()
@@ -179,14 +179,14 @@ class _DetailFilterState extends State<DetailFilter> {
                   );
                 }).toList(),
               ),
-              SizedBox(height: 3),
-              Divider(
+              const SizedBox(height: 3),
+              const Divider(
                 thickness: 1,
                 color: forthColore,
                 endIndent: 8,
                 indent: 8,
               ),
-              SizedBox(height: 3),
+              const SizedBox(height: 3),
               Row(
                 mainAxisAlignment: MainAxisAlignment.start,
                 children: [
@@ -199,7 +199,7 @@ class _DetailFilterState extends State<DetailFilter> {
                   ),
                 ],
               ),
-              SizedBox(height: 10),
+              const SizedBox(height: 10),
               Row(
                 mainAxisAlignment: MainAxisAlignment.start,
                 children: [
@@ -210,7 +210,7 @@ class _DetailFilterState extends State<DetailFilter> {
                     fontsize: 16,
                     fontFamily: fonts,
                   ),
-                  SizedBox(width: 5),
+                  const SizedBox(width: 5),
                   RatingBar.builder(
                     allowHalfRating: true,
 
@@ -220,7 +220,7 @@ class _DetailFilterState extends State<DetailFilter> {
                     initialRating: 4,
                     unratedColor: seconderyColor.withOpacity(0.5),
                     itemBuilder: (BuildContext context, int index) {
-                      return Icon(
+                      return const Icon(
                         Icons.star_rounded,
                         color: seconderyColor,
                         size: 8,
@@ -235,14 +235,14 @@ class _DetailFilterState extends State<DetailFilter> {
                   ),
                 ],
               ),
-              SizedBox(height: 3),
-              Divider(
+              const SizedBox(height: 3),
+              const Divider(
                 thickness: 1,
                 color: forthColore,
                 endIndent: 8,
                 indent: 8,
               ),
-              SizedBox(height: 3),
+              const SizedBox(height: 3),
               CustomText(
                 text: 'Categories'.tr(),
                 fontWeight: FontWeight.normal,
@@ -250,7 +250,7 @@ class _DetailFilterState extends State<DetailFilter> {
                 fontsize: 14,
                 fontFamily: fonts,
               ),
-              SizedBox(height: 20),
+              const SizedBox(height: 20),
 
               // السعر قابل للتغيير عبر Slider
 
@@ -266,7 +266,7 @@ class _DetailFilterState extends State<DetailFilter> {
 
                   return GridView.builder(
                     shrinkWrap: true,
-                    physics: NeverScrollableScrollPhysics(),
+                    physics: const NeverScrollableScrollPhysics(),
                     gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
                       crossAxisCount: columns,
                       crossAxisSpacing: spacing,
@@ -314,15 +314,15 @@ class _DetailFilterState extends State<DetailFilter> {
                   );
                 },
               ),
-              SizedBox(height: 3),
-              Divider(
+              const SizedBox(height: 3),
+              const Divider(
                 thickness: 1,
                 color: forthColore,
                 endIndent: 8,
                 indent: 8,
               ),
               // SizedBox(height: 20),
-              SizedBox(height: 5),
+              const SizedBox(height: 5),
               CustomText(
                 alignment: Alignment.topLeft,
                 color: seconderyColor,
@@ -339,7 +339,7 @@ class _DetailFilterState extends State<DetailFilter> {
                       showValueIndicator: ShowValueIndicator.never,
                       overlayShape: SliderComponentShape.noOverlay,
                       trackHeight: 8,
-                      thumbShape: RoundSliderThumbShape(enabledThumbRadius: 12),
+                      thumbShape: const RoundSliderThumbShape(enabledThumbRadius: 12),
                     ),
                     child: Slider(
                       activeColor: seconderyColor,
@@ -373,15 +373,15 @@ class _DetailFilterState extends State<DetailFilter> {
                                 : p == prices.last
                                 ? Alignment.centerRight
                                 : Alignment.center,
-                            child: Text('${p}'),
+                            child: Text('$p'),
                           ),
                         );
-                      }).toList(),
+                      }),
                     ],
                   ),
                 ],
               ),
-              SizedBox(height: 80),
+              const SizedBox(height: 80),
 
               // SizedBox(height: 10),
             ],

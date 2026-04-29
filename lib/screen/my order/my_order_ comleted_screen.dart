@@ -85,7 +85,7 @@ class _MyOrdercomletedScreenState extends State<MyOrdercomletedScreen> {
                         ),
                       ),
                       // ),
-                      SizedBox(width: 3),
+                      const SizedBox(width: 3),
                       // Padding(
                       //   padding: const EdgeInsets.only(
                       //     top: 10,
@@ -110,7 +110,7 @@ class _MyOrdercomletedScreenState extends State<MyOrdercomletedScreen> {
                         ),
                       ),
                       // ),
-                      SizedBox(width: 3),
+                      const SizedBox(width: 3),
                       // Padding(
                       // padding: const EdgeInsets.only(top: 10, right: 20),
                       Flexible(
@@ -137,7 +137,7 @@ class _MyOrdercomletedScreenState extends State<MyOrdercomletedScreen> {
                 ),
                 ListView.builder(
                   shrinkWrap: true,
-                  physics: NeverScrollableScrollPhysics(),
+                  physics: const NeverScrollableScrollPhysics(),
                   itemCount: completedOrders.length,
                   itemBuilder: (context, index) {
                     return Column(
@@ -181,7 +181,7 @@ class _MyOrdercomletedScreenState extends State<MyOrdercomletedScreen> {
                           subtitle: "Order delivered".tr(),
                         ),
                         if (index < completedOrders.length - 1)
-                          Divider(
+                          const Divider(
                             thickness: 1,
                             indent: 20,
                             endIndent: 20,
@@ -191,7 +191,7 @@ class _MyOrdercomletedScreenState extends State<MyOrdercomletedScreen> {
                     );
                   },
                 ),
-                SizedBox(height: 50),
+                const SizedBox(height: 50),
               ],
             ),
           ),

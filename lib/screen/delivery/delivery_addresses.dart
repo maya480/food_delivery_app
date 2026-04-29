@@ -36,10 +36,10 @@ class DeliveryAddresses extends StatelessWidget {
                         leading: Image.asset('assets/image/Home Icon.png'),
                         title: Text(addressTypes[index]),
                         subtitle: Text(addresses[index]),
-                        trailing: Icon(Icons.edit_outlined),
+                        trailing: const Icon(Icons.edit_outlined),
                       ),
                       if (index < addressTypes.length - 1)
-                        Divider(
+                        const Divider(
                           thickness: 1,
                           indent: 20,
                           endIndent: 20,
@@ -51,11 +51,11 @@ class DeliveryAddresses extends StatelessWidget {
               ),
             ),
 
-            SizedBox(height: 20),
+            const SizedBox(height: 20),
             Padding(
               padding: const EdgeInsets.all(15),
               child: CustomButtons(
-                padding: EdgeInsets.symmetric(horizontal: 30),
+                padding: const EdgeInsets.symmetric(horizontal: 30),
                 textColor: seconderyColor,
               
                 text: 'Add New Address'.tr(),
@@ -66,7 +66,7 @@ class DeliveryAddresses extends StatelessWidget {
                 backgrouncolor: forthColore,
               ),
             ),
-            SizedBox(height: 150),
+            const SizedBox(height: 150),
           ],
         ),
       ),

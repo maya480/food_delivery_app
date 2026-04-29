@@ -10,9 +10,9 @@ class SettingScreen extends StatelessWidget {
   SettingScreen({super.key});
 
   final List<Widget> myPages = [
-    NotifecationSetting(),
-    PasswordSetting(),
-    DeleteAccaount(),
+    const NotifecationSetting(),
+    const PasswordSetting(),
+    const DeleteAccaount(),
   ];
   List<String> title = [
     'Notification Setting'.tr(),
@@ -20,9 +20,9 @@ class SettingScreen extends StatelessWidget {
     'Delete Account'.tr(),
   ];
   List<ImageProvider> image = [
-    AssetImage('assets/image/Notification Icon.png'),
-    AssetImage('assets/image/Key Icon.png'),
-    AssetImage('assets/image/User Icon.png'),
+    const AssetImage('assets/image/Notification Icon.png'),
+    const AssetImage('assets/image/Key Icon.png'),
+    const AssetImage('assets/image/User Icon.png'),
   ];
   @override
   Widget build(BuildContext context) {
@@ -50,14 +50,14 @@ class SettingScreen extends StatelessWidget {
                         child: ListTile(
                           leading: Image(image: image[index]),
                           title: Text(title[index]),
-                          trailing: Icon(
+                          trailing: const Icon(
                             Icons.keyboard_arrow_down_rounded,
                             color: seconderyColor,
                           ),
                         ),
                       ),
                       if (index < title.length + 1)
-                        Divider(
+                        const Divider(
                           thickness: 1,
                           indent: 20,
                           endIndent: 20,

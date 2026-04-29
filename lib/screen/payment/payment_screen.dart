@@ -6,7 +6,7 @@ import 'package:food_delivery/widget/custom_text.dart';
 import 'package:food_delivery/core/constance.dart';
 
 class PaymentScreen extends StatefulWidget {
-  PaymentScreen({super.key, this.paymentReasons});
+  const PaymentScreen({super.key, this.paymentReasons});
   final paymentReasons;
 
   @override
@@ -23,10 +23,10 @@ class _PaymentScreenState extends State<PaymentScreen> {
     "Google play",
   ];
   List<ImageProvider> paymentReasonsImage = [
-    AssetImage('assets/image/Card icon.png'),
-    AssetImage('assets/image/Mac.png'),
-    AssetImage('assets/image/Paypal.png'),
-    AssetImage('assets/image/Google-play.png'),
+    const AssetImage('assets/image/Card icon.png'),
+    const AssetImage('assets/image/Mac.png'),
+    const AssetImage('assets/image/Paypal.png'),
+    const AssetImage('assets/image/Google-play.png'),
   ];
   @override
   Widget build(BuildContext context) {
@@ -56,19 +56,19 @@ class _PaymentScreenState extends State<PaymentScreen> {
                       });
                     },
                   ),
-                  if (index < paymentReasons.length - 1) SizedBox(height: 6),
-                  Divider(
+                  if (index < paymentReasons.length - 1) const SizedBox(height: 6),
+                  const Divider(
                     thickness: 1,
                     indent: 20,
                     endIndent: 20,
                     color: forthColore,
                   ),
-                  SizedBox(height: 6),
+                  const SizedBox(height: 6),
                 ],
               );
             }),
 
-            SizedBox(height: 20),
+            const SizedBox(height: 20),
             Padding(
               padding: const EdgeInsets.all(15),
               child: CustomButtonsOrder(

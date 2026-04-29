@@ -39,9 +39,8 @@ class WelcomeScreen extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 60),
             child: Container(
-            
-              margin: EdgeInsets.all(10),
-              padding: EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+              margin: const EdgeInsets.all(10),
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
               decoration: BoxDecoration(
                 color: primeryColor,
                 borderRadius: BorderRadius.circular(30),
@@ -51,8 +50,8 @@ class WelcomeScreen extends StatelessWidget {
                 onTap: () {
                   context.setLocale(
                     context.locale.languageCode == 'en'
-                        ? Locale('ar')
-                        : Locale('en'),
+                        ? const Locale('ar')
+                        : const Locale('en'),
                   );
                 },
                 child: Padding(
@@ -60,12 +59,12 @@ class WelcomeScreen extends StatelessWidget {
                   child: Row(
                     mainAxisSize: MainAxisSize.min,
                     children: [
-                      Icon(
+                      const Icon(
                         Icons.language_outlined,
                         color: seconderyColor,
-                        size: 16,
+                        size: 20,
                       ),
-                      SizedBox(width: 3),
+                      const SizedBox(width: 17),
                       Flexible(
                         child: CustomText(
                           fontFamily: fonts,
@@ -138,19 +137,19 @@ class WelcomeScreen extends StatelessWidget {
           //       // textColor: seconderyColor,
           //     ),
           //   ),
-          SizedBox(height: 130),
+          const SizedBox(height: 130),
           Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               Image.asset('assets/image/yum2.png', height: 200, width: 200),
-              SizedBox(height: 25),
+              const SizedBox(height: 25),
               CustomText(
                 alignment: Alignment.center,
                 color: Colors.white,
                 fontsize: 14,
                 text: 'subtitle'.tr(),
               ),
-              SizedBox(height: 25),
+              const SizedBox(height: 25),
               CustomButtons(
                 backgrouncolor: primeryColor,
                 text: 'Log In'.tr(),
@@ -160,9 +159,9 @@ class WelcomeScreen extends StatelessWidget {
                   Navigator.pushNamed(context, '/login');
                 },
               ),
-              SizedBox(height: 5),
+              const SizedBox(height: 5),
               CustomButtons(
-                backgrouncolor: Color.fromRGBO(243, 233, 181, 1),
+                backgrouncolor: const Color.fromRGBO(243, 233, 181, 1),
                 text: 'Sign Up'.tr(),
                 onPressed: () {
                   Navigator.pushNamed(context, '/signup');

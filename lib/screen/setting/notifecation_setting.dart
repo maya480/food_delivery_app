@@ -119,12 +119,12 @@ class _NotifecationSettingState extends State<NotifecationSetting> {
     return SwitchListTile(
       title: Text(
         title,
-        style: TextStyle(fontSize: 15, fontWeight: FontWeight.w500),
+        style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w500),
       ),
       value: value,
       onChanged: onChanged,
       activeThumbColor: seconderyColor,
-      contentPadding: EdgeInsets.symmetric(horizontal: 20, vertical: 5),
+      contentPadding: const EdgeInsets.symmetric(horizontal: 20, vertical: 5),
     );
   }
 }

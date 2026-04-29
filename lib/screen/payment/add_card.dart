@@ -18,14 +18,14 @@ class AddCard extends StatelessWidget {
           child: Column(
             children: [
               Image.asset('assets/image/Group 255.png'),
-              SizedBox(height: 20),
+              const SizedBox(height: 20),
               CustomTextFormField(
                    border: BorderRadius.circular(13),
                 labelText: 'Card holder name'.tr(),
 
                 isPassword: false,
               ),
-              SizedBox(height: 6),
+              const SizedBox(height: 6),
               CustomTextFormField(
                    border: BorderRadius.circular(13),
                 labelText: 'Card Number'.tr(),
@@ -33,7 +33,7 @@ class AddCard extends StatelessWidget {
 
                 isPassword: false,
               ),
-              SizedBox(height: 10),
+              const SizedBox(height: 10),
               Row(
                 children: [
                   Expanded(
@@ -45,7 +45,7 @@ class AddCard extends StatelessWidget {
                       isPassword: false,
                     ),
                   ),
-                  SizedBox(width: 20),
+                  const SizedBox(width: 20),
                   Expanded(
                     child: CustomTextFormField(
                          border: BorderRadius.circular(13),
@@ -60,7 +60,7 @@ class AddCard extends StatelessWidget {
               Padding(
                 padding: const EdgeInsets.all(15),
                 child: CustomButtons(
-                  padding: EdgeInsets.symmetric(horizontal: 10),
+                  padding: const EdgeInsets.symmetric(horizontal: 10),
                   textColor: cardColor,
                   backgrouncolor: seconderyColor,
                   size: 15,
@@ -70,7 +70,7 @@ class AddCard extends StatelessWidget {
                   },
                 ),
               ),
-              SizedBox(height: 50),
+              const SizedBox(height: 50),
             ],
           ),
         ),

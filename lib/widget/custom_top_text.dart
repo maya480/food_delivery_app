@@ -9,12 +9,12 @@ import 'package:food_delivery/core/constance.dart';
 
 class CustomTopText extends StatelessWidget {
   const CustomTopText({
-    Key? key,
+    super.key,
     this.text = '',
     this.fontFamily = '',
     this.fontsize = 28,
     required this.onPressed,
-  }) : super(key: key);
+  });
   final String text;
   final String fontFamily;
   final double fontsize;
@@ -26,8 +26,8 @@ class CustomTopText extends StatelessWidget {
       children: [
         IconButton(
           onPressed: onPressed,
-          icon: Padding(
-            padding: const EdgeInsets.only(top: 20, left: 30),
+          icon: const Padding(
+            padding: EdgeInsets.only(top: 20, left: 30),
             child: Icon(
               Icons.arrow_forward_ios_outlined,
               size: 18,
@@ -37,7 +37,7 @@ class CustomTopText extends StatelessWidget {
             ),
           ),
         ),
-        SizedBox(width: 90),
+        const SizedBox(width: 90),
         CustomText(
           alignment: Alignment.topCenter,
           text: text.tr(),

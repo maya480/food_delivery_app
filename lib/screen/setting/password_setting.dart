@@ -48,7 +48,7 @@ class PasswordSetting extends StatelessWidget {
                   ),
                 ],
               ),
-              SizedBox(height: 10),
+              const SizedBox(height: 10),
               CustomTextFormField(
                 border: BorderRadius.circular(13),
                 labelText: 'New Password'.tr(),
@@ -56,7 +56,7 @@ class PasswordSetting extends StatelessWidget {
                 // validatText: 'Please enter your password'.tr(),
                 isPassword: true,
               ),
-              SizedBox(height: 10),
+              const SizedBox(height: 10),
               CustomTextFormField(
                 border: BorderRadius.circular(13),
                 labelText: 'Confirm New Password'.tr(),
@@ -64,10 +64,10 @@ class PasswordSetting extends StatelessWidget {
                 // validatText: 'Please enter your password'.tr(),
                 isPassword: true,
               ),
-              SizedBox(height: 60),
+              const SizedBox(height: 60),
               CustomButtonsOrder(
-                padding: EdgeInsets.symmetric(horizontal: 25),
-                paddings: EdgeInsets.only(left: 10, right: 10),
+                padding: const EdgeInsets.symmetric(horizontal: 25),
+                paddings: const EdgeInsets.only(left: 10, right: 10),
                 size: 15,
                 color: cardColor,
                 backgroundcolor: seconderyColor,
@@ -76,7 +76,7 @@ class PasswordSetting extends StatelessWidget {
                   Navigator.pushNamed(context, '/homescreen');
                 },
               ),
-              SizedBox(height: 30),
+              const SizedBox(height: 30),
             ],
           ),
         ),

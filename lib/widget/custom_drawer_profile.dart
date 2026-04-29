@@ -17,11 +17,11 @@ class CustomDrawerProfile extends StatelessWidget {
         decoration: BoxDecoration(
           color: seconderyColor,
           borderRadius: context.locale.languageCode == 'en'
-              ? BorderRadius.only(
+              ? const BorderRadius.only(
                   topRight: Radius.circular(60),
                   bottomRight: Radius.circular(60),
                 )
-              : BorderRadius.only(
+              : const BorderRadius.only(
                   topLeft: Radius.circular(60),
                   bottomLeft: Radius.circular(60),
                 ),
@@ -44,20 +44,20 @@ class CustomDrawerProfile extends StatelessWidget {
                         bottom: 10,
                       ),
                       color: seconderyColor,
-                      child: Column(
+                      child: const Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           CircleAvatar(
                             radius: 40,
                             backgroundColor: primeryColor,
-                            child: const Icon(
+                            child: Icon(
                               Icons.person,
                               color: Colors.white,
                               size: 40,
                             ),
                           ),
-                          const SizedBox(height: 15),
-                          const Text(
+                          SizedBox(height: 15),
+                          Text(
                             "John Smith",
                             style: TextStyle(
                               color: Colors.white,
@@ -65,7 +65,7 @@ class CustomDrawerProfile extends StatelessWidget {
                               fontWeight: FontWeight.bold,
                             ),
                           ),
-                          const Text(
+                          Text(
                             "loremipsum@email.com",
                             style: TextStyle(
                               color: Colors.white70,
@@ -85,7 +85,7 @@ class CustomDrawerProfile extends StatelessWidget {
 
                       title: Text(
                         'My Orders'.tr(),
-                        style: TextStyle(
+                        style: const TextStyle(
                           color: drwColor,
                           fontWeight: FontWeight.w500,
                         ),
@@ -94,14 +94,14 @@ class CustomDrawerProfile extends StatelessWidget {
                         Navigator.pushNamed(context, '/myorderscreen');
                       },
                     ),
-                    SizedBox(height: 2),
-                    Divider(
+                    const SizedBox(height: 2),
+                    const Divider(
                       color: cardColor,
                       indent: 30,
                       endIndent: 30,
                       height: 0,
                     ),
-                    SizedBox(height: 2),
+                    const SizedBox(height: 2),
                     ListTile(
                       leading: Image.asset(
                         'assets/image/Component 44.png',
@@ -110,21 +110,21 @@ class CustomDrawerProfile extends StatelessWidget {
                       ),
                       title: Text(
                         'My Profile'.tr(),
-                        style: TextStyle(color: drwColor),
+                        style: const TextStyle(color: drwColor),
                       ),
                       onTap: () {
                         Navigator.pushNamed(context, '/myprofile');
                         // اعمل حاجة ثانية
                       },
                     ),
-                    SizedBox(height: 2),
-                    Divider(
+                    const SizedBox(height: 2),
+                    const Divider(
                       color: cardColor,
                       indent: 30,
                       endIndent: 30,
                       height: 0,
                     ),
-                    SizedBox(height: 2),
+                    const SizedBox(height: 2),
                     ListTile(
                       leading: Image.asset(
                         'assets/image/Component 45.png',
@@ -133,21 +133,21 @@ class CustomDrawerProfile extends StatelessWidget {
                       ),
                       title: Text(
                         'Delivery Address'.tr(),
-                        style: TextStyle(color: drwColor),
+                        style: const TextStyle(color: drwColor),
                       ),
                       onTap: () {
                         Navigator.pushNamed(context, '/deliveryaddresses');
                         // اعمل حاجة ثانية
                       },
                     ),
-                    SizedBox(height: 2),
-                    Divider(
+                    const SizedBox(height: 2),
+                    const Divider(
                       color: cardColor,
                       indent: 30,
                       endIndent: 30,
                       height: 0,
                     ),
-                    SizedBox(height: 2),
+                    const SizedBox(height: 2),
                     ListTile(
                       leading: Image.asset(
                         'assets/image/Component 46.png',
@@ -156,21 +156,21 @@ class CustomDrawerProfile extends StatelessWidget {
                       ),
                       title: Text(
                         'Payment Methods'.tr(),
-                        style: TextStyle(color: drwColor),
+                        style: const TextStyle(color: drwColor),
                       ),
                       onTap: () {
                         Navigator.pushNamed(context, '/paymentscreen');
                         // اعمل حاجة ثانية
                       },
                     ),
-                    SizedBox(height: 2),
-                    Divider(
+                    const SizedBox(height: 2),
+                    const Divider(
                       color: cardColor,
                       indent: 30,
                       endIndent: 30,
                       height: 0,
                     ),
-                    SizedBox(height: 2),
+                    const SizedBox(height: 2),
                     ListTile(
                       leading: Image.asset(
                         'assets/image/Component 47.png',
@@ -179,20 +179,20 @@ class CustomDrawerProfile extends StatelessWidget {
                       ),
                       title: Text(
                         'Contact Us'.tr(),
-                        style: TextStyle(color: drwColor),
+                        style: const TextStyle(color: drwColor),
                       ),
                       onTap: () {
                         Navigator.pushNamed(context, '/countentus');
                       },
                     ),
-                    SizedBox(height: 2),
-                    Divider(
+                    const SizedBox(height: 2),
+                    const Divider(
                       color: cardColor,
                       indent: 30,
                       endIndent: 30,
                       height: 0,
                     ),
-                    SizedBox(height: 2),
+                    const SizedBox(height: 2),
                     ListTile(
                       leading: Image.asset(
                         'assets/image/Component 48.png',
@@ -201,21 +201,21 @@ class CustomDrawerProfile extends StatelessWidget {
                       ),
                       title: Text(
                         'Help & FAQs'.tr(),
-                        style: TextStyle(color: drwColor),
+                        style: const TextStyle(color: drwColor),
                       ),
                       onTap: () {
                         Navigator.pushNamed(context, '/faqscreen');
                         // اعمل حاجة ثانية
                       },
                     ),
-                    SizedBox(height: 2),
-                    Divider(
+                    const SizedBox(height: 2),
+                    const Divider(
                       color: cardColor,
                       indent: 30,
                       endIndent: 30,
                       height: 0,
                     ),
-                    SizedBox(height: 2),
+                    const SizedBox(height: 2),
                     ListTile(
                       leading: Image.asset(
                         'assets/image/Component 49.png',
@@ -224,7 +224,7 @@ class CustomDrawerProfile extends StatelessWidget {
                       ),
                       title: Text(
                         'Settings'.tr(),
-                        style: TextStyle(color: drwColor),
+                        style: const TextStyle(color: drwColor),
                       ),
                       onTap: () {
                         Navigator.pushNamed(context, '/settingscreen');
@@ -232,15 +232,15 @@ class CustomDrawerProfile extends StatelessWidget {
                       },
                     ),
                     // Spacer(),
-                    SizedBox(height: 2),
-                    Divider(
+                    const SizedBox(height: 2),
+                    const Divider(
                       color: cardColor,
                       indent: 30,
                       endIndent: 30,
                       height: 0,
                     ),
-                    SizedBox(height: 2),
-                    Spacer(),
+                    const SizedBox(height: 2),
+                    const Spacer(),
 
                     ListTile(
                       leading: Image.asset(
@@ -255,11 +255,11 @@ class CustomDrawerProfile extends StatelessWidget {
                         },
                         child: Text(
                           'Log Out'.tr(),
-                          style: TextStyle(color: drwColor),
+                          style: const TextStyle(color: drwColor),
                         ),
                       ),
                     ),
-                    SizedBox(height: 55),
+                    const SizedBox(height: 55),
                   ],
                 ),
               ),
@@ -276,7 +276,7 @@ class CustomDrawerProfile extends StatelessWidget {
       elevation: 10,
       context: context,
       builder: (context) {
-        return Container(
+        return SizedBox(
           height: 200,
           child: Padding(
             padding: const EdgeInsets.only(top: 10, left: 20, right: 20),
@@ -287,10 +287,10 @@ class CustomDrawerProfile extends StatelessWidget {
                   child: Text(
                     'Are you sure you \nwant to log out?'.tr(),
                     textAlign: TextAlign.center,
-                    style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+                    style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
                   ),
                 ),
-                SizedBox(height: 15),
+                const SizedBox(height: 15),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                   children: [
@@ -328,7 +328,7 @@ class CustomDrawerProfile extends StatelessWidget {
                     ),
                   ],
                 ),
-                SizedBox(height: 20),
+                const SizedBox(height: 20),
               ],
             ),
           ),

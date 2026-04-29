@@ -9,7 +9,7 @@ class HeaderSection extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       height: 185,
-      decoration: BoxDecoration(color: primeryColor),
+      decoration: const BoxDecoration(color: primeryColor),
       child: Column(
         children: [
           Padding(
@@ -23,7 +23,7 @@ class HeaderSection extends StatelessWidget {
                     height: 30,
                     child: TextFormField(
                       decoration: InputDecoration(
-                        suffixIcon: Icon(
+                        suffixIcon: const Icon(
                           Icons.swap_horizontal_circle_rounded,
                           color: seconderyColor,
                         ),
@@ -42,12 +42,12 @@ class HeaderSection extends StatelessWidget {
                     ),
                   ),
                 ),
-                SizedBox(width: 5),
+                const SizedBox(width: 5),
                 Row(
                   children: [
                     IconButton(
                       onPressed: () {},
-                      icon: Icon(
+                      icon: const Icon(
                         Icons.shopping_cart_outlined,
                         color: seconderyColor,
                       ),
@@ -56,14 +56,14 @@ class HeaderSection extends StatelessWidget {
                       // style: ButtonStyle(
                       //   shadowColor: WidgetStateProperty.all(cardColor)),
                       onPressed: () {},
-                      icon: Icon(
+                      icon: const Icon(
                         Icons.notifications_none_rounded,
                         color: seconderyColor,
                       ),
                     ),
                     IconButton(
                       onPressed: () {},
-                      icon: Icon(
+                      icon: const Icon(
                         Icons.person_outline_sharp,
                         color: seconderyColor,
                       ),
@@ -73,7 +73,7 @@ class HeaderSection extends StatelessWidget {
               ],
             ),
           ),
-          SizedBox(height: 20),
+          const SizedBox(height: 20),
 
           Padding(
             padding: const EdgeInsets.only(left: 20),
@@ -94,7 +94,7 @@ class HeaderSection extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(height: 4),
-                  Text(
+                  const Text(
                     "Rise and shine! It's breakfast time",
                     style: TextStyle(color: seconderyColor, fontSize: 14),
                   ),

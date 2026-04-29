@@ -9,7 +9,7 @@ import 'package:food_delivery/core/constance.dart';
 
 class CustomCardActive extends StatefulWidget {
   const CustomCardActive({
-    Key? key,
+    super.key,
     this.quantityWidget,
     this.height,
     this.width = double.infinity,
@@ -28,7 +28,7 @@ class CustomCardActive extends StatefulWidget {
     this.images,
     this.cardColor,
     this.onPressed2, this.onpressed2,
-  }) : super(key: key);
+  });
   final Widget? quantityWidget;
   final double? height;
   final double width;
@@ -111,7 +111,7 @@ class _CustomCardActiveState extends State<CustomCardActive> {
                         Expanded(
                           child: Text(
                             widget.title1,
-                            style: TextStyle(
+                            style: const TextStyle(
                               fontSize: 18,
                               fontWeight: FontWeight.w600,
                               color: thiredColor,
@@ -121,7 +121,7 @@ class _CustomCardActiveState extends State<CustomCardActive> {
                         ),
                         Text(
                           widget.title2,
-                          style: TextStyle(
+                          style: const TextStyle(
                             fontSize: 18,
                             fontWeight: FontWeight.w600,
                             color: seconderyColor,
@@ -148,18 +148,18 @@ class _CustomCardActiveState extends State<CustomCardActive> {
                             ),
                           ),
                         ),
-                        SizedBox(width: 70),
+                        const SizedBox(width: 70),
                         Expanded(
                           child: Text(
                             textAlign: TextAlign.end,
                             widget.items,
-                            style: TextStyle(fontSize: 12, color: Colors.grey),
+                            style: const TextStyle(fontSize: 12, color: Colors.grey),
                           ),
                         ),
                       ],
                     ),
                   ),
-                  SizedBox(height: 5),
+                  const SizedBox(height: 5),
                   Row(
                     children: [
                       Icon(
@@ -178,7 +178,7 @@ class _CustomCardActiveState extends State<CustomCardActive> {
                     ],
                   ),
 
-                  SizedBox(height: 5),
+                  const SizedBox(height: 5),
 
                   /// Buttons
                   /// Buttons Row

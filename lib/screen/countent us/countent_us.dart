@@ -5,7 +5,7 @@ import 'package:food_delivery/widget/custom_main_scaffold.dart';
 import 'package:food_delivery/core/constance.dart';
 
 class CountentUs extends StatefulWidget {
-  CountentUs({super.key});
+  const CountentUs({super.key});
 
   @override
   State<CountentUs> createState() => _CountentUsState();
@@ -21,23 +21,23 @@ class _CountentUsState extends State<CountentUs> {
   ];
 
   List<ImageProvider> image = [
-    AssetImage('assets/image/Headphones icon.png'),
-    AssetImage('assets/image/Global icon.png'),
-    AssetImage('assets/image/WhatApp.png'),
-    AssetImage('assets/image/Facebook.png'),
-    AssetImage('assets/image/Instagram.png'),
+    const AssetImage('assets/image/Headphones icon.png'),
+    const AssetImage('assets/image/Global icon.png'),
+    const AssetImage('assets/image/WhatApp.png'),
+    const AssetImage('assets/image/Facebook.png'),
+    const AssetImage('assets/image/Instagram.png'),
   ];
   int selectedIndex = -1;
   @override
   Widget build(BuildContext context) {
     return CustomMainScaffold(
-      paddings: EdgeInsets.only(top: 14),
+      paddings: const EdgeInsets.only(top: 14),
       appbarTitle: 'Contact Us'.tr(),
       // padding: EdgeInsets.only(bottom: 8, top: 9),
       title: Text(
         'How Can We Help You?'.tr(),
         textAlign: TextAlign.start,
-        style: TextStyle(color: seconderyColor, fontSize: 14),
+        style: const TextStyle(color: seconderyColor, fontSize: 14),
       ),
 
       child: SingleChildScrollView(
@@ -61,7 +61,7 @@ class _CountentUsState extends State<CountentUs> {
                       color: forthColore,
                     ),
                   ),
-                  SizedBox(width: 20),
+                  const SizedBox(width: 20),
                   Expanded(
                     child: CustomButtonsOrder(
                       backgroundcolor: forthColore,
@@ -85,14 +85,14 @@ class _CountentUsState extends State<CountentUs> {
                     child: ListTile(
                       leading: Image(image: image[index]),
                       minLeadingWidth: 10,
-                      trailing: Icon(
+                      trailing: const Icon(
                         Icons.arrow_drop_down_rounded,
                         color: seconderyColor,
                         size: 35,
                       ),
                       title: Text(
                         title[index],
-                        style: TextStyle(
+                        style: const TextStyle(
                           color: thiredColor,
                           fontWeight: FontWeight.w500,
                         ),

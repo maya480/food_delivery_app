@@ -63,7 +63,7 @@ class _MyOrderCancelledScreenState extends State<MyOrderCancelledScreen> {
                         ),
                       ),
                       // ),
-                      SizedBox(width: 3),
+                      const SizedBox(width: 3),
                       // Padding(
                       //   padding: const EdgeInsets.only(
                       //     top: 10,
@@ -88,7 +88,7 @@ class _MyOrderCancelledScreenState extends State<MyOrderCancelledScreen> {
                         ),
                       ),
                       // ),
-                      SizedBox(width: 3),
+                      const SizedBox(width: 3),
                       // Padding(
                       // padding: const EdgeInsets.only(top: 10, right: 20),
                       Flexible(
@@ -115,7 +115,7 @@ class _MyOrderCancelledScreenState extends State<MyOrderCancelledScreen> {
 
                 ListView.builder(
                   shrinkWrap: true,
-                  physics: NeverScrollableScrollPhysics(),
+                  physics: const NeverScrollableScrollPhysics(),
                   itemCount: cancelledOrders.length,
                   itemBuilder: (context, index) {
                     return Column(
@@ -133,7 +133,7 @@ class _MyOrderCancelledScreenState extends State<MyOrderCancelledScreen> {
                           buttonText2: '',
                         ),
                         if (index < cancelledOrders.length)
-                          Divider(
+                          const Divider(
                             thickness: 1,
                             indent: 20,
                             endIndent: 20,

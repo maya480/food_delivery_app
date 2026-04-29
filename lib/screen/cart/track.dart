@@ -27,7 +27,7 @@ class Track extends StatelessWidget {
                     fontWeight: FontWeight.bold,
                     fontsize: 20,
                   ),
-                  SizedBox(width: 5),
+                  const SizedBox(width: 5),
                   Image.asset(
                     'assets/image/Write icon.png',
                     height: 15,
@@ -35,14 +35,14 @@ class Track extends StatelessWidget {
                   ),
                 ],
               ),
-              SizedBox(height: 10),
+              const SizedBox(height: 10),
               CustomTextFormField(
                 border: BorderRadius.circular(26),
                 hintText: '778 Locust View Drive Oaklanda, CA',
               ),
 
               Image.asset('assets/image/map.png', height: 200, width: 350),
-              SizedBox(height: 4),
+              const SizedBox(height: 4),
               Center(
                 child: CustomPayment(
                   title1: 'Delivery Time'.tr(),
@@ -56,7 +56,7 @@ class Track extends StatelessWidget {
                 ),
               ),
               // Divider(),
-              SizedBox(height: 10),
+              const SizedBox(height: 10),
               Row(
                 // mainAxisAlignment: MainAxisAlignment.center,
                 children: [
@@ -71,7 +71,7 @@ class Track extends StatelessWidget {
                       size: 15,
                     ),
                   ),
-                  SizedBox(width: 25),
+                  const SizedBox(width: 25),
                   Flexible(
                     child: CustomButtonsOrder(
                       backgroundcolor: seconderyColor,
@@ -87,7 +87,7 @@ class Track extends StatelessWidget {
                   ),
                 ],
               ),
-              SizedBox(height: 60),
+              const SizedBox(height: 60),
             ],
           ),
         ),

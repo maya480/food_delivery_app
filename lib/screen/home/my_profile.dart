@@ -33,7 +33,7 @@ class MyProfile extends StatelessWidget {
                       // left: 17,
                       child: IconButton(
                         onPressed: () {},
-                        icon: Icon(Icons.camera_alt),
+                        icon: const Icon(Icons.camera_alt),
                         color: primeryColor,
                         iconSize: 20,
                       ),
@@ -42,7 +42,7 @@ class MyProfile extends StatelessWidget {
                 ),
 
                 // Image.asset(''),
-                SizedBox(height: 10),
+                const SizedBox(height: 10),
                 CustomTextFormField(
                      border: BorderRadius.circular(13),
                   labelText: 'Full name'.tr(),
@@ -50,7 +50,7 @@ class MyProfile extends StatelessWidget {
                   validatText: 'Please enter your full name'.tr(),
                   isPassword: false,
                 ),
-                SizedBox(height: 3),
+                const SizedBox(height: 3),
                 CustomTextFormField(
                      border: BorderRadius.circular(13),
                   labelText: 'Date of birth'.tr(),
@@ -58,7 +58,7 @@ class MyProfile extends StatelessWidget {
                   validatText: 'Please enter your date of birth'.tr(),
                   isPassword: false,
                 ),
-                SizedBox(height: 3),
+                const SizedBox(height: 3),
                 CustomTextFormField(
                      border: BorderRadius.circular(13),
                   labelText: 'Email '.tr(),
@@ -66,7 +66,7 @@ class MyProfile extends StatelessWidget {
                   validatText: 'Please enter your email '.tr(),
                   isPassword: false,
                 ),
-                SizedBox(height: 3),
+                const SizedBox(height: 3),
 
                 CustomTextFormField(
                      border: BorderRadius.circular(13),
@@ -75,11 +75,11 @@ class MyProfile extends StatelessWidget {
                   validatText: 'Please enter your mobile number'.tr(),
                   isPassword: false,
                 ),
-                SizedBox(height: 18),
+                const SizedBox(height: 18),
                 Padding(
                   padding: const EdgeInsets.all(15),
                   child: CustomButtons(
-                    padding: EdgeInsets.symmetric(horizontal: 10),
+                    padding: const EdgeInsets.symmetric(horizontal: 10),
                     textColor: cardColor,
                     backgrouncolor: seconderyColor,
                     size: 14,
@@ -89,7 +89,7 @@ class MyProfile extends StatelessWidget {
                     },
                   ),
                 ),
-                SizedBox(height: 80),
+                const SizedBox(height: 80),
               ],
             ),
           ),

@@ -6,7 +6,7 @@ import 'package:food_delivery/core/constance.dart';
 
 class CustomTextFormField extends StatefulWidget {
   const CustomTextFormField({
-    Key? key,
+    super.key,
     String text = '',
     String validatText = '',
     this.labelText = '',
@@ -17,8 +17,7 @@ class CustomTextFormField extends StatefulWidget {
     Icon? sufixIcon,
       required this.border,
     
-  }) : sufixIcon = sufixIcon ?? const Icon(Icons.import_contacts),
-       super(key: key);
+  }) : sufixIcon = sufixIcon ?? const Icon(Icons.import_contacts);
 
   final String labelText;
   final String hintText;
@@ -70,7 +69,7 @@ class _CustomTextFormFieldState extends State<CustomTextFormField> {
               ),
             ),
           ),
-        SizedBox(height: 6),
+        const SizedBox(height: 6),
         Padding(
           padding: const EdgeInsets.only(left: 20, right: 20),
           child: TextFormField(
@@ -78,7 +77,7 @@ class _CustomTextFormFieldState extends State<CustomTextFormField> {
             obscureText: _isObscure,
             decoration: InputDecoration(
               hintText: widget.hintText,
-              hintStyle: TextStyle(fontSize: 15),
+              hintStyle: const TextStyle(fontSize: 15),
               filled: true,
               fillColor: const Color.fromRGBO(243, 233, 181, 1),
               contentPadding: const EdgeInsets.symmetric(

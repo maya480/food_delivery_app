@@ -6,12 +6,12 @@ import 'package:food_delivery/core/constance.dart';
 
 class CategoryButtonsFilter extends StatelessWidget {
   const CategoryButtonsFilter({
-    Key? key,
+    super.key,
     required this.title,
     required this.onTap,
 
     required this.isSelected,
-  }) : super(key: key);
+  });
   final String title;
   final VoidCallback onTap;
   final bool isSelected;

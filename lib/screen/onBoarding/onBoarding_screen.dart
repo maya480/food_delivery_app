@@ -84,7 +84,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                   onTap: () {
                     pageController.animateToPage(
                       data.length - 1,
-                      duration: Duration(milliseconds: 500),
+                      duration: const Duration(milliseconds: 500),
                       curve: Curves.easeInOut,
                     );
                   },
@@ -93,14 +93,14 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                     children: [
                       Text(
                         "Skip".tr(),
-                        style: TextStyle(
+                        style: const TextStyle(
                           color: seconderyColor,
                           fontWeight: FontWeight.bold,
                           fontSize: 16,
                         ),
                       ),
                       const SizedBox(width: 5),
-                      Icon(
+                      const Icon(
                         Icons.arrow_forward,
                         color: seconderyColor,
                         size: 18,
@@ -108,7 +108,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                     ],
                   ),
                 )
-              : SizedBox.shrink(),
+              : const SizedBox.shrink(),
         ),
 
         CustomCard(
@@ -117,7 +117,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           imagePath: item['icon']!,
         ),
 
-        SizedBox(height: 28),
+        const SizedBox(height: 28),
 
         SafeArea(
           child: Padding(
@@ -137,7 +137,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                 onDotClicked: (index) {
                   pageController.animateToPage(
                     index,
-                    duration: Duration(milliseconds: 300),
+                    duration: const Duration(milliseconds: 300),
                     curve: Curves.easeInOut,
                   );
                 },
@@ -145,7 +145,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             ),
           ),
         ),
-        SizedBox(height: 5),
+        const SizedBox(height: 5),
 
         Positioned(
           bottom: 50,
@@ -166,7 +166,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                     Navigator.pushReplacementNamed(context, '/welcome');
                   } else {
                     pageController.nextPage(
-                      duration: Duration(milliseconds: 300),
+                      duration: const Duration(milliseconds: 300),
                       curve: Curves.ease,
                     );
                   }

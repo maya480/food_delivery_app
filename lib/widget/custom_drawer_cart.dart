@@ -53,7 +53,7 @@ class _CustomDrawerCartState extends State<CustomDrawerCart> {
             builder: (context, snapshot) {
               // ⏳ Loading
               if (snapshot.connectionState == ConnectionState.waiting) {
-                return Center(
+                return const Center(
                   child: CircularProgressIndicator(color: cardColor),
                 );
               }
@@ -85,7 +85,7 @@ class _CustomDrawerCartState extends State<CustomDrawerCart> {
             crossAxisAlignment: CrossAxisAlignment.end,
             children: [
               Image.asset('assets/image/Frame 74.png', height: 25, width: 25),
-              SizedBox(width: 12),
+              const SizedBox(width: 12),
               CustomText(
                 text: 'Cart'.tr(),
                 alignment: Alignment.topCenter,
@@ -96,7 +96,7 @@ class _CustomDrawerCartState extends State<CustomDrawerCart> {
             ],
           ),
           const SizedBox(height: 30),
-          Divider(color: primeryColor, indent: 30, endIndent: 30),
+          const Divider(color: primeryColor, indent: 30, endIndent: 30),
           const SizedBox(height: 20),
           CustomText(
             alignment: Alignment.center,
@@ -105,13 +105,13 @@ class _CustomDrawerCartState extends State<CustomDrawerCart> {
             color: cardColor,
             fontWeight: FontWeight.w600,
           ),
-          SizedBox(height: 80),
+          const SizedBox(height: 80),
           IconButton(
             onPressed: () async {
               await Navigator.pushNamed(context, '/myorderscreen');
               setState(() {});
             },
-            icon: Icon(Icons.add_circle_outline, size: 130, color: cardColor),
+            icon: const Icon(Icons.add_circle_outline, size: 130, color: cardColor),
           ),
           CustomText(
             alignment: Alignment.center,
@@ -147,7 +147,7 @@ class _CustomDrawerCartState extends State<CustomDrawerCart> {
             crossAxisAlignment: CrossAxisAlignment.end,
             children: [
               Image.asset('assets/image/Frame 74.png', height: 25, width: 25),
-              SizedBox(width: 12),
+              const SizedBox(width: 12),
               CustomText(
                 text: 'Cart'.tr(),
                 alignment: Alignment.topCenter,
@@ -160,8 +160,8 @@ class _CustomDrawerCartState extends State<CustomDrawerCart> {
 
           const SizedBox(height: 20),
 
-          Divider(color: primeryColor, indent: 30, endIndent: 30),
-          SizedBox(height: 10),
+          const Divider(color: primeryColor, indent: 30, endIndent: 30),
+          const SizedBox(height: 10),
           CustomText(
             alignment: Alignment.center,
             text: 'You have ${cartItems.length} items in the cart'.tr(),
@@ -169,7 +169,7 @@ class _CustomDrawerCartState extends State<CustomDrawerCart> {
             color: cardColor,
             fontWeight: FontWeight.w600,
           ),
-          SizedBox(height: 15),
+          const SizedBox(height: 15),
 
           /// List
           Expanded(
@@ -184,23 +184,23 @@ class _CustomDrawerCartState extends State<CustomDrawerCart> {
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
                       Image.asset(item.image2!, width: 60, height: 60),
-                      SizedBox(width: 10),
+                      const SizedBox(width: 10),
                       Expanded(
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             Text(
                               ' ${item.name}',
-                              style: TextStyle(
+                              style: const TextStyle(
                                 fontWeight: FontWeight.w600,
                                 color: cardColor,
                                 fontSize: 15,
                               ),
                             ),
-                            SizedBox(height: 5),
+                            const SizedBox(height: 5),
                             Text(
                               ' \$${item.price}',
-                              style: TextStyle(
+                              style: const TextStyle(
                                 fontSize: 14,
                                 color: cardColor,
                                 fontWeight: FontWeight.w300,
@@ -209,7 +209,7 @@ class _CustomDrawerCartState extends State<CustomDrawerCart> {
                           ],
                         ),
                       ),
-                      SizedBox(width: 9),
+                      const SizedBox(width: 9),
                       Expanded(
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
@@ -236,14 +236,14 @@ class _CustomDrawerCartState extends State<CustomDrawerCart> {
               },
             ),
           ),
-          Divider(color: cardColor, indent: 30, endIndent: 30),
+          const Divider(color: cardColor, indent: 30, endIndent: 30),
           const SizedBox(height: 5),
 
           /// 🔹 الحسابات
           ListTile(
             title: Text(
               'Subtotal'.tr(),
-              style: TextStyle(
+              style: const TextStyle(
                 fontSize: 13,
                 fontWeight: FontWeight.normal,
                 color: cardColor,
@@ -251,7 +251,7 @@ class _CustomDrawerCartState extends State<CustomDrawerCart> {
             ),
             trailing: Text(
               "\$${subtotal.toStringAsFixed(2)}",
-              style: TextStyle(
+              style: const TextStyle(
                 fontSize: 13,
                 fontWeight: FontWeight.normal,
                 color: cardColor,
@@ -262,7 +262,7 @@ class _CustomDrawerCartState extends State<CustomDrawerCart> {
           ListTile(
             title: Text(
               'Tax and Fees'.tr(),
-              style: TextStyle(
+              style: const TextStyle(
                 fontSize: 13,
                 fontWeight: FontWeight.normal,
                 color: cardColor,
@@ -270,7 +270,7 @@ class _CustomDrawerCartState extends State<CustomDrawerCart> {
             ),
             trailing: Text(
               "\$${tax.toStringAsFixed(2)}",
-              style: TextStyle(
+              style: const TextStyle(
                 fontSize: 13,
                 fontWeight: FontWeight.normal,
                 color: cardColor,
@@ -281,7 +281,7 @@ class _CustomDrawerCartState extends State<CustomDrawerCart> {
           ListTile(
             title: Text(
               'Delivery'.tr(),
-              style: TextStyle(
+              style: const TextStyle(
                 fontSize: 13,
                 fontWeight: FontWeight.normal,
                 color: cardColor,
@@ -289,7 +289,7 @@ class _CustomDrawerCartState extends State<CustomDrawerCart> {
             ),
             trailing: Text(
               "\$${delivery.toStringAsFixed(2)}",
-              style: TextStyle(
+              style: const TextStyle(
                 fontSize: 13,
                 fontWeight: FontWeight.normal,
                 color: cardColor,
@@ -299,18 +299,18 @@ class _CustomDrawerCartState extends State<CustomDrawerCart> {
 
           const SizedBox(height: 10),
 
-          DottedLine(
+          const DottedLine(
             lineLength: 250,
             dashLength: 3,
             dashGapLength: 2,
             lineThickness: 2,
-            dashColor: const Color.fromARGB(173, 238, 238, 238),
+            dashColor: Color.fromARGB(173, 238, 238, 238),
           ),
 
           ListTile(
             title: Text(
               'Total'.tr(),
-              style: TextStyle(
+              style: const TextStyle(
                 fontWeight: FontWeight.w600,
                 fontSize: 15,
                 color: cardColor,
@@ -318,7 +318,7 @@ class _CustomDrawerCartState extends State<CustomDrawerCart> {
             ),
             trailing: Text(
               "\$${total.toStringAsFixed(2)}",
-              style: TextStyle(color: cardColor),
+              style: const TextStyle(color: cardColor),
             ),
           ),
 

@@ -70,13 +70,13 @@ class _FaqScreenState extends State<FaqScreen> {
   @override
   Widget build(BuildContext context) {
     return CustomMainScaffold(
-      paddings: EdgeInsets.only(top: 13),
+      paddings: const EdgeInsets.only(top: 13),
       appbarTitle: 'Help & FAQs'.tr(),
-      padding: EdgeInsets.only(top: 1),
+      padding: const EdgeInsets.only(top: 1),
       title: Text(
         'How Can We Help You?'.tr(),
         textAlign: TextAlign.start,
-        style: TextStyle(color: seconderyColor, fontSize: 14),
+        style: const TextStyle(color: seconderyColor, fontSize: 14),
       ),
       child: Padding(
         padding: const EdgeInsets.all(20),
@@ -97,7 +97,7 @@ class _FaqScreenState extends State<FaqScreen> {
                     color: forthColore,
                   ),
                 ),
-                SizedBox(width: 20),
+                const SizedBox(width: 20),
                 Expanded(
                   child: CustomButtonsOrder(
                     backgroundcolor: forthColore,
@@ -112,7 +112,7 @@ class _FaqScreenState extends State<FaqScreen> {
                 ),
               ],
             ),
-            SizedBox(height: 10),
+            const SizedBox(height: 10),
             Row(
               children: [
                 Expanded(
@@ -131,7 +131,7 @@ class _FaqScreenState extends State<FaqScreen> {
                     color: forthColore,
                   ),
                 ),
-                SizedBox(width: 15),
+                const SizedBox(width: 15),
                 Expanded(
                   child: CustomButtonsOrder(
                     backgroundcolor: selectedCategory == "Account"
@@ -148,7 +148,7 @@ class _FaqScreenState extends State<FaqScreen> {
                     color: seconderyColor,
                   ),
                 ),
-                SizedBox(width: 15),
+                const SizedBox(width: 15),
                 Expanded(
                   child: CustomButtonsOrder(
                     backgroundcolor: selectedCategory == "Services"
@@ -168,7 +168,7 @@ class _FaqScreenState extends State<FaqScreen> {
               ],
             ),
 
-            SizedBox(height: 10),
+            const SizedBox(height: 10),
             Row(
               crossAxisAlignment: CrossAxisAlignment.end,
               children: [
@@ -177,7 +177,7 @@ class _FaqScreenState extends State<FaqScreen> {
                     height: 30,
                     child: TextFormField(
                       decoration: InputDecoration(
-                        suffixIcon: Icon(
+                        suffixIcon: const Icon(
                           Icons.swap_horizontal_circle_rounded,
                           color: seconderyColor,
                         ),
@@ -195,11 +195,11 @@ class _FaqScreenState extends State<FaqScreen> {
                 ),
               ],
             ),
-            SizedBox(height: 13),
+            const SizedBox(height: 13),
             Expanded(
               child: ListView.builder(
                 shrinkWrap: true,
-                physics: NeverScrollableScrollPhysics(),
+                physics: const NeverScrollableScrollPhysics(),
                 itemCount: (faqData[selectedCategory] ?? []).length,
                 itemBuilder: (context, index) {
                   var item = (faqData[selectedCategory] ?? [])[index];
@@ -211,20 +211,20 @@ class _FaqScreenState extends State<FaqScreen> {
                         iconColor: seconderyColor,
                         title: Text(
                           item["question".tr()]!.tr(),
-                          style: TextStyle(color: seconderyColor),
+                          style: const TextStyle(color: seconderyColor),
                         ),
                         children: [
                           Padding(
                             padding: const EdgeInsets.all(16),
                             child: Text(
                               item["answer".tr()]!.tr(),
-                              style: TextStyle(fontWeight: FontWeight.w500),
+                              style: const TextStyle(fontWeight: FontWeight.w500),
                             ),
                           ),
                         ],
                       ),
                       if (index < faqData[selectedCategory]!.length + 1)
-                        Divider(
+                        const Divider(
                           thickness: 1,
                           indent: 20,
                           endIndent: 20,

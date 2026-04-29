@@ -18,11 +18,11 @@ class Cheakout extends StatelessWidget {
         decoration: BoxDecoration(
           color: seconderyColor,
           borderRadius: context.locale.languageCode == 'en'
-              ? BorderRadius.only(
+              ? const BorderRadius.only(
                   topRight: Radius.circular(60),
                   bottomRight: Radius.circular(60),
                 )
-              : BorderRadius.only(
+              : const BorderRadius.only(
                   topLeft: Radius.circular(60),
                   bottomLeft: Radius.circular(60),
                 ),
@@ -43,7 +43,7 @@ class Cheakout extends StatelessWidget {
                     fontsize: 20,
                     fontWeight: FontWeight.w500,
                   ),
-                  SizedBox(width: 10),
+                  const SizedBox(width: 10),
                   Image.asset(
                     'assets/image/Component 51.png',
                     height: 30,
@@ -52,8 +52,8 @@ class Cheakout extends StatelessWidget {
                 ],
               ),
             ),
-            SizedBox(height: 30),
-            Divider(color: primeryColor, indent: 30, endIndent: 30, height: 0),
+            const SizedBox(height: 30),
+            const Divider(color: primeryColor, indent: 30, endIndent: 30, height: 0),
             // CustomOrdering(),
           ],
         ),

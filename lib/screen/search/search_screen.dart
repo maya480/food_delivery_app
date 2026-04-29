@@ -56,7 +56,7 @@ class _SearchScreenState extends State<SearchScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: PreferredSize(
-        preferredSize: Size.fromHeight(120),
+        preferredSize: const Size.fromHeight(120),
         child: AppBar(
           leadingWidth: 50,
           backgroundColor: primeryColor,
@@ -64,11 +64,11 @@ class _SearchScreenState extends State<SearchScreen> {
             onPressed: () {
               Navigator.push(
                 context,
-                MaterialPageRoute(builder: (_) => HomeScreen()),
+                MaterialPageRoute(builder: (_) => const HomeScreen()),
               );
             },
-            icon: Padding(
-              padding: const EdgeInsets.only(left: 20, top: 30, right: 45),
+            icon: const Padding(
+              padding: EdgeInsets.only(left: 20, top: 30, right: 45),
               child: Icon(
                 Icons.arrow_back_ios,
                 color: seconderyColor,
@@ -112,7 +112,7 @@ class _SearchScreenState extends State<SearchScreen> {
                   ),
                 ),
               ),
-              SizedBox(width: 5),
+              const SizedBox(width: 5),
               Padding(
                 padding: const EdgeInsets.only(top: 28),
                 child: Row(
@@ -122,7 +122,7 @@ class _SearchScreenState extends State<SearchScreen> {
                       height: 25,
                       width: 25,
                     ),
-                    SizedBox(width: 7),
+                    const SizedBox(width: 7),
                     Image.asset(
                       'assets/image/Component 44.png',
                       height: 25,
@@ -160,7 +160,7 @@ class _SearchScreenState extends State<SearchScreen> {
                     ),
                   ],
                 ),
-                SizedBox(height: 15),
+                const SizedBox(height: 15),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: image.asMap().entries.map((entry) {
@@ -220,7 +220,7 @@ class _SearchScreenState extends State<SearchScreen> {
                                       ],
                                     ),
                                   ),
-                                  SizedBox(height: 6),
+                                  const SizedBox(height: 6),
                                   Text(
                                     index == 0
                                         ? "Snacks".tr()
@@ -246,14 +246,14 @@ class _SearchScreenState extends State<SearchScreen> {
                     );
                   }).toList(),
                 ),
-                SizedBox(height: 3),
-                Divider(
+                const SizedBox(height: 3),
+                const Divider(
                   thickness: 1,
                   color: forthColore,
                   endIndent: 8,
                   indent: 8,
                 ),
-                SizedBox(height: 3),
+                const SizedBox(height: 3),
                 Padding(
                   padding: const EdgeInsets.symmetric(horizontal: 20),
                   child: Row(
@@ -269,7 +269,7 @@ class _SearchScreenState extends State<SearchScreen> {
                     ],
                   ),
                 ),
-                SizedBox(height: 10),
+                const SizedBox(height: 10),
                 Row(
                   children: [
                     CustomText(
@@ -279,7 +279,7 @@ class _SearchScreenState extends State<SearchScreen> {
                       fontsize: 15,
                       fontFamily: fonts,
                     ),
-                    SizedBox(width: 5),
+                    const SizedBox(width: 5),
                     RatingBar.builder(
                       allowHalfRating: true,
 
@@ -289,7 +289,7 @@ class _SearchScreenState extends State<SearchScreen> {
                       initialRating: 4,
                       unratedColor: seconderyColor.withOpacity(0.5),
                       itemBuilder: (BuildContext context, int index) {
-                        return Icon(
+                        return const Icon(
                           Icons.star_rounded,
                           color: seconderyColor,
                           size: 8,
@@ -303,14 +303,14 @@ class _SearchScreenState extends State<SearchScreen> {
                     ),
                   ],
                 ),
-                SizedBox(height: 3),
-                Divider(
+                const SizedBox(height: 3),
+                const Divider(
                   thickness: 1,
                   color: forthColore,
                   endIndent: 8,
                   indent: 8,
                 ),
-                SizedBox(height: 3),
+                const SizedBox(height: 3),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.start,
                   children: [
@@ -323,7 +323,7 @@ class _SearchScreenState extends State<SearchScreen> {
                     ),
                   ],
                 ),
-                SizedBox(height: 10),
+                const SizedBox(height: 10),
                 LayoutBuilder(
                   builder: (context, constraints) {
                     double spacing = 10; // المسافة بين الأزرار
@@ -335,7 +335,7 @@ class _SearchScreenState extends State<SearchScreen> {
 
                     return GridView.builder(
                       shrinkWrap: true,
-                      physics: NeverScrollableScrollPhysics(),
+                      physics: const NeverScrollableScrollPhysics(),
                       gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
                         crossAxisCount: columns,
                         crossAxisSpacing: spacing,
@@ -359,15 +359,15 @@ class _SearchScreenState extends State<SearchScreen> {
                     );
                   },
                 ),
-                SizedBox(height: 3),
-                Divider(
+                const SizedBox(height: 3),
+                const Divider(
                   thickness: 1,
                   color: forthColore,
                   endIndent: 8,
                   indent: 8,
                 ),
                 // SizedBox(height: 3),
-                SizedBox(height: 5),
+                const SizedBox(height: 5),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.start,
                   children: [
@@ -381,7 +381,7 @@ class _SearchScreenState extends State<SearchScreen> {
                     ),
                   ],
                 ),
-                SizedBox(height: 5),
+                const SizedBox(height: 5),
                 Column(
                   children: [
                     SliderTheme(
@@ -389,7 +389,7 @@ class _SearchScreenState extends State<SearchScreen> {
                         showValueIndicator: ShowValueIndicator.never,
                         overlayShape: SliderComponentShape.noOverlay,
                         trackHeight: 8,
-                        thumbShape: RoundSliderThumbShape(
+                        thumbShape: const RoundSliderThumbShape(
                           enabledThumbRadius: 12,
                         ),
                       ),
@@ -429,15 +429,15 @@ class _SearchScreenState extends State<SearchScreen> {
                                   : p == prices.last
                                   ? Alignment.centerRight
                                   : Alignment.center,
-                              child: Text('\$${p}'),
+                              child: Text('\$$p'),
                             ),
                           );
-                        }).toList(),
+                        }),
                       ],
                     ),
                   ],
                 ),
-                SizedBox(height: 80),
+                const SizedBox(height: 80),
               ],
             ),
           ),

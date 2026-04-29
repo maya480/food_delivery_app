@@ -3,17 +3,15 @@
 import 'package:flutter/material.dart';
 
 import 'package:food_delivery/core/constance.dart';
-import 'package:food_delivery/model/cart_data.dart';
-import 'package:food_delivery/services/cart_storage.dart';
 class QuantitySelector extends StatefulWidget {
   late  int quantity;
   final Function(int) onChanged;
 
    QuantitySelector({
-    Key? key,
+    super.key,
     required this.quantity,
     required this.onChanged,
-  }) : super(key: key);
+  });
 
   @override
   State<QuantitySelector> createState() => _QuantitySelectorState();
@@ -38,8 +36,8 @@ void decrement() {
 
   @override
   Widget build(BuildContext context) {
-    final Color activeColor = seconderyColor;
-    final Color inactiveColor = forthColore;
+    const Color activeColor = seconderyColor;
+    const Color inactiveColor = forthColore;
 
     return Row(
       mainAxisSize: MainAxisSize.min,

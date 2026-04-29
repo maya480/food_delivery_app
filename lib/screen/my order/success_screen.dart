@@ -17,7 +17,7 @@ class _SuccessScreenState extends State<SuccessScreen> {
   @override
   void initState() {
     super.initState();
-    Future.delayed(Duration(seconds: 5), () {
+    Future.delayed(const Duration(seconds: 5), () {
       Navigator.pushNamed(context, '/homescreen');
     });
   }
@@ -35,7 +35,7 @@ class _SuccessScreenState extends State<SuccessScreen> {
               top: 20,
               left: 20,
               child: IconButton(
-                icon: Icon(Icons.arrow_back_ios, color: seconderyColor),
+                icon: const Icon(Icons.arrow_back_ios, color: seconderyColor),
                 onPressed: () => Navigator.pop(context),
               ),
             ),
@@ -59,7 +59,7 @@ class _SuccessScreenState extends State<SuccessScreen> {
                 Text(
                   textAlign: TextAlign.center,
                   '¡Order Cancelled!'.tr(),
-                  style: TextStyle(
+                  style: const TextStyle(
                     fontSize: 20,
                     fontWeight: FontWeight.bold,
                     color: thiredColor,
@@ -70,7 +70,7 @@ class _SuccessScreenState extends State<SuccessScreen> {
 
                 // النص الفرعي
                 Padding(
-                  padding: EdgeInsets.only(left: 40, right: 40, bottom: 40),
+                  padding: const EdgeInsets.only(left: 40, right: 40, bottom: 40),
                   child: Text(
                     'Your order has been successfully\ncancelled'.tr(),
                     textAlign: TextAlign.center,
@@ -81,7 +81,7 @@ class _SuccessScreenState extends State<SuccessScreen> {
                     ),
                   ),
                 ),
-                Spacer(flex: 1),
+                const Spacer(flex: 1),
 
                 // const Spacer(flex: 1),
 
@@ -96,7 +96,7 @@ class _SuccessScreenState extends State<SuccessScreen> {
                     'If you have any question reach directly to our\ncustomer support'
                         .tr(),
                     textAlign: TextAlign.center,
-                    style: TextStyle(
+                    style: const TextStyle(
                       fontSize: 17,
                       fontWeight: FontWeight.w500,
                       color: thiredColor,

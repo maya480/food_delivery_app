@@ -26,7 +26,7 @@ class Payment extends StatelessWidget {
                     fontWeight: FontWeight.bold,
                     fontsize: 20,
                   ),
-                  SizedBox(width: 5),
+                  const SizedBox(width: 5),
                   Image.asset(
                     'assets/image/Write icon.png',
                     height: 15,
@@ -34,12 +34,12 @@ class Payment extends StatelessWidget {
                   ),
                 ],
               ),
-              SizedBox(height: 10),
+              const SizedBox(height: 10),
               CustomTextFormField(
                 border: BorderRadius.circular(26),
                 hintText: '778 Locust View Drive Oaklanda, CA',
               ),
-              SizedBox(height: 30),
+              const SizedBox(height: 30),
 
               CustomPayment(
                 title1: 'Order Summary'.tr(),
@@ -75,7 +75,7 @@ class Payment extends StatelessWidget {
                 color: seconderyColor,
                 size: 15,
               ),
-              SizedBox(height: 10),
+              const SizedBox(height: 10),
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 20),
                 child: CustomButtons(
@@ -88,7 +88,7 @@ class Payment extends StatelessWidget {
                   textColor: seconderyColor,
                 ),
               ),
-              SizedBox(height: 70),
+              const SizedBox(height: 70),
             ],
           ),
         ),

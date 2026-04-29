@@ -7,7 +7,7 @@ import 'package:food_delivery/core/constance.dart';
 
 class CustomPayment extends StatelessWidget {
   const CustomPayment({
-    Key? key,
+    super.key,
     required this.title1,
     this.subtitle1,
     required this.title2,
@@ -20,7 +20,7 @@ class CustomPayment extends StatelessWidget {
     required this.size,
     this.background,
     //  this.showImage=false,
-  }) : super(key: key);
+  });
   final String title1;
   final String? subtitle1;
   final String title2;
@@ -45,12 +45,12 @@ class CustomPayment extends StatelessWidget {
               fontWeight: FontWeight.w500,
               fontsize: 17,
             ),
-            SizedBox(width: 90),
+            const SizedBox(width: 90),
             Expanded(
               child: subtitle1 != null
                   ? Padding(
                       padding: const EdgeInsets.only(left: 12, right: 12),
-                      child: Container(
+                      child: SizedBox(
                         height: 20,
                         width: 20,
                         child: TextButton(
@@ -62,7 +62,7 @@ class CustomPayment extends StatelessWidget {
                           onPressed: () {},
                           child: Text(
                             subtitle1!,
-                            style: TextStyle(
+                            style: const TextStyle(
                               color: seconderyColor,
                               fontSize: 12,
                             ),
@@ -70,12 +70,12 @@ class CustomPayment extends StatelessWidget {
                         ),
                       ),
                     )
-                  : SizedBox.shrink(),
+                  : const SizedBox.shrink(),
             ),
           ],
         ),
 
-        SizedBox(height: 10),
+        const SizedBox(height: 10),
         Row(
           children: [
             Column(
@@ -90,7 +90,7 @@ class CustomPayment extends StatelessWidget {
                       text: title2,
                       fontWeight: FontWeight.w200,
                     ),
-                    SizedBox(width: 12),
+                    const SizedBox(width: 12),
                     CustomText(
                       fontsize: 10,
                       text: subtitle2,
@@ -100,7 +100,7 @@ class CustomPayment extends StatelessWidget {
                     ),
                   ],
                 ),
-                SizedBox(height: 6),
+                const SizedBox(height: 6),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceAround,
                   children: [
@@ -109,7 +109,7 @@ class CustomPayment extends StatelessWidget {
                       text: title3,
                       fontWeight: FontWeight.w200,
                     ),
-                    SizedBox(width: 15),
+                    const SizedBox(width: 15),
                     CustomText(
                       fontsize: 10,
                       text: subtitle3,
@@ -120,7 +120,7 @@ class CustomPayment extends StatelessWidget {
                 ),
               ],
             ),
-            SizedBox(width: 100),
+            const SizedBox(width: 100),
             Expanded(
               child: Padding(
                 padding: const EdgeInsets.only(right: 0, bottom: 20),
@@ -139,7 +139,7 @@ class CustomPayment extends StatelessWidget {
             ),
           ],
         ),
-        Divider(thickness: 1, indent: 20, endIndent: 20, color: forthColore),
+        const Divider(thickness: 1, indent: 20, endIndent: 20, color: forthColore),
       ],
     );
   }

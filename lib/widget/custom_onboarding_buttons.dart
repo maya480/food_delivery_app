@@ -4,10 +4,10 @@ import 'package:food_delivery/core/constance.dart';
 
 class CustomOnboardingButtons extends StatelessWidget {
   const CustomOnboardingButtons({
-    Key? key,
+    super.key,
     required this.text,
     required this.onPressed,
-  }) : super(key: key);
+  });
   final String text;
   final VoidCallback onPressed;
   @override
@@ -20,7 +20,7 @@ class CustomOnboardingButtons extends StatelessWidget {
       child: ElevatedButton(
         style: ElevatedButton.styleFrom(
           backgroundColor: seconderyColor,
-          padding: EdgeInsets.only(left: 50, right: 50, top: 15, bottom: 15),
+          padding: const EdgeInsets.only(left: 50, right: 50, top: 15, bottom: 15),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(30),
           ),
@@ -28,7 +28,7 @@ class CustomOnboardingButtons extends StatelessWidget {
         onPressed: onPressed,
         child: Text(
           text,
-          style: TextStyle(
+          style: const TextStyle(
             color: Colors.white,
             fontSize: 16,
             fontWeight: FontWeight.bold,

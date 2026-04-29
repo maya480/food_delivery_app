@@ -17,7 +17,7 @@ import 'package:dotted_line/dotted_line.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class CartScreen extends StatefulWidget {
-  CartScreen({super.key});
+  const CartScreen({super.key});
 
   @override
   State<CartScreen> createState() => _CartScreenState();
@@ -27,7 +27,7 @@ class _CartScreenState extends State<CartScreen> {
   bool isAddedToCart = false;
 
   bool isRemovedFromCart = false;
-  final List<Widget> myPages = [CustomDrawerCart()];
+  final List<Widget> myPages = [const CustomDrawerCart()];
 
   List<CartFood> cart = [];
   void loadCarts() async {
@@ -91,7 +91,7 @@ class _CartScreenState extends State<CartScreen> {
                 fontWeight: FontWeight.w500,
                 fontsize: 17,
               ),
-              SizedBox(width: 120),
+              const SizedBox(width: 120),
               Expanded(
                 child: TextButton(
                   style: ButtonStyle(
@@ -100,23 +100,23 @@ class _CartScreenState extends State<CartScreen> {
                   onPressed: () {},
                   child: Text(
                     'Edit'.tr(),
-                    style: TextStyle(fontSize: 12, color: seconderyColor),
+                    style: const TextStyle(fontSize: 12, color: seconderyColor),
                   ),
                 ),
               ),
             ],
           ),
 
-          SizedBox(height: 5),
+          const SizedBox(height: 5),
 
-          Divider(thickness: 1, indent: 20, endIndent: 20, color: forthColore),
+          const Divider(thickness: 1, indent: 20, endIndent: 20, color: forthColore),
 
           /// 🔹 قائمة الطلبات
           FutureBuilder<List<CartFood>>(
             future: CartStorage().getCart(),
             builder: (context, snapshot) {
               if (!snapshot.hasData || snapshot.data!.isEmpty) {
-                return Center(
+                return const Center(
                   child: Text(
                     'Cart is empty',
                     style: TextStyle(fontSize: 16, color: thiredColor),
@@ -139,7 +139,7 @@ class _CartScreenState extends State<CartScreen> {
                   ListView.builder(
                     itemCount: cartItems.length,
                     shrinkWrap: true,
-                    physics: NeverScrollableScrollPhysics(),
+                    physics: const NeverScrollableScrollPhysics(),
                     itemBuilder: (context, index) {
                       final item = cartItems[index];
 
@@ -186,7 +186,7 @@ class _CartScreenState extends State<CartScreen> {
                               isCard: true,
                             ),
 
-                            Divider(
+                            const Divider(
                               thickness: 1,
                               indent: 20,
                               endIndent: 20,

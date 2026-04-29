@@ -11,6 +11,6 @@ class HelpScreen extends StatefulWidget {
 class _HelpScreenState extends State<HelpScreen> {
   @override
   Widget build(BuildContext context) {
-    return CustomMainScaffold(child: Center(child: Text('Help Screen')));
+    return const CustomMainScaffold(child: Center(child: Text('Help Screen')));
   }
 }

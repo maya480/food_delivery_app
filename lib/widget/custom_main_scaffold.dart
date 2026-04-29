@@ -5,7 +5,7 @@ import 'package:food_delivery/core/constance.dart';
 
 class CustomMainScaffold extends StatelessWidget {
   const CustomMainScaffold({
-    Key? key,
+    super.key,
     required this.child,
     this.appbarTitle,
     this.title,
@@ -15,7 +15,7 @@ class CustomMainScaffold extends StatelessWidget {
     this.paddings,
     this.childs,
     //  this.appBar
-  }) : super(key: key);
+  });
   final Widget? childs;
   final EdgeInsets? paddings;
   final Widget child;
@@ -32,19 +32,19 @@ class CustomMainScaffold extends StatelessWidget {
       extendBodyBehindAppBar: true,
       appBar: appBar == true
           ? PreferredSize(
-              preferredSize: Size.fromHeight(120),
+              preferredSize: const Size.fromHeight(120),
               child: AppBar(
                 backgroundColor: primeryColor,
                 leadingWidth: 40,
                 centerTitle: true,
                 leading: IconButton(
-                  padding: EdgeInsets.only(left: 25, top: 30, right: 40),
+                  padding: const EdgeInsets.only(left: 25, top: 30, right: 40),
                   onPressed:
                       onPressed ??
                       () {
                         Navigator.pushNamed(context, '/homescreen');
                       },
-                  icon: Icon(
+                  icon: const Icon(
                     Icons.arrow_back_ios_new_rounded,
                     size: 16,
                     color: seconderyColor,
@@ -72,7 +72,7 @@ class CustomMainScaffold extends StatelessWidget {
                     // SizedBox(height: 1),
                     if (title != null)
                       Padding(
-                        padding: padding ?? EdgeInsets.only(top: 1),
+                        padding: padding ?? const EdgeInsets.only(top: 1),
                         child: title!,
                       ),
                   ],
@@ -84,7 +84,7 @@ class CustomMainScaffold extends StatelessWidget {
       backgroundColor: primeryColor,
       body: SafeArea(
         child: ClipRRect(
-          borderRadius: BorderRadius.only(
+          borderRadius: const BorderRadius.only(
             topLeft: Radius.circular(30),
             topRight: Radius.circular(30),
           ),
@@ -92,7 +92,7 @@ class CustomMainScaffold extends StatelessWidget {
             // height:
             //     MediaQuery.of(context).size.height -
             //     AppBar().preferredSize.height,
-            decoration: BoxDecoration(color: cardColor),
+            decoration: const BoxDecoration(color: cardColor),
             child: Material(
               color: cardColor,
               child: Stack(

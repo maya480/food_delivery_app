@@ -7,7 +7,7 @@ import 'package:food_delivery/core/constance.dart';
 // import 'package:food_delivery/constance.dart';
 
 class CardImage extends StatelessWidget {
-  const CardImage({required this.image, this.height = 120, this.width = 80});
+  const CardImage({super.key, required this.image, this.height = 120, this.width = 80});
 
   final ImageProvider image;
   final double? height;
@@ -27,7 +27,7 @@ class CardImage extends StatelessWidget {
 }
 
 class CardContent extends StatefulWidget {
-  CardContent({
+  const CardContent({super.key, 
     required this.title1,
     required this.title2,
     required this.date,
@@ -100,7 +100,7 @@ class _CardContentState extends State<CardContent> {
                     alignment: Alignment.topRight,
                     child: widget.showIcon
                         ? IconButton(
-                            icon: Icon(
+                            icon: const Icon(
                               Icons.delete,
                               size: 20,
                               color: seconderyColor,
@@ -112,11 +112,11 @@ class _CardContentState extends State<CardContent> {
                             //     await loadcart();
                             //   },
                           )
-                        : SizedBox.shrink(),
+                        : const SizedBox.shrink(),
                   ),
                 ),
 
-                SizedBox(width: 10),
+                const SizedBox(width: 10),
 
                 /// TITLE + DATE
                 Row(
@@ -134,12 +134,12 @@ class _CardContentState extends State<CardContent> {
                       ),
                     ),
 
-                    SizedBox(width: 70),
+                    const SizedBox(width: 70),
                     Expanded(
                       child: Text(
                         widget.title2,
                         // overflow: TextOverflow.ellipsis,
-                        style: TextStyle(
+                        style: const TextStyle(
                           fontSize: 16,
                           color: seconderyColor,
                           fontWeight: FontWeight.w400,
@@ -149,16 +149,16 @@ class _CardContentState extends State<CardContent> {
                   ],
                 ),
 
-                SizedBox(height: 10),
+                const SizedBox(height: 10),
 
                 /// SUBTITLE + QUANTITY
                 Row(
                   children: [
                     Text(
                       widget.date,
-                      style: TextStyle(color: thiredColor, fontSize: 12),
+                      style: const TextStyle(color: thiredColor, fontSize: 12),
                     ),
-                    SizedBox(width: 45),
+                    const SizedBox(width: 45),
                     Text(
                       widget.items,
                       style: TextStyle(
@@ -168,7 +168,7 @@ class _CardContentState extends State<CardContent> {
                     ),
                   ],
                 ),
-                SizedBox(height: 10),
+                const SizedBox(height: 10),
                 Row(
                   children: [
                     Expanded(
@@ -179,7 +179,7 @@ class _CardContentState extends State<CardContent> {
                         onPressed: () {},
                       ),
                     ),
-                    SizedBox(width: 30),
+                    const SizedBox(width: 30),
                     if (widget.quantityWidget != null) widget.quantityWidget!,
                   ],
                 ),
@@ -300,7 +300,7 @@ class CustomCartDrawer extends StatelessWidget {
                       "${quantityWidget ?? 0}",
                       style: TextStyle(color: cardColor, fontSize: 14),
                     ),
-                    SizedBox(width: 6),
+                    const SizedBox(width: 6),
                     Icon(Icons.add, size: 20, color: cardColor),
 
                     // if (quantityWidget != null) quantityWidget!,

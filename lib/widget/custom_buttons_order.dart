@@ -5,8 +5,8 @@ import 'package:food_delivery/widget/custom_text.dart';
 import 'package:food_delivery/core/constance.dart';
 
 class CustomButtonsOrder extends StatefulWidget {
-  CustomButtonsOrder({
-    Key? key,
+  const CustomButtonsOrder({
+    super.key,
     required this.backgroundcolor,
     required this.text,
     this.color = Colors.black,
@@ -17,7 +17,7 @@ class CustomButtonsOrder extends StatefulWidget {
       this.padding= const EdgeInsets.symmetric( vertical: 10),
         this.paddings=const  EdgeInsets.only(left: 4, right: 4, top: 1, bottom: 1),
     // required this.index,
-  }) : super(key: key);
+  });
 
   final Color backgroundcolor;
   final String text;

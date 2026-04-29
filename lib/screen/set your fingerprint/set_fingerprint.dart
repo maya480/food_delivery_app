@@ -11,7 +11,7 @@ class SetFingerprint extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: PreferredSize(
-        preferredSize: Size.fromHeight(120),
+        preferredSize: const Size.fromHeight(120),
         child: AppBar(
           backgroundColor: primeryColor,
           centerTitle: true,
@@ -22,7 +22,7 @@ class SetFingerprint extends StatelessWidget {
               onPressed: () {
                 Navigator.pushNamed(context, '/welcome');
               },
-              icon: Icon(
+              icon: const Icon(
                 Icons.arrow_forward_ios,
                 size: 18,
 
@@ -50,18 +50,18 @@ class SetFingerprint extends StatelessWidget {
       body: Stack(
         children: [
           ClipRRect(
-            borderRadius: BorderRadius.only(
+            borderRadius: const BorderRadius.only(
               topLeft: Radius.circular(30),
               topRight: Radius.circular(30),
             ),
             child: Container(
               color: cardColor,
-              margin: EdgeInsets.only(top: 0),
+              margin: const EdgeInsets.only(top: 0),
               child: SingleChildScrollView(
-                padding: EdgeInsets.only(bottom: 200),
+                padding: const EdgeInsets.only(bottom: 200),
                 child: Column(
                   children: [
-                    SizedBox(height: 20),
+                    const SizedBox(height: 20),
                     Padding(
                       padding: const EdgeInsets.symmetric(horizontal: 20),
                       child: CustomText(
@@ -74,9 +74,9 @@ class SetFingerprint extends StatelessWidget {
                                 .tr(),
                       ),
                     ),
-                    SizedBox(height: 40),
-                    Icon(Icons.fingerprint, size: 300, color: forthColore),
-                    SizedBox(height: 20),
+                    const SizedBox(height: 40),
+                    const Icon(Icons.fingerprint, size: 300, color: forthColore),
+                    const SizedBox(height: 20),
                     Padding(
                       padding: const EdgeInsets.symmetric(
                         horizontal: 20,
@@ -89,7 +89,7 @@ class SetFingerprint extends StatelessWidget {
                             child: ElevatedButton(
                               style: ElevatedButton.styleFrom(
                                 backgroundColor: seconderyColor,
-                                padding: EdgeInsets.all(10),
+                                padding: const EdgeInsets.all(10),
                                 shape: RoundedRectangleBorder(
                                   borderRadius: BorderRadius.circular(16),
                                 ),
@@ -107,12 +107,12 @@ class SetFingerprint extends StatelessWidget {
                               ),
                             ),
                           ),
-                          SizedBox(width: 20),
+                          const SizedBox(width: 20),
                           Expanded(
                             child: ElevatedButton(
                               style: ElevatedButton.styleFrom(
                                 backgroundColor: forthColore,
-                                padding: EdgeInsets.all(10),
+                                padding: const EdgeInsets.all(10),
                                 shape: RoundedRectangleBorder(
                                   borderRadius: BorderRadius.circular(16),
                                 ),

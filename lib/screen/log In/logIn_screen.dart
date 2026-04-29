@@ -26,17 +26,17 @@ class _LoginScreenState extends State<LoginScreen> {
     return Scaffold(
       extendBodyBehindAppBar: true,
       appBar: PreferredSize(
-        preferredSize: Size.fromHeight(120),
+        preferredSize: const Size.fromHeight(120),
         child: AppBar(
           backgroundColor: primeryColor,
           leadingWidth: 40,
           centerTitle: true,
           leading: IconButton(
-            padding: EdgeInsets.only(left: 25, top: 15, right: 25),
+            padding: const EdgeInsets.only(left: 25, top: 15, right: 25),
             onPressed: () {
               Navigator.pushNamed(context, '/welcome');
             },
-            icon: Icon(
+            icon: const Icon(
               Icons.arrow_back_ios_new_rounded,
               size: 18,
               color: seconderyColor,
@@ -64,7 +64,7 @@ class _LoginScreenState extends State<LoginScreen> {
 
       body: SafeArea(
         child: ClipRRect(
-          borderRadius: BorderRadius.only(
+          borderRadius: const BorderRadius.only(
             topLeft: Radius.circular(30),
             topRight: Radius.circular(30),
           ),
@@ -72,7 +72,7 @@ class _LoginScreenState extends State<LoginScreen> {
             height:
                 MediaQuery.of(context).size.height -
                 AppBar().preferredSize.height,
-            decoration: BoxDecoration(color: cardColor),
+            decoration: const BoxDecoration(color: cardColor),
             child: Material(
               color: cardColor,
               child: Stack(
@@ -94,7 +94,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           ),
                         ),
 
-                        SizedBox(height: 17),
+                        const SizedBox(height: 17),
                         Column(
                           children: [
                             // SizedBox(height: 7),
@@ -140,7 +140,7 @@ class _LoginScreenState extends State<LoginScreen> {
                               ],
                             ),
 
-                            SizedBox(height: 15),
+                            const SizedBox(height: 15),
 
                             CustomButtons(
                               textColor: cardColor,
@@ -150,7 +150,7 @@ class _LoginScreenState extends State<LoginScreen> {
                                 Navigator.pushNamed(context, '/homescreen');
                               },
                             ),
-                            SizedBox(height: 9),
+                            const SizedBox(height: 9),
                             CustomText(
                               text: 'or sign up with'.tr(),
                               alignment: Alignment.center,
@@ -159,10 +159,10 @@ class _LoginScreenState extends State<LoginScreen> {
                               fontFamily: fonts,
                             ),
 
-                            SizedBox(height: 15),
+                            const SizedBox(height: 15),
 
-                            CustomIcon(),
-                            SizedBox(height: 10),
+                            const CustomIcon(),
+                            const SizedBox(height: 10),
                             Row(
                               // crossAxisAlignment:
                               // CrossAxisAlignment.stretch,
@@ -189,9 +189,10 @@ class _LoginScreenState extends State<LoginScreen> {
                                 ),
                               ],
                             ),
-                            // SizedBox(height: 50),
+                            SizedBox(height: 100),
                           ],
                         ),
+                        // SizedBox(height: 10),
                       ],
                     ),
                   ),

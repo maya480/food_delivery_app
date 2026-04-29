@@ -24,7 +24,7 @@ class AddNewAddresses extends StatelessWidget {
                 'assets/image/Home Icon.png',
               ),
             ),
-            SizedBox(height: 30),
+            const SizedBox(height: 30),
             CustomTextFormField(
                  border: BorderRadius.circular(13),
               labelText: 'Name'.tr(),
@@ -32,7 +32,7 @@ class AddNewAddresses extends StatelessWidget {
               // validatText: 'Please enter your full name'.tr(),
               isPassword: false,
             ),
-            SizedBox(height: 10),
+            const SizedBox(height: 10),
 
             CustomTextFormField(
                  border: BorderRadius.circular(13),
@@ -41,11 +41,11 @@ class AddNewAddresses extends StatelessWidget {
               // validatText: 'Please enter your full name'.tr(),
               isPassword: false,
             ),
-            SizedBox(height: 40),
+            const SizedBox(height: 40),
             Padding(
               padding: const EdgeInsets.all(15),
               child: CustomButtons(
-                padding: EdgeInsets.symmetric(horizontal: 5),
+                padding: const EdgeInsets.symmetric(horizontal: 5),
                 textColor: cardColor,
                 backgrouncolor: seconderyColor,
                 size: 14,

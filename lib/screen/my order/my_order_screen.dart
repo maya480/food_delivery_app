@@ -8,7 +8,7 @@ import 'package:food_delivery/widget/custom_text.dart';
 import 'package:food_delivery/core/constance.dart';
 
 class MyOrderScreen extends StatefulWidget {
-  MyOrderScreen({super.key});
+  const MyOrderScreen({super.key});
 
   @override
   State<MyOrderScreen> createState() => _MyOrderScreenState();
@@ -24,7 +24,7 @@ class _MyOrderScreenState extends State<MyOrderScreen> {
       title: Text(
         'My Orders'.tr(),
         textAlign: TextAlign.center,
-        style: TextStyle(
+        style: const TextStyle(
         
           fontWeight: FontWeight.bold,
           color: cardColor,
@@ -69,7 +69,7 @@ class _MyOrderScreenState extends State<MyOrderScreen> {
                         ),
                       ),
                       // ),
-                      SizedBox(width: 5),
+                      const SizedBox(width: 5),
                       // Padding(
                       //   padding: const EdgeInsets.only(
                       //     top: 10,
@@ -100,7 +100,7 @@ class _MyOrderScreenState extends State<MyOrderScreen> {
                         ),
                       ),
                       // ),
-                      SizedBox(width: 5),
+                      const SizedBox(width: 5),
                       // Padding(
                       // padding: const EdgeInsets.only(top: 10, right: 20),
                       Expanded(

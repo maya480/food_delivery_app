@@ -5,7 +5,7 @@ import 'package:food_delivery/widget/custom_text.dart';
 
 class CustomButtons extends StatelessWidget {
   const CustomButtons({
-    Key? key,
+    super.key,
     required this.backgrouncolor,
     required this.text,
     required this.onPressed,
@@ -14,7 +14,7 @@ class CustomButtons extends StatelessWidget {
     this.padding = const EdgeInsets.only(left: 80, right: 80),
      this.isSelected=false,  
      this.fontWeight=FontWeight.normal,
-  }) : super(key: key);
+  });
   final Color backgrouncolor;
   final String text;
   final VoidCallback onPressed;

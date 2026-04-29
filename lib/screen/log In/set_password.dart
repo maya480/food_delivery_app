@@ -14,7 +14,7 @@ class SetPassword extends StatelessWidget {
     return Scaffold(
       extendBodyBehindAppBar: true,
       appBar: PreferredSize(
-        preferredSize: Size.fromHeight(120),
+        preferredSize: const Size.fromHeight(120),
         child: AppBar(
           backgroundColor: primeryColor,
           // leadingWidth: 10,
@@ -24,7 +24,7 @@ class SetPassword extends StatelessWidget {
               onPressed: () {
                 Navigator.pushNamed(context, '/welcome');
               },
-              icon: Icon(
+              icon: const Icon(
                 Icons.arrow_forward_ios,
                 size: 18,
                 fontWeight: FontWeight.w500,
@@ -68,7 +68,7 @@ class SetPassword extends StatelessWidget {
 
       body: SafeArea(
         child: ClipRRect(
-          borderRadius: BorderRadius.only(
+          borderRadius: const BorderRadius.only(
             topLeft: Radius.circular(30),
             topRight: Radius.circular(30),
           ),
@@ -76,7 +76,7 @@ class SetPassword extends StatelessWidget {
             height:
                 MediaQuery.of(context).size.height -
                 AppBar().preferredSize.height,
-            decoration: BoxDecoration(color: cardColor),
+            decoration: const BoxDecoration(color: cardColor),
             child: Material(
               color: cardColor,
               child: Stack(
@@ -101,7 +101,7 @@ class SetPassword extends StatelessWidget {
                           ),
                         ),
 
-                        SizedBox(height: 30),
+                        const SizedBox(height: 30),
                         Column(
                           children: [
                             // SizedBox(height: 7),
@@ -121,7 +121,7 @@ class SetPassword extends StatelessWidget {
                               validatText: 'Please enter your password'.tr(),
                               isPassword: true,
                             ),
-                            SizedBox(height: 15),
+                            const SizedBox(height: 15),
 
                             CustomButtons(
                               textColor: cardColor,
@@ -130,7 +130,7 @@ class SetPassword extends StatelessWidget {
                               text: 'Create New Password'.tr(),
                               onPressed: () {},
                             ),
-                            SizedBox(height: 170),
+                            const SizedBox(height: 170),
                           ],
                         ),
                       ],

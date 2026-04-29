@@ -28,17 +28,17 @@ class _CancelledOrderScreenState extends State<CancelledOrderScreen> {
     return Scaffold(
       extendBodyBehindAppBar: true,
       appBar: PreferredSize(
-        preferredSize: Size.fromHeight(120),
+        preferredSize: const Size.fromHeight(120),
         child: AppBar(
           backgroundColor: primeryColor,
           leadingWidth: 40,
           centerTitle: true,
           leading: IconButton(
-            padding: EdgeInsets.only(left: 25, top: 15, right: 30),
+            padding: const EdgeInsets.only(left: 25, top: 15, right: 30),
             onPressed: () {
               Navigator.pushNamed(context, '/myorderactivescreen');
             },
-            icon: Icon(
+            icon: const Icon(
               Icons.arrow_forward_ios,
               size: 18,
               color: seconderyColor,
@@ -71,7 +71,7 @@ class _CancelledOrderScreenState extends State<CancelledOrderScreen> {
             right: 0,
             bottom: 0,
             child: ClipRRect(
-              borderRadius: BorderRadius.only(
+              borderRadius: const BorderRadius.only(
                 topLeft: Radius.circular(30),
                 topRight: Radius.circular(30),
               ),
@@ -84,12 +84,12 @@ class _CancelledOrderScreenState extends State<CancelledOrderScreen> {
                     color: cardColor,
                     width: double.infinity,
                     child: SingleChildScrollView(
-                      physics: BouncingScrollPhysics(),
+                      physics: const BouncingScrollPhysics(),
                       child: Column(
                         mainAxisAlignment: MainAxisAlignment.start,
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          SizedBox(height: 10),
+                          const SizedBox(height: 10),
                           CustomText(
                             alignment: Alignment.center,
                             text:
@@ -100,7 +100,7 @@ class _CancelledOrderScreenState extends State<CancelledOrderScreen> {
                             fontsize: 15,
                             fontWeight: FontWeight.w600,
                           ),
-                          SizedBox(height: 10),
+                          const SizedBox(height: 10),
                           ...List.generate(cancelReasons.length, (index) {
                             return Column(
                               children: [
@@ -122,7 +122,7 @@ class _CancelledOrderScreenState extends State<CancelledOrderScreen> {
                                   },
                                 ),
                                 if (index < cancelReasons.length + 1)
-                                  Divider(
+                                  const Divider(
                                     thickness: 1,
                                     indent: 20,
                                     endIndent: 20,
@@ -131,7 +131,7 @@ class _CancelledOrderScreenState extends State<CancelledOrderScreen> {
                               ],
                             );
                           }),
-                          SizedBox(height: 5),
+                          const SizedBox(height: 5),
 
                           Padding(
                             padding: const EdgeInsets.only(left: 20),
@@ -143,7 +143,7 @@ class _CancelledOrderScreenState extends State<CancelledOrderScreen> {
                               // fontWeight: FontWeight.w500,
                             ),
                           ),
-                          SizedBox(height: 5),
+                          const SizedBox(height: 5),
                           Padding(
                             padding: const EdgeInsets.symmetric(horizontal: 20),
                             child: Align(
@@ -155,7 +155,7 @@ class _CancelledOrderScreenState extends State<CancelledOrderScreen> {
                                   filled: true,
                                   fillColor: drwColor,
 
-                                  hintStyle: TextStyle(
+                                  hintStyle: const TextStyle(
                                     fontSize: 12,
                                     color: thiredColor,
                                   ),
@@ -168,7 +168,7 @@ class _CancelledOrderScreenState extends State<CancelledOrderScreen> {
                               ),
                             ),
                           ),
-                          SizedBox(height: 20),
+                          const SizedBox(height: 20),
                           CustomButtons(
                             backgrouncolor: seconderyColor,
                             text: 'Submit'.tr(),
@@ -182,7 +182,7 @@ class _CancelledOrderScreenState extends State<CancelledOrderScreen> {
                                           context,
                                           animation,
                                           secondaryAnimation,
-                                        ) => SuccessScreen(),
+                                        ) => const SuccessScreen(),
                                     transitionsBuilder:
                                         (
                                           context,
@@ -208,11 +208,11 @@ class _CancelledOrderScreenState extends State<CancelledOrderScreen> {
                                     //   )..forward(),
                                     //   curve: Curves.bounceOut,
                                     // ),
-                                    margin: EdgeInsets.all(20),
+                                    margin: const EdgeInsets.all(20),
                                     backgroundColor: Colors.red,
                                     content: Text(
                                       'Please select a reason for first'.tr(),
-                                      style: TextStyle(
+                                      style: const TextStyle(
                                         color: cardColor,
                                         fontSize: 18,
                                         fontWeight: FontWeight.w400,
@@ -224,7 +224,7 @@ class _CancelledOrderScreenState extends State<CancelledOrderScreen> {
                             },
                             textColor: cardColor,
                           ),
-                          SizedBox(height: 80),
+                          const SizedBox(height: 70),
                         ],
                       ),
                     ),

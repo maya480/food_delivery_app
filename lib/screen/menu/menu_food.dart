@@ -2,6 +2,7 @@ import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:food_delivery/model/food_data.dart';
 import 'package:food_delivery/model/food_model.dart';
+import 'package:food_delivery/screen/menu/snacks_food.dart';
 // import 'package:food_delivery/auth/model/products_model.dart';
 import 'package:food_delivery/widget/custom_text.dart';
 // import 'package:food_delivery/auth/model/food_data.dart';
@@ -104,15 +105,15 @@ class _MenuFoodState extends State<MenuFood> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: PreferredSize(
-        preferredSize: Size.fromHeight(110),
+        preferredSize: const Size.fromHeight(110),
         child: Padding(
-          padding: EdgeInsets.only(top: 15, left: 5, right: 5),
+          padding: const EdgeInsets.only(top: 15, left: 5, right: 5),
           child: AppBar(
-            actions: [SizedBox.shrink()],
+            actions: const [SizedBox.shrink()],
             automaticallyImplyLeading: false,
             backgroundColor: primeryColor,
             flexibleSpace: Padding(
-              padding: EdgeInsets.only(top: 25, left: 15, right: 10),
+              padding: const EdgeInsets.only(top: 25, left: 15, right: 10),
               child: Column(
                 children: [
                   Row(
@@ -126,11 +127,11 @@ class _MenuFoodState extends State<MenuFood> {
                           child: TextFormField(
                             decoration: InputDecoration(
                               suffixIcon: IconButton(
-                                padding: EdgeInsets.only(bottom: 5, top: 5),
+                                padding: const EdgeInsets.only(bottom: 5, top: 5),
                                 onPressed: () {
                                   Navigator.pushNamed(context, '/search');
                                 },
-                                icon: Icon(Icons.tune_rounded, size: 19),
+                                icon: const Icon(Icons.tune_rounded, size: 19),
                                 color: seconderyColor,
                               ),
                               hintText: 'Search',
@@ -148,19 +149,19 @@ class _MenuFoodState extends State<MenuFood> {
                           ),
                         ),
                       ),
-                      SizedBox(width: 50),
+                      const SizedBox(width: 50),
                       Image.asset(
                         'assets/image/Frame 74.png',
                         height: 30,
                         width: 30,
                       ),
-                      SizedBox(width: 3),
+                      const SizedBox(width: 3),
                       Image.asset(
                         'assets/image/noti.png',
                         height: 30,
                         width: 30,
                       ),
-                      SizedBox(width: 3),
+                      const SizedBox(width: 3),
                       Image.asset(
                         'assets/image/person.png',
                         height: 30,
@@ -220,22 +221,22 @@ class _MenuFoodState extends State<MenuFood> {
                                   // );
                                 },
                                 child: AnimatedContainer(
-                                  duration: Duration(milliseconds: 200),
+                                  duration: const Duration(milliseconds: 200),
                                   // height: 50,
                                   width: 70,
-                                  margin: EdgeInsets.only(top: 5),
+                                  margin: const EdgeInsets.only(top: 5),
                                   decoration: BoxDecoration(
                                     color: selectedIndex == index
                                         ? cardColor
                                         : Colors.transparent,
-                                    borderRadius: BorderRadius.only(
+                                    borderRadius: const BorderRadius.only(
                                       topLeft: Radius.circular(30),
                                       topRight: Radius.circular(30),
                                       // bottomLeft: Radius.circular(5),
                                     ),
                                   ),
 
-                                  padding: EdgeInsets.only(
+                                  padding: const EdgeInsets.only(
                                     top: 8,
                                     bottom: 25,
                                     left: 8,
@@ -267,7 +268,7 @@ class _MenuFoodState extends State<MenuFood> {
                                         ),
                                       ),
 
-                                      SizedBox(height: 2),
+                                      const SizedBox(height: 2),
                                       Text(
                                         maxLines: 1,
                                         categories[index].tr(),
@@ -295,10 +296,10 @@ class _MenuFoodState extends State<MenuFood> {
               ),
             ),
             Padding(
-              padding: EdgeInsets.only(top: 110),
+              padding: const EdgeInsets.only(top: 110),
               child: Container(
                 height: double.infinity,
-                decoration: BoxDecoration(
+                decoration: const BoxDecoration(
                   borderRadius: BorderRadius.only(
                     topLeft: Radius.circular(30),
                     topRight: Radius.circular(30),
@@ -318,13 +319,13 @@ class _MenuFoodState extends State<MenuFood> {
                               text: 'Sort By'.tr(),
                               color: thiredColor,
                             ),
-                            SizedBox(width: 5),
+                            const SizedBox(width: 5),
                             CustomText(
                               fontsize: 12,
                               text: 'Popular'.tr(),
                               color: seconderyColor,
                             ),
-                            SizedBox(width: 70),
+                            const SizedBox(width: 70),
                             Padding(
                               padding: const EdgeInsets.only(left: 100),
                               child: CircleAvatar(
@@ -332,11 +333,11 @@ class _MenuFoodState extends State<MenuFood> {
                                 backgroundColor: seconderyColor,
                                 child: IconButton(
                                   highlightColor: seconderyColor,
-                                  padding: EdgeInsets.only(bottom: 5, top: 5),
+                                  padding: const EdgeInsets.only(bottom: 5, top: 5),
                                   onPressed: () {
                                     Navigator.pushNamed(context, '/search');
                                   },
-                                  icon: Icon(
+                                  icon: const Icon(
                                     Icons.tune_rounded,
                                     size: 15,
                                     color: cardColor,
@@ -346,20 +347,31 @@ class _MenuFoodState extends State<MenuFood> {
                             ),
                           ],
                         ),
-                        SizedBox(height: 10),
+                        const SizedBox(height: 10),
                         ListView.builder(
                           itemCount: filteredFood.length,
                           shrinkWrap: true,
-                          physics: NeverScrollableScrollPhysics(),
+                          physics: const NeverScrollableScrollPhysics(),
                           itemBuilder: (context, index) {
                             // final foods = filteredFood[index];
 
                             return Column(
                               children: [
-                                Image.asset(
-                                  filteredFood[index].image,
-                                  height: 150,
-                                  // width: 150,
+                                GestureDetector(
+                                  onTap: () {
+                                    Navigator.push(
+                                      context,
+                                      MaterialPageRoute(
+                                        builder: (context) =>
+                                       const SnacksFood(),
+                                      ),
+                                    );
+                                  },
+                                  child: Image.asset(
+                                    filteredFood[index].image,
+                                    height: 150,
+                                    // width: 150,
+                                  ),
                                 ),
                                 ListTile(
                                   title: Row(
@@ -370,17 +382,17 @@ class _MenuFoodState extends State<MenuFood> {
                                         child: Text(
                                           filteredFood[index].name,
                                           overflow: TextOverflow.ellipsis,
-                                          style: TextStyle(
+                                          style: const TextStyle(
                                             fontWeight: FontWeight.bold,
                                             fontSize: 14,
                                           ),
                                         ),
                                       ),
 
-                                      SizedBox(width: 5),
+                                      const SizedBox(width: 5),
 
                                       Container(
-                                        padding: EdgeInsets.symmetric(
+                                        padding: const EdgeInsets.symmetric(
                                           horizontal: 6,
                                           vertical: 2,
                                         ),
@@ -395,13 +407,13 @@ class _MenuFoodState extends State<MenuFood> {
                                           children: [
                                             Text(
                                               filteredFood[index].rating,
-                                              style: TextStyle(
+                                              style: const TextStyle(
                                                 fontSize: 11,
                                                 color: cardColor,
                                               ),
                                             ),
-                                            SizedBox(width: 2),
-                                            Icon(
+                                            const SizedBox(width: 2),
+                                            const Icon(
                                               Icons.star,
                                               size: 12,
                                               color: Color.fromARGB(
@@ -418,7 +430,7 @@ class _MenuFoodState extends State<MenuFood> {
                                   ),
                                   subtitle: Text(
                                     filteredFood[index].category,
-                                    style: TextStyle(
+                                    style: const TextStyle(
                                       fontSize: 14,
                                       fontWeight: FontWeight.w400,
                                     ),
@@ -426,7 +438,7 @@ class _MenuFoodState extends State<MenuFood> {
                                   trailing: Text(
                                     '\$${filteredFood[index].price}',
 
-                                    style: TextStyle(
+                                    style: const TextStyle(
                                       color: seconderyColor,
                                       fontSize: 17,
                                     ),
@@ -445,7 +457,7 @@ class _MenuFoodState extends State<MenuFood> {
                             );
                           },
                         ),
-                        SizedBox(height: 50),
+                        const SizedBox(height: 50),
                       ],
                     ),
                   ),

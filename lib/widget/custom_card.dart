@@ -5,8 +5,8 @@ import 'package:food_delivery/core/constance.dart';
 // import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 
 class CustomCard extends StatelessWidget {
-  CustomCard({
-    Key? key,
+  const CustomCard({
+    super.key,
     required this.title,
     required this.description,
     required this.imagePath,
@@ -14,7 +14,7 @@ class CustomCard extends StatelessWidget {
     // required this.pageController,
     // required this.currentIndex,
     // required this.pageCount,
-  }) : super(key: key);
+  });
 
   final String title;
   final String description;
@@ -32,8 +32,8 @@ class CustomCard extends StatelessWidget {
         height: MediaQuery.of(context).size.height * 0.45,
 
         width: double.infinity,
-        padding: EdgeInsets.all(20),
-        decoration: BoxDecoration(
+        padding: const EdgeInsets.all(20),
+        decoration: const BoxDecoration(
           color: cardColor,
           borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
         ),
@@ -47,19 +47,19 @@ class CustomCard extends StatelessWidget {
 
                 Text(
                   title,
-                  style: TextStyle(
+                  style: const TextStyle(
                     fontSize: 22,
                     fontWeight: FontWeight.bold,
                     color: Color.fromRGBO(233, 83, 34, 1),
                   ),
                 ),
-                SizedBox(height: 20),
+                const SizedBox(height: 20),
                 Text(
                   description,
                   textAlign: TextAlign.center,
-                  style: TextStyle(color: Colors.grey),
+                  style: const TextStyle(color: Colors.grey),
                 ),
-                SizedBox(height: 20),
+                const SizedBox(height: 20),
            
                
               ],

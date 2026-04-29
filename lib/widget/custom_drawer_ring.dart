@@ -19,11 +19,11 @@ class CustomDrawerRing extends StatelessWidget {
         decoration: BoxDecoration(
           color: seconderyColor,
           borderRadius: context.locale.languageCode == 'en'
-              ? BorderRadius.only(
+              ? const BorderRadius.only(
                   topRight: Radius.circular(60),
                   bottomRight: Radius.circular(60),
                 )
-              : BorderRadius.only(
+              : const BorderRadius.only(
                   topLeft: Radius.circular(60),
                   bottomLeft: Radius.circular(60),
                 ),
@@ -37,8 +37,8 @@ class CustomDrawerRing extends StatelessWidget {
                 mainAxisAlignment: MainAxisAlignment.center,
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Icon(Icons.notifications, color: cardColor, size: 30),
-                  SizedBox(width: 10),
+                  const Icon(Icons.notifications, color: cardColor, size: 30),
+                  const SizedBox(width: 10),
                   CustomText(
                     color: cardColor,
                     text: 'Notifications'.tr(),
@@ -48,9 +48,9 @@ class CustomDrawerRing extends StatelessWidget {
                 ],
               ),
             ),
-            SizedBox(height: 30),
-            Divider(color: cardColor, indent: 20, endIndent: 20, height: 0),
-            SizedBox(height: 10),
+            const SizedBox(height: 30),
+            const Divider(color: cardColor, indent: 20, endIndent: 20, height: 0),
+            const SizedBox(height: 10),
             ListTile(
               leading: Image.asset(
                 'assets/image/Component 39.png',
@@ -60,15 +60,15 @@ class CustomDrawerRing extends StatelessWidget {
 
               title: Text(
                 'We have added\n a product you\n might like'.tr(),
-                style: TextStyle(color: cardColor, fontWeight: FontWeight.w500),
+                style: const TextStyle(color: cardColor, fontWeight: FontWeight.w500),
               ),
               onTap: () {
                 Navigator.pop(context);
               },
             ),
 
-            SizedBox(height: 10),
-            Divider(color: cardColor, indent: 40, endIndent: 40, height: 0),
+            const SizedBox(height: 10),
+            const Divider(color: cardColor, indent: 40, endIndent: 40, height: 0),
             // SizedBox(height: 20),
             ListTile(
               leading: Image.asset(
@@ -78,7 +78,7 @@ class CustomDrawerRing extends StatelessWidget {
               ),
               title: Text(
                 'One of your\n favorite is on\n promotion.'.tr(),
-                style: TextStyle(color: cardColor, fontWeight: FontWeight.w500),
+                style: const TextStyle(color: cardColor, fontWeight: FontWeight.w500),
               ),
               onTap: ()async {
 
@@ -86,12 +86,12 @@ class CustomDrawerRing extends StatelessWidget {
                 await favouriteStorage.getFavourites();
                 Navigator.push(
                   context,
-                  MaterialPageRoute(builder: (context) => FavouritesScreen()),
+                  MaterialPageRoute(builder: (context) => const FavouritesScreen()),
                 );
               },
             ),
-            SizedBox(height: 10),
-            Divider(color: cardColor, indent: 20, endIndent: 20, height: 0),
+            const SizedBox(height: 10),
+            const Divider(color: cardColor, indent: 20, endIndent: 20, height: 0),
             // SizedBox(height: 20),
             ListTile(
               leading: Image.asset(
@@ -101,14 +101,14 @@ class CustomDrawerRing extends StatelessWidget {
               ),
               title: Text(
                 'Your order has\n been delivered'.tr(),
-                style: TextStyle(color: cardColor, fontWeight: FontWeight.w500),
+                style: const TextStyle(color: cardColor, fontWeight: FontWeight.w500),
               ),
               onTap: () {
                 Navigator.pop(context);
               },
             ),
-            SizedBox(height: 10),
-            Divider(color: cardColor, indent: 20, endIndent: 20, height: 0),
+            const SizedBox(height: 10),
+            const Divider(color: cardColor, indent: 20, endIndent: 20, height: 0),
             // SizedBox(height: 20),
             ListTile(
               leading: Image.asset(
@@ -118,7 +118,7 @@ class CustomDrawerRing extends StatelessWidget {
               ),
               title: Text(
                 'The delivery is\n on his way'.tr(),
-                style: TextStyle(color: cardColor, fontWeight: FontWeight.w500),
+                style: const TextStyle(color: cardColor, fontWeight: FontWeight.w500),
               ),
               onTap: () {
                 Navigator.pop(context);

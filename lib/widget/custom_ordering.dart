@@ -25,7 +25,7 @@ class _CustomOrderingState extends State<CustomOrdering> {
       builder: (context, snapshot) {
         /// ⏳ Loading
         if (snapshot.connectionState == ConnectionState.waiting) {
-          return Center(child: CircularProgressIndicator(color: cardColor));
+          return const Center(child: CircularProgressIndicator(color: cardColor));
         }
 
         /// ❌ Empty
@@ -33,7 +33,7 @@ class _CustomOrderingState extends State<CustomOrdering> {
           return Center(
             child: Text(
               'Cart is empty'.tr(),
-              style: TextStyle(color: cardColor),
+              style: const TextStyle(color: cardColor),
             ),
           );
         }
@@ -46,7 +46,7 @@ class _CustomOrderingState extends State<CustomOrdering> {
             /// عدد العناصر
             Text(
               'You have ${cart.length} items in the cart'.tr(),
-              style: TextStyle(color: cardColor, fontWeight: FontWeight.w500),
+              style: const TextStyle(color: cardColor, fontWeight: FontWeight.w500),
             ),
 
             const SizedBox(height: 10),
@@ -116,12 +116,12 @@ class _CustomOrderingState extends State<CustomOrdering> {
             const SizedBox(height: 30),
 
             /// الحسابات (مؤقتة)
-            ListTile(title: Text('Subtotal'.tr()), trailing: Text("\$32.00")),
+            ListTile(title: Text('Subtotal'.tr()), trailing: const Text("\$32.00")),
             ListTile(
               title: Text('Tax and Fees'.tr()),
-              trailing: Text("\$5.00"),
+              trailing: const Text("\$5.00"),
             ),
-            ListTile(title: Text('Delivery'.tr()), trailing: Text("\$3.00")),
+            ListTile(title: Text('Delivery'.tr()), trailing: const Text("\$3.00")),
 
             DottedLine(
               dashLength: 3,
@@ -133,9 +133,9 @@ class _CustomOrderingState extends State<CustomOrdering> {
             ListTile(
               title: Text(
                 'Total'.tr(),
-                style: TextStyle(fontWeight: FontWeight.w600),
+                style: const TextStyle(fontWeight: FontWeight.w600),
               ),
-              trailing: Text("\$40.00"),
+              trailing: const Text("\$40.00"),
             ),
 
             Padding(
